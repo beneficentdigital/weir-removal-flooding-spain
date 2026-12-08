@@ -1,0 +1,18 @@
+level,test,c,n_test,reject,pass
+single,half1->half2,3.680870886645668,5145,0.05558794946550048,PASS
+single,half2->half1,3.7272039778425277,5600,0.04625,PASS
+single,all a -> design b,3.7272039778425277,5377,0.0,PASS
+pooled,reps0-99->100-199,1.904665568751987,100,0.04,PASS
+pooled,reps100-199->0-99,1.6760006790106956,100,0.09,FAIL
+pooled,all a -> design b Z1,1.8976370712335853,200,0.0,PASS
+pooled,all a -> design b Z2,1.8976370712335853,200,0.275,FAIL
+single,power +1 pp design a,3.7272039778425277,10745,0.11689157747789669,
+pooled,power +1 pp design a fake,1.8976370712335853,200,0.99,
+single,power +1 pp design b,3.7272039778425277,5377,0.07680862934721965,
+pooled,power +1 pp design b Z1,1.8976370712335853,200,1.0,
+pooled,power +1 pp design b Z2,1.8976370712335853,200,1.0,
+single,power +3 pp design a,3.7272039778425277,10745,0.2563983248022336,
+pooled,power +3 pp design a fake,1.8976370712335853,200,1.0,
+single,power +3 pp design b,3.7272039778425277,5377,0.16793751162358192,
+pooled,power +3 pp design b Z1,1.8976370712335853,200,1.0,
+pooled,power +3 pp design b Z2,1.8976370712335853,200,1.0,

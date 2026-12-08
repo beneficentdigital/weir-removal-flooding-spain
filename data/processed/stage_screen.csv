@@ -1,0 +1,3 @@
+rid,src,name,river,height_m,year,indroea,gauge,basin,side,river_km,weir_snap_m,gauge_snap_m,stage_years_before,stage_years_after,first_year,last_year,candidate
+E498,ENRR,Presa urbana,Anduña,2.5,2017,9259,IZALZU,EBRO,upstream,3.13,62,108,25,4,1992,2021,True
+E346,ENRR,Azud piscifactoría de Acedo,Ega,5.5,2015,9328,ARQUIJAS,EBRO,upstream,4.84,197,77,16,6,1999,2021,True

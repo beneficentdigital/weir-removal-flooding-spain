@@ -1,0 +1,60 @@
+rid,name,river,height_m,year,lugar,dist_m,dz,side,slope_pct,backwater_m_hS,nb,na
+E1,azud de Udalla,Asón,0.0,2009.0,COTERILLO                          ,1787.1503336573887,3.1000003814697266,gauge UPSTREAM,0.17,,39,12
+E11,azud en Cartes,Saja,1.0,2009.0,TORRELAVEGA                        ,2625.949094577551,-11.09999942779541,gauge downstream,0.42,236.57200269776007,13,11
+E21,azud en Viavelez,Salgueiras,1.7,2007.0,SUEIRO                             ,4690.77139742403,1.1000003814697266,gauge UPSTREAM,0.02,7249.371463822818,30,10
+E23,azud en Sotiello,Huerna,2.0,2007.0,VEGA DEL REY                       ,4316.580939058241,-65.10000610351562,gauge downstream,1.51,132.61384130116483,22,10
+E24,azud en Pola de Lena,Lena,2.0,2007.0,VEGA DEL REY                       ,4182.934470699626,-174.30001831054688,gauge downstream,4.17,47.996948150022284,22,10
+E25,azud en Guyame,Nora,2.0,2007.0,SAN CUCAO                          ,1589.0518813501205,-6.1999969482421875,gauge downstream,0.39,512.5976333909796,35,14
+E28,azud en Viabaño,Beleño,0.5,2007.0,OZANES                             ,1927.0238331633375,-26.799999237060547,gauge downstream,1.39,35.951938209358985,31,14
+E40,azud en Pola de Lena,Naredo,1.9,2009.0,VEGA DEL REY                       ,3853.057665799325,8.0,gauge UPSTREAM,0.21,915.1011956273396,22,10
+E70,Aldana,Garaitondo,1.0,2009.0,LEMONA (IBAIZABAL)                 ,3298.6335974042386,-35.69999694824219,gauge downstream,1.08,92.39870810595848,36,12
+E71,Aldana,Garaitondo,1.0,2009.0,LEMONA (IBAIZABAL)                 ,4573.870119587356,-55.5,gauge downstream,1.21,82.41207422679922,36,12
+E77,Azud de Lizarkola,Leizaran,5.0,2008.0,ANDOAIN                            ,2969.8708076961752,-34.099998474121094,gauge downstream,1.15,435.4649473005177,42,8
+E78,Azud Lepasoro,Lepasoro,1.5,2009.0,ANDOAIN                            ,4089.700148194005,-80.5999984741211,gauge downstream,1.97,76.11104638247205,43,7
+E84,Casco urbano,Leizaran,1.2,2009.0,ANDOAIN                            ,1563.298878557611,-6.400001525878906,gauge downstream,0.41,293.11846984466297,43,7
+E90,Azud sin nombre,Pisuerga,1.25,2009.0,SALIDA EMBALSE DE AGUILAR          ,896.0450916843483,2.5,gauge UPSTREAM,0.28,448.02254584217417,54,12
+E108,Azud en el rio Tormes,Tormes,0.0,2010.0,SALAMANCA                          ,854.010107960556,0.0,same level (?),0.0,,46,11
+E113,Azud GRUPO SINDICAL DE COLONIZACIÓN 1778 MONTEJO,Riaza,0.0,2013.0,LINARES DEL ARROYO                 ,4782.515792073306,18.79998779296875,gauge UPSTREAM,0.39,,72,8
+E133,AZUD COMUNIDAD DE REGANTES DE STA. OLAJA DE LA VARGA,Arroyo  de la Duerna,2.0,2010.0,CISTIERNA                          ,1091.100085113578,-18.70001220703125,gauge downstream,1.71,116.69512009230898,43,11
+E135,AZUD DE VEGAMEDIANA,Esla,2.0,2010.0,CISTIERNA                          ,484.73154930481155,0.0,same level (?),0.0,,43,11
+E136,AZUD DEL ANTIGUO MOLINO DE LLAMAZARES,Labias,3.0,2010.0,TOLIBIA DE ABAJO                   ,4084.4632275651156,-94.7999267578125,gauge downstream,2.32,129.25526529149496,8,11
+E137,AZUD SOBRE EL RIO BERNESGA,Bernesga,15.0,2011.0,VILLAMANIN                         ,1641.5746295035626,11.0,gauge UPSTREAM,0.67,2238.5108584139493,13,10
+E139,AZUD SOBRE EL RIO CEA,Cea,1.0,2011.0,VILLAVERDE DE ARCAYOS              ,4942.895472327947,12.5,gauge UPSTREAM,0.25,395.43163778623574,44,10
+E145,AZUD SOBRE EL A. FONTUN,Fontun,2.0,2012.0,VILLAMANIN                         ,1099.5865849165964,-28.0,gauge downstream,2.55,78.54189892261402,14,9
+E153,"FABRICA DE HARINAS ""LA PILARCITA""",Eresma,0.0,2009.0,SEGOVIA                            ,154.55900834397906,0.0,same level (?),0.0,,69,12
+E173,Venero Claro_Fabrica de la Luz,Alberche,4.0,2014.0,NAVALUENGA                         ,3367.2031090541727,22.9000244140625,gauge UPSTREAM,0.68,588.1571212625315,33,7
+E196,Azud sin nombre,Arroyo Alfoli,0.0,2011.0,"MAGDALENA, LA                      ",3496.892648141716,0.39996337890625,same level (?),0.01,,61,10
+E202,Azud sin nombre,San Vicente,0.0,2011.0,SALIDA EMBALSE DE BARRIOS DE LUNA  ,1688.242308521613,-26.199951171875,gauge downstream,1.55,,7,8
+E203,Azud sin nombre,Luna,0.0,2011.0,"MAGDALENA, LA                      ",1450.4034586662183,-7.300048828125,gauge downstream,0.5,,61,10
+E210,Azud sin nombre,Curueño,0.0,2012.0,TOLIBIA DE ABAJO                   ,2879.1162407375114,-27.2999267578125,gauge downstream,0.95,,10,9
+E212,Azud sin nombre,Bernesga,0.0,2012.0,VILLAMANIN                         ,534.530945515889,4.0999755859375,gauge UPSTREAM,0.77,,14,9
+E227,Azud sin nombre,Avión,0.0,2006.0,OSMA                               ,1190.6033347222856,-13.20001220703125,gauge downstream,1.11,,55,15
+E243,Azud sin nombre,Negro,0.0,2011.0,STA. EULALIA DE RIONEGRO           ,3314.7689935182016,-23.70001220703125,gauge downstream,0.71,,9,10
+E244,Azud sin nombre,Negro,0.0,2011.0,STA. EULALIA DE RIONEGRO           ,3231.0670178294868,-21.9000244140625,gauge downstream,0.68,,9,10
+E333,Azud sin nombre,Bernesga,1.9,2015.0,LEON                               ,1136.336334144487,-6.5,gauge downstream,0.57,332.1598515191577,11,6
+E340,Foz de Lumbier,Irati,3.0,2010.0,LIEDENA                            ,895.3029464670431,-10.699981689453125,gauge downstream,1.2,251.019947262957,46,11
+E341,Presa de Elorz,Elorz,3.1,2012.0,PAMPLONA                           ,1270.22845990153,-8.699981689453125,gauge downstream,0.68,452.61109347717087,6,8
+E345,La Mina (o Becerro),Bidasoa,2.5,2014.0,ENDARLAZA                          ,3438.317290896581,-11.899999618530273,gauge downstream,0.35,722.3355884697994,40,7
+E346,Azud piscifactoría de Acedo,Ega,5.5,2015.0,ARQUIJAS                           ,3917.5204818559814,20.60003662109375,gauge UPSTREAM,0.53,1045.9380750879416,16,6
+E451,Azud sin nombre,Manzanares,1.0,2017.0,SANTILLANA MANZANARES              ,3214.0690467555637,-111.10003662109375,gauge downstream,3.46,28.929504836412733,4,4
+E452,Presa de Robledo de Chavela,Manzanares,1.0,2017.0,SANTILLANA MANZANARES              ,3176.2801237636154,-106.79998779296875,gauge downstream,3.36,29.740453996313363,4,4
+E456,estación aforos abandonada,Almonte,0.0,2018.0,MONROY                             ,1238.2680091520228,-8.29998779296875,gauge downstream,0.67,,22,3
+E457,molino sin nombre,Almonte,0.0,2018.0,MONROY                             ,275.997808864357,0.0,same level (?),0.0,,22,3
+E458,molino sin nombre,Almonte,1.7,2018.0,MONROY                             ,2253.715953267651,-9.79998779296875,gauge downstream,0.43,390.951213562111,22,3
+E467,Endarlatsa,Bidasoa,2.5,2016.0,ENDARLAZA                          ,425.4756770798948,-2.299999237060547,gauge downstream,0.54,462.47371545181767,42,5
+E468,Central de Bera,Bidasoa,2.5,2016.0,ENDARLAZA                          ,3414.495624907193,-11.899999618530273,gauge downstream,0.35,717.3310366309291,42,5
+E469,Molino de Zalain,Zalain,5.0,2017.0,ENDARLAZA                          ,2712.364943492838,-40.50000190734863,gauge downstream,1.49,334.85985379678283,43,4
+E471,Presa del molino,Ezkurra,3.0,2017.0,LEGASA                             ,3556.138297872044,-9.900001525878906,gauge downstream,0.28,1077.6174999295272,4,4
+E472,Txaruta,Txaruta,1.5,2017.0,LEGASA                             ,3580.728747495467,-60.099998474121094,gauge downstream,1.68,89.36927217320945,4,4
+E497,Presa río La Muera,Omecillo o La Muera,2.5,2017.0,BERGUENDA                          ,2148.2989696720388,-21.79998779296875,gauge downstream,1.01,246.36469869548958,35,4
+E498,Presa urbana,Anduña,2.5,2017.0,OCHAGAVIA                          ,1955.6099122775936,37.5999755859375,gauge UPSTREAM,1.92,130.0273392337652,26,4
+E533,"Papelera Galgo
+",Leitzaran,2.8,2019.0,ANDOAIN                            ,2135.475728992386,-16.900001525878906,gauge downstream,0.79,353.80659771080803,48,2
+E547,Astigarraga,Urumea,0.5,2019.0,EREÑOZU                            ,4743.202305529705,-4.700000762939453,gauge downstream,0.1,504.59590804015454,49,2
+E552,La Salvadora,Oria,3.5,2009.0,ANDOAIN                            ,3925.599742391728,-15.10000228881836,gauge downstream,0.38,909.9070871363576,43,7
+E631,ANDOAIN CASCO URBANO,LEITZARAN,1.0,2009.0,ANDOAIN                            ,1563.298878557611,-6.400001525878906,gauge downstream,0.41,244.26539153721916,43,7
+E634,LIZARKOLA,LEITZARAN,5.0,2008.0,ANDOAIN                            ,2968.9058627024774,-34.099998474121094,gauge downstream,1.15,435.3234597584537,42,8
+E635,TRUCHAS ERREKA,LEITZARAN,3.5,2016.0,ANDOAIN                            ,3582.3418672479115,-42.20000457763672,gauge downstream,1.18,297.113629746195,45,5
+E639,LEPASORO,LEPASORO,1.0,2009.0,ANDOAIN                            ,4111.684072063579,-83.80000305175781,gauge downstream,2.04,49.065440600569666,43,7
+E665,AMILIBIA,UROLA,2.95,2002.0,ECHABE                             ,1879.673902341312,-20.600000381469727,gauge downstream,1.1,269.1765975351528,25,4
+D189,Goiko Mill,,,2018.0,ANDOAIN                            ,2804.1737471642855,-34.0,gauge downstream,1.21,,47,3

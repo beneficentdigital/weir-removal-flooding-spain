@@ -1,0 +1,31 @@
+method,level,design,zone,what,added_effect_pp,n_draws,share_flagged
+old (BACIP Welch/regression switch),single,a: one control river as fake impact zone,all,false-alarm rate,0.0,11000,0.1284
+old (BACIP Welch/regression switch),single,"b: real zones, pre-removal years only",all,false-alarm rate,0.0,6800,0.0
+old (BACIP Welch/regression switch),single,a: one control river as fake impact zone,all,power (detection rate),1.0,11000,0.2526
+old (BACIP Welch/regression switch),single,"b: real zones, pre-removal years only",all,power (detection rate),1.0,6800,0.1654
+old (BACIP Welch/regression switch),single,a: one control river as fake impact zone,all,power (detection rate),3.0,11000,0.4722
+old (BACIP Welch/regression switch),single,"b: real zones, pre-removal years only",all,power (detection rate),3.0,6800,0.3719
+old (BACIP Welch/regression switch),pooled,a: one control river as fake impact zone,fake,false-alarm rate,0.0,200,0.015
+old (BACIP Welch/regression switch),pooled,"b: real zones, pre-removal years only",Z1,false-alarm rate,0.0,200,0.25
+old (BACIP Welch/regression switch),pooled,"b: real zones, pre-removal years only",Z2,false-alarm rate,0.0,200,0.0
+old (BACIP Welch/regression switch),pooled,a: one control river as fake impact zone,fake,power (detection rate),1.0,200,0.74
+old (BACIP Welch/regression switch),pooled,"b: real zones, pre-removal years only",Z1,power (detection rate),1.0,200,0.185
+old (BACIP Welch/regression switch),pooled,"b: real zones, pre-removal years only",Z2,power (detection rate),1.0,200,0.55
+old (BACIP Welch/regression switch),pooled,a: one control river as fake impact zone,fake,power (detection rate),3.0,200,1.0
+old (BACIP Welch/regression switch),pooled,"b: real zones, pre-removal years only",Z1,power (detection rate),3.0,200,1.0
+old (BACIP Welch/regression switch),pooled,"b: real zones, pre-removal years only",Z2,power (detection rate),3.0,200,1.0
+"Amendment 4 (calibration regression), analytic intervals",single,a: one control river as fake impact zone,all,false-alarm rate,0.0,10745,0.1318
+"Amendment 4 (calibration regression), analytic intervals",single,"b: real zones, pre-removal years only",all,false-alarm rate,0.0,5377,0.056
+"Amendment 4 (calibration regression), analytic intervals",single,a: one control river as fake impact zone,all,power (detection rate),1.0,10745,0.2423
+"Amendment 4 (calibration regression), analytic intervals",single,"b: real zones, pre-removal years only",all,power (detection rate),1.0,5377,0.1317
+"Amendment 4 (calibration regression), analytic intervals",single,a: one control river as fake impact zone,all,power (detection rate),3.0,10745,0.3879
+"Amendment 4 (calibration regression), analytic intervals",single,"b: real zones, pre-removal years only",all,power (detection rate),3.0,5377,0.3734
+"Amendment 4 (calibration regression), analytic intervals",pooled,a: one control river as fake impact zone,fake,false-alarm rate,0.0,200,0.035
+"Amendment 4 (calibration regression), analytic intervals",pooled,"b: real zones, pre-removal years only",Z1,false-alarm rate,0.0,200,0.0
+"Amendment 4 (calibration regression), analytic intervals",pooled,"b: real zones, pre-removal years only",Z2,false-alarm rate,0.0,200,0.275
+"Amendment 4 (calibration regression), analytic intervals",pooled,a: one control river as fake impact zone,fake,power (detection rate),1.0,200,0.98
+"Amendment 4 (calibration regression), analytic intervals",pooled,"b: real zones, pre-removal years only",Z1,power (detection rate),1.0,200,1.0
+"Amendment 4 (calibration regression), analytic intervals",pooled,"b: real zones, pre-removal years only",Z2,power (detection rate),1.0,200,1.0
+"Amendment 4 (calibration regression), analytic intervals",pooled,a: one control river as fake impact zone,fake,power (detection rate),3.0,200,1.0
+"Amendment 4 (calibration regression), analytic intervals",pooled,"b: real zones, pre-removal years only",Z1,power (detection rate),3.0,200,1.0
+"Amendment 4 (calibration regression), analytic intervals",pooled,"b: real zones, pre-removal years only",Z2,power (detection rate),3.0,200,1.0

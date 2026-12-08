@@ -1,0 +1,13 @@
+site_id,town,removal_year,before_date,after_date,before_rain_3d,after_rain_3d,before_rain_rp,after_rain_rp,before_antecedent,after_antecedent,before_gauge_rp,after_gauge_rp,before_gauge_q,after_gauge_q,match_type,both_sentinel1,closeness
+S01,La Bañeza,2022,2020-10-21,2023-10-28,52.1,52.4,2.4,2.5,65.4,84.0,,,,,rain-matched,True,0.323
+S04,Husillos,2023,2016-04-16,2024-10-09,46.4,44.1,2.5,2.1,92.2,76.3,11.0,,215.18,,rain-matched,True,0.34
+S06,Segovia,2022,2016-11-06,2025-03-08,48.1,48.1,2.4,2.4,81.0,75.3,1.0,,1.04,,rain-matched,True,0.234
+S06,Segovia,2022,2019-12-21,2025-11-15,62.0,54.8,10.4,4.7,105.9,91.6,2.7,,25.55,,rain-matched,True,0.392
+S06,Segovia,2022,2014-10-11,2023-10-19,51.5,61.8,3.4,10.2,41.0,33.3,1.0,,1.44,,rain-matched,True,0.474
+S07,Sotopalacios,2022,2021-06-18,2026-05-04,43.0,43.1,2.0,2.1,48.8,39.0,,,,,rain-matched,True,0.303
+S09,Santa Croya de Tera,2010,2000-12-07,2016-01-10,91.5,94.7,23.3,33.1,165.3,103.1,9.4,10.1,508.0,540.49,flow-matched,False,0.069
+S09,Santa Croya de Tera,2010,2006-10-25,2019-12-21,81.5,92.3,8.7,25.4,178.7,168.4,4.1,5.4,231.0,302.77,flow-matched,False,0.295
+S09,Santa Croya de Tera,2010,2009-11-17,2025-11-14,62.0,62.0,2.1,2.1,88.3,107.6,1.0,,11.5,,rain-matched,False,0.594
+S09,Santa Croya de Tera,2010,2004-10-20,2023-10-19,64.3,62.9,2.4,2.2,46.9,37.0,1.1,,35.1,,rain-matched,False,0.628
+S10,Villamanín de la Tercia,2012,2000-12-07,2019-12-17,85.7,99.6,25.8,111.3,182.2,144.6,6.4,6.7,65.1,66.43,flow-matched,False,0.05
+S10,Villamanín de la Tercia,2012,2005-10-30,2023-01-18,60.7,65.9,2.7,4.1,107.0,112.1,1.0,,9.73,,rain-matched,False,0.604

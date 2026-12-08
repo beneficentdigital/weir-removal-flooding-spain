@@ -1,0 +1,46 @@
+site_id,site,flow,Q,P,note,dV_central_m3,min_max,dV_at_max_m3,dVA_central_m3,min_central,min_min
+N05,Badajoz,Q10 GloFAS 1997-2026,144257.7,0.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 GloFAS 1997-2026,144257.7,1.0,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 GloFAS 1997-2026,144257.7,1.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 GloFAS 1997-2026,144257.7,2.0,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 GloFAS 1997-2026,144257.7,2.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 gauge PRADO RUANO 1913-1931,330105.6,0.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 gauge PRADO RUANO 1913-1931,330105.6,1.0,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 gauge PRADO RUANO 1913-1931,330105.6,1.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 gauge PRADO RUANO 1913-1931,330105.6,2.0,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,Q10 gauge PRADO RUANO 1913-1931,330105.6,2.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N05,Badajoz,"largest over sweep, Q >= lowest Q2",439.9,0.5,,,3.5,92445.0,,,
+N05,Badajoz,"largest over sweep, Q >= lowest Q2",67.5,1.0,,,7.52,30445.0,,,
+N05,Badajoz,"largest over sweep, Q >= lowest Q2",67.5,1.5,,,16.1,65179.0,,,
+N05,Badajoz,"largest over sweep, Q >= lowest Q2",67.5,2.0,,,44.71,181058.0,,,
+N05,Badajoz,"largest over sweep, Q >= lowest Q2",67.5,2.5,,,107.12,433738.0,,,
+N06,Villagonzalo,Q10 GloFAS 1997-2026,568.4,0.5,,61773.0,3.11,,60970.0,1.8,-0.08
+N06,Villagonzalo,Q10 GloFAS 1997-2026,568.4,1.0,,105558.0,5.17,,103399.0,3.08,-0.15
+N06,Villagonzalo,Q10 GloFAS 1997-2026,568.4,1.5,,174086.0,8.31,,168302.0,5.11,0.01
+N06,Villagonzalo,Q10 GloFAS 1997-2026,568.4,2.0,,271965.0,12.56,,260377.0,8.01,0.47
+N06,Villagonzalo,Q10 GloFAS 1997-2026,568.4,2.5,,410177.0,18.18,,388090.0,12.09,4.32
+N06,Villagonzalo,Q10 gauge VALVERDE 2009-2022,797.1,0.5,,83369.0,3.23,,82548.0,1.74,-0.1
+N06,Villagonzalo,Q10 gauge VALVERDE 2009-2022,797.1,1.0,,137768.0,4.94,,135530.0,2.88,-0.34
+N06,Villagonzalo,Q10 gauge VALVERDE 2009-2022,797.1,1.5,,214488.0,7.23,,209127.0,4.48,-0.18
+N06,Villagonzalo,Q10 gauge VALVERDE 2009-2022,797.1,2.0,,318277.0,10.17,,306592.0,6.66,0.06
+N06,Villagonzalo,Q10 gauge VALVERDE 2009-2022,797.1,2.5,,447851.0,14.08,,426296.0,9.38,-0.02
+N06,Villagonzalo,"largest over sweep, Q >= lowest Q2",76.6,0.5,,,5.06,23239.0,,,
+N06,Villagonzalo,"largest over sweep, Q >= lowest Q2",76.6,1.0,,,18.05,82990.0,,,
+N06,Villagonzalo,"largest over sweep, Q >= lowest Q2",76.6,1.5,,,40.52,186265.0,,,
+N06,Villagonzalo,"largest over sweep, Q >= lowest Q2",76.6,2.0,,,69.09,317576.0,,,
+N06,Villagonzalo,"largest over sweep, Q >= lowest Q2",76.6,2.5,,,155.52,714863.0,,,
+N10,Ribadesella,Q10 GloFAS 1997-2026,228.7,0.5,,3242.0,0.4,,3239.0,0.23,0.12
+N10,Ribadesella,Q10 GloFAS 1997-2026,228.7,1.0,,4267.0,0.75,,4261.0,0.31,0.14
+N10,Ribadesella,Q10 GloFAS 1997-2026,228.7,1.5,,5105.0,1.04,,5096.0,0.37,0.16
+N10,Ribadesella,Q10 GloFAS 1997-2026,228.7,2.0,,5469.0,2.82,,5459.0,0.4,0.16
+N10,Ribadesella,Q10 GloFAS 1997-2026,228.7,2.5,,124103.0,17.73,,119458.0,9.38,1.91
+N10,Ribadesella,Q10 gauge ARRIONDAS 2018-2022,,0.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N10,Ribadesella,Q10 gauge ARRIONDAS 2018-2022,,1.0,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N10,Ribadesella,Q10 gauge ARRIONDAS 2018-2022,,1.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N10,Ribadesella,Q10 gauge ARRIONDAS 2018-2022,,2.0,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N10,Ribadesella,Q10 gauge ARRIONDAS 2018-2022,,2.5,not estimable: Q10 missing or above the sweep (GEV fit unusable),,,,,,
+N10,Ribadesella,"largest over sweep, Q >= lowest Q2",260.3,0.5,,,0.46,7205.0,,,
+N10,Ribadesella,"largest over sweep, Q >= lowest Q2",214.1,1.0,,,0.77,9924.0,,,
+N10,Ribadesella,"largest over sweep, Q >= lowest Q2",176.1,1.5,,,1.2,12703.0,,,
+N10,Ribadesella,"largest over sweep, Q >= lowest Q2",176.1,2.0,,,12.53,132400.0,,,
+N10,Ribadesella,"largest over sweep, Q >= lowest Q2",176.1,2.5,,,34.8,367638.0,,,

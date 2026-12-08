@@ -1,0 +1,22 @@
+Amendment 3 validation, 43 sites, 200 placebo replicates, seed 20261207
+
+V2 dry-day stability: 3 of 86 zones flagged (563 Z1, 687 Z2, 785 Z1)
+V4 events are floods: 34 of 43 sites pass; fail (no detectable floods): 466, 471, 473, 498, 584, 736, 720, 692, 785
+V3 placebo units: 136 (94 with a valid fake year)
+V3 false positives, single design a all: 12.8% of 11000 (mark <= 8%) FAIL
+V3 false positives, single design b all: 0.0% of 6800 (mark <= 8%) PASS
+V3 false positives, pooled design a fake: 1.5% of 200 (mark <= 8%) PASS
+V3 false positives, pooled design b Z1: 25.0% of 200 (mark <= 8%) FAIL
+V3 false positives, pooled design b Z2: 0.0% of 200 (mark <= 8%) PASS
+V3 power +1 pp, single design a all: detected 25.3% of 11000
+V3 power +1 pp, single design b all: detected 16.5% of 6800
+V3 power +3 pp, single design a all: detected 47.2% of 11000
+V3 power +3 pp, single design b all: detected 37.2% of 6800
+V3 power +1 pp, pooled design a fake: detected 74.0% of 200
+V3 power +1 pp, pooled design b Z1: detected 18.5% of 200
+V3 power +1 pp, pooled design b Z2: detected 55.0% of 200
+V3 power +3 pp, pooled design a fake: detected 100.0% of 200
+V3 power +3 pp, pooled design b Z1: detected 100.0% of 200
+V3 power +3 pp, pooled design b Z2: detected 100.0% of 200
+V5 Z1: k=17; FAIL: decision depends on site(s) 794
+V5 Z2: k=17; PASS

@@ -1,0 +1,12 @@
+site_id,removal_id,name,year,river,district,municipality,town,place,town_pop,people_t100,t100_municipalities,upstream_km2,height_m,sources,snap_ambiguous,lat,lon,score,site_town,site_river
+N01,ES00592,Azud del Rincón de Beniscornia,2021.0,,,,Javalí Nuevo,town,3230.0,31269.0,"Alcantarilla, Molina de Segura, Murcia, Torres de Cotillas, Las",10079.7,,DRE,False,37.98479,-1.16986,0.857,Murcia,Segura
+N02,ES00639,Vado de Butsenit,2022.0,,,,,,,1341.0,Lleida,11958.6,,DRE,False,41.57466,0.58817,0.645,Lleida,Segre
+N03,ES00608,Estación RECCA Aranjuez,2022.0,,,,,,,442.0,"Aranjuez, Borox, Seseña",21041.8,,DRE,False,40.0,-3.722,0.632,Aranjuez,Tajo
+N04,ES00530,Resclosa Can Grau o Salami,2021.0,GURRI,Cuencas Internas de Cataluña,les Masies de Roda,Manlleu,city,20647.0,2098.0,"Gurb, Les Masies de Roda, Les Masies de Voltregà, Manlleu, Roda de Ter",1383.9,2.5,ENRR+DRE,False,41.98362,2.29897,0.629,Manlleu,Ter
+N05,ES00600,Vado,2023.0,,,,,,,750.0,Badajoz,46262.8,,DRE,False,38.89951,-6.92283,0.618,Badajoz,Guadiana
+N06,ES00601,Badén de Villagonzalo,2023.0,,,,,,,117.0,"Guareña, Valverde de Mérida, Villagonzalo",39279.1,,DRE,False,38.90136,-6.19013,0.548,Villagonzalo,Guadiana
+N07,ES00675,Weir on the Tuerto River,2022.0,,,,La Bañeza,town,11057.0,1375.0,"Bañeza, La, Regueras de Arriba, Soto de la Vega",1280.4,,DRE,False,42.30567,-5.89069,0.542,La Bañeza,Tuerto
+N08,ES00651,Gauging Station of the Automatic Hydrogical Information System -  Palencia,2023.0,,,,Husillos,village,200.0,1217.0,"Grijota, Palencia",2248.5,,DRE,False,42.03621,-4.55807,0.515,Husillos (Palencia),Carrión
+N09,ES00641,Finca la fe,2023.0,,,,Villarmentero de Esgueva,village,127.0,9254.0,Valladolid,1009.0,,DRE,False,41.67744,-4.55356,0.512,Renedo de Esgueva (Valladolid),Esgueva
+N10,ES00916,AS5511 - Omedina,2024.0,,,,Ribadesella,town,5730.0,1774.0,"Cangas de Onís, Parres, Ribadesella",1251.8,,DRE,False,43.4305,-5.0671,0.483,Ribadesella / Cangas de Onís,Sella
+N11,ES00026,Azud el Molino en Cavia,2016.0,Arlanzon,Duero,Burgos,Buniel,village,269.0,0.0,,1689.5,0.9,ENRR+DRE,False,42.28603,-3.84712,0.35,Cavia,Arlanzón

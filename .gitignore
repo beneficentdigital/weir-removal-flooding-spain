@@ -1,0 +1,23 @@
+data/raw/
+data/cache/
+*.tif
+*.nc
+.env
+.DS_Store
+__pycache__/
+.venv/
+data/processed/rain_daily.csv
+.venv-model/
+# large or superseded caches (regenerable)
+data/processed/gfm/masks/
+data/processed/a6/passes_pre_fix_20261205/
+data/processed/a6/passes_live_check/
+data/processed/a6/geoms_*.gpkg
+data/processed/a6/sites_*.csv
+# effect estimates that never passed validation (regenerate with src/a6/analyse*.py)
+data/processed/a6/site_effects*.csv
+data/processed/a6/analysis_*.txt
+data/processed/a6/analysis_latest.log
+data/processed/a6/case_effects.csv
+data/processed/a6/run_all*.log
+data/processed/a6/run_all_state.json

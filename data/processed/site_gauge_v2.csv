@@ -1,0 +1,12 @@
+site_id,site_town,indroea,gauge,basin,gauge_side,river_km,area_ratio
+N01,Murcia,7063.0,CONTRAPARADA,SEGURA,downstream,0.0,1.0
+N02,Lleida,9024.0,LERIDA,EBRO,upstream,6.6,0.96
+N03,Aranjuez,3239.0,PUENTE DE LA BARCA,TAJO,downstream,2.2,1.0
+N04,Manlleu,,,,,,
+N05,Badajoz,4924.0,PRADO RUANO,GUADIANA,downstream,0.0,1.0
+N06,Villagonzalo,4225.0,VALVERDE,GUADIANA,downstream,0.0,1.0
+N07,La Bañeza,,,,,,
+N08,Husillos (Palencia),2042.0,PALENCIA,DUERO,downstream,0.0,1.0
+N09,Renedo de Esgueva (Valladolid),2044.0,VALLADOLID-ESGUEVA,DUERO,downstream,0.0,1.0
+N10,Ribadesella / Cangas de Onís,1292.0,ARRIONDAS,CANTABRICO,upstream,12.5,0.94
+N11,Cavia,2116.0,CELADA DEL CAMINO,DUERO,downstream,7.7,1.23

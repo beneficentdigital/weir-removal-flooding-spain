@@ -1,0 +1,1072 @@
+removal_id,direction,town,place,population,approx_river_km,town_lat,town_lon
+DU0001,downstream,Orillares,hamlet,30.0,0.0,41.79071,-3.21062
+DU0001,downstream,Alcubilla de Avellaneda,village,78.0,3.6,41.7259,-3.30468
+DU0001,downstream,Quintanilla de Nuño Pedro,hamlet,20.0,3.6,41.7546,-3.26535
+DU0001,downstream,Guijosa,hamlet,48.0,3.6,41.758,-3.23371
+DU0002,downstream,Olmosalbos,hamlet,8.0,0.0,42.23624,-3.66759
+DU0002,downstream,Revillarruz,village,314.0,0.0,42.2305,-3.65277
+DU0002,downstream,Saldaña de Burgos,village,182.0,0.0,42.25771,-3.68517
+DU0002,downstream,Cojóbar,hamlet,225.0,0.0,42.24642,-3.668
+DU0003,downstream,La Olmeda,hamlet,28.0,0.0,41.54652,-3.07398
+DU0003,downstream,Osma,village,1220.0,0.0,41.58222,-3.08289
+DU0003,upstream,Osma,village,1220.0,4.9,41.58222,-3.08289
+DU0003,upstream,El Burgo de Osma,town,3637.0,4.9,41.58687,-3.06743
+DU0004,downstream,Cavia,village,249.0,0.0,42.2849,-3.84751
+DU0004,downstream,Villavieja de Muñó,hamlet,26.0,4.2,42.25966,-3.89291
+DU0004,upstream,Buniel,village,621.0,4.2,42.31079,-3.8226
+DU0004,upstream,Cavia,village,249.0,4.2,42.2849,-3.84751
+DU0004,upstream,Frandovínez,village,95.0,4.2,42.30972,-3.83766
+DU0005,downstream,Soto de San Esteban,hamlet,84.0,0.0,41.58173,-3.2814
+DU0005,downstream,Rejas de San Esteban,hamlet,40.0,0.0,41.62195,-3.26177
+DU0006,downstream,Prados,hamlet,4.0,0.0,40.75434,-4.20914
+DU0006,downstream,Valdeprados,village,45.0,4.5,40.81749,-4.25686
+DU0006,downstream,Urbanización Los Berrocales,hamlet,,4.5,40.80982,-4.26966
+DU0007,downstream,Cervera de Pisuerga,town,1669.0,0.0,42.86355,-4.49722
+DU0007,downstream,Vado,hamlet,24.0,1.6,42.85408,-4.48216
+DU0007,downstream,Ligüérzana,hamlet,47.0,1.6,42.85691,-4.45902
+DU0007,downstream,Quintanaluengos,hamlet,33.0,4.1,42.85292,-4.42403
+DU0007,downstream,Rueda de Pisuerga,hamlet,51.0,4.1,42.85601,-4.41668
+DU0009,downstream,Villanueva de Odra,hamlet,63.0,0.0,42.50881,-4.11437
+DU0010,downstream,Torregalindo,village,129.0,0.0,41.58268,-3.75233
+DU0010,downstream,Hontangas,village,92.0,3.7,41.58265,-3.79583
+DU0010,upstream,Milagros,village,407.0,3.7,41.57524,-3.69803
+DU0011,downstream,Blacos,village,36.0,0.0,41.68131,-2.85835
+DU0011,downstream,Torreblacos,village,28.0,2.0,41.66972,-2.87845
+DU0011,downstream,Valdealvillo,hamlet,35.0,4.5,41.65022,-2.88951
+DU0011,downstream,Valdenarros,hamlet,14.0,4.5,41.5949,-2.99401
+DU0011,downstream,Santiuste,hamlet,11.0,4.5,41.61932,-2.95143
+DU0011,downstream,Torralba del Burgo,hamlet,7.0,4.5,41.63742,-2.92651
+DU0011,downstream,Velasco,hamlet,,4.5,41.61649,-2.97323
+DU0011,downstream,Osma,village,1220.0,4.5,41.58222,-3.08289
+DU0011,downstream,El Burgo de Osma,town,3637.0,4.5,41.58687,-3.06743
+DU0011,upstream,Muriel Viejo,village,73.0,4.7,41.78265,-2.91515
+DU0012,downstream,Olmosalbos,hamlet,8.0,0.0,42.23624,-3.66759
+DU0012,downstream,Revillarruz,village,314.0,0.0,42.2305,-3.65277
+DU0012,downstream,Saldaña de Burgos,village,182.0,0.0,42.25771,-3.68517
+DU0012,downstream,Cojóbar,hamlet,225.0,0.0,42.24642,-3.668
+DU0013,downstream,Hontangas,village,92.0,0.0,41.58265,-3.79583
+DU0013,downstream,Berlangas de Roa,village,202.0,3.4,41.68927,-3.87359
+DU0013,downstream,Hoyales de Roa,village,209.0,3.4,41.65911,-3.86264
+DU0013,downstream,Adrada de Haza,village,198.0,3.4,41.59499,-3.82257
+DU0013,downstream,Haza,village,32.0,3.4,41.62106,-3.83107
+DU0013,upstream,Torregalindo,village,129.0,3.4,41.58268,-3.75233
+DU0014,downstream,Berlangas de Roa,village,202.0,0.0,41.68927,-3.87359
+DU0014,downstream,Hoyales de Roa,village,209.0,0.0,41.65911,-3.86264
+DU0014,downstream,Hontangas,village,92.0,0.0,41.58265,-3.79583
+DU0014,downstream,Adrada de Haza,village,198.0,0.0,41.59499,-3.82257
+DU0014,downstream,Haza,village,32.0,0.0,41.62106,-3.83107
+DU0015,downstream,Blacos,village,36.0,0.0,41.68131,-2.85835
+DU0015,downstream,Torreblacos,village,28.0,2.0,41.66972,-2.87845
+DU0015,downstream,Valdealvillo,hamlet,35.0,4.5,41.65022,-2.88951
+DU0015,downstream,Valdenarros,hamlet,14.0,4.5,41.5949,-2.99401
+DU0015,downstream,Santiuste,hamlet,11.0,4.5,41.61932,-2.95143
+DU0015,downstream,Torralba del Burgo,hamlet,7.0,4.5,41.63742,-2.92651
+DU0015,downstream,Velasco,hamlet,,4.5,41.61649,-2.97323
+DU0015,downstream,Osma,village,1220.0,4.5,41.58222,-3.08289
+DU0015,downstream,El Burgo de Osma,town,3637.0,4.5,41.58687,-3.06743
+DU0015,upstream,Muriel Viejo,village,73.0,4.7,41.78265,-2.91515
+DU0017,downstream,Fuentenebro,village,136.0,0.0,41.52745,-3.75452
+DU0018,downstream,Portilla de la Reina,hamlet,52.0,0.0,43.04204,-4.85178
+DU0018,downstream,Llánaves de la Reina,hamlet,19.0,0.0,43.05407,-4.80005
+DU0019,downstream,Berlangas de Roa,village,202.0,0.0,41.68927,-3.87359
+DU0019,downstream,Hoyales de Roa,village,209.0,0.0,41.65911,-3.86264
+DU0019,downstream,Hontangas,village,92.0,0.0,41.58265,-3.79583
+DU0019,downstream,Adrada de Haza,village,198.0,0.0,41.59499,-3.82257
+DU0019,downstream,Haza,village,32.0,0.0,41.62106,-3.83107
+DU0020,downstream,Salamón,hamlet,22.0,0.0,42.9463,-5.13064
+DU0020,downstream,Lois,hamlet,61.0,0.0,42.98383,-5.14697
+DU0020,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0021,downstream,Salamón,hamlet,22.0,0.0,42.9463,-5.13064
+DU0021,downstream,Lois,hamlet,61.0,0.0,42.98383,-5.14697
+DU0021,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0022,downstream,Salamón,hamlet,22.0,0.0,42.9463,-5.13064
+DU0022,downstream,Lois,hamlet,61.0,0.0,42.98383,-5.14697
+DU0022,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0023,downstream,Salamón,hamlet,22.0,0.0,42.9463,-5.13064
+DU0023,downstream,Lois,hamlet,61.0,0.0,42.98383,-5.14697
+DU0023,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0024,downstream,Barriosuso,hamlet,18.0,0.0,42.64444,-4.62931
+DU0024,downstream,Buenavista de Valdavia,village,160.0,0.0,42.63806,-4.61455
+DU0025,downstream,Cubillas,hamlet,,4.0,41.43875,-5.22326
+DU0025,downstream,Cartago de Abajo,hamlet,,4.0,41.41629,-5.22964
+DU0026,downstream,Salamón,hamlet,22.0,0.0,42.9463,-5.13064
+DU0026,downstream,Lois,hamlet,61.0,0.0,42.98383,-5.14697
+DU0026,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0027,downstream,Prioro,village,312.0,0.0,42.89448,-4.96247
+DU0027,downstream,Morgovejo,hamlet,114.0,2.0,42.84627,-4.96052
+DU0027,downstream,La Sota de Valderrueda,hamlet,24.0,5.0,42.82507,-4.95211
+DU0027,downstream,Valderrueda,hamlet,86.0,5.0,42.81579,-4.94654
+DU0027,upstream,Prioro,village,312.0,2.0,42.89448,-4.96247
+DU0028,downstream,Salamón,hamlet,22.0,0.0,42.9463,-5.13064
+DU0028,downstream,Lois,hamlet,61.0,0.0,42.98383,-5.14697
+DU0028,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0029,downstream,Salamón,hamlet,22.0,0.0,42.9463,-5.13064
+DU0029,downstream,Lois,hamlet,61.0,0.0,42.98383,-5.14697
+DU0029,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0030,downstream,Garganta de los Hornos,hamlet,4.0,0.0,40.49426,-5.17032
+DU0030,downstream,Rivera de Corneja,hamlet,9.0,0.0,40.50267,-5.26698
+DU0030,downstream,Mesegar de Corneja,village,63.0,0.0,40.50142,-5.30165
+DU0030,downstream,Navacepedilla de Corneja,village,97.0,0.0,40.48581,-5.18434
+DU0030,downstream,Villafranca de la Sierra,village,128.0,0.0,40.49848,-5.23133
+DU0030,downstream,La Ribera,hamlet,2.0,0.0,40.49545,-5.21365
+DU0031,downstream,Santa Colomba de Curueño,village,73.0,0.0,42.75127,-5.41271
+DU0031,downstream,Gallegos de Curueño,hamlet,36.0,0.0,42.73685,-5.40755
+DU0031,downstream,Devesa de Curueño,hamlet,80.0,4.6,42.70211,-5.37178
+DU0031,downstream,Barrio de Nuestra Señora,hamlet,74.0,4.6,42.70841,-5.37901
+DU0031,downstream,Ambasaguas de Curueño,hamlet,72.0,4.6,42.71178,-5.37527
+DU0031,upstream,Sopeña de Curueño,hamlet,60.0,4.6,42.80934,-5.40513
+DU0031,upstream,Pardesivil,hamlet,17.0,4.6,42.79016,-5.41516
+DU0031,upstream,La Mata de Curueño,hamlet,46.0,4.6,42.77786,-5.41193
+DU0032,downstream,Boñar,village,1252.0,0.0,42.86677,-5.32332
+DU0032,downstream,Remellán,hamlet,2.0,0.0,42.89782,-5.31481
+DU0032,downstream,Cerecedo,hamlet,16.0,0.0,42.88696,-5.30508
+DU0032,downstream,La Mata de la Riba,hamlet,46.0,4.2,42.85275,-5.34106
+DU0032,downstream,Barrio de las Ollas,hamlet,38.0,4.2,42.86541,-5.33724
+DU0032,upstream,Valdecastillo,hamlet,23.0,4.2,42.90823,-5.31418
+DU0032,upstream,Remellán,hamlet,2.0,4.2,42.89782,-5.31481
+DU0033,downstream,Valderas,village,1491.0,0.0,42.07878,-5.44474
+DU0034,downstream,Lugán,hamlet,81.0,0.0,42.77051,-5.33627
+DU0034,upstream,Vegaquemada,village,85.0,1.6,42.81878,-5.33228
+DU0034,upstream,Palazuelo de Boñar,hamlet,97.0,1.6,42.83466,-5.33248
+DU0034,upstream,Candanedo de Boñar,hamlet,9.0,1.6,42.80287,-5.33946
+DU0034,upstream,Laíz de las Arrimadas,hamlet,12.0,1.6,42.81521,-5.31828
+DU0035,downstream,Lugán,hamlet,81.0,0.0,42.77051,-5.33627
+DU0036,downstream,Oville,hamlet,23.0,0.0,42.90856,-5.3479
+DU0036,downstream,Remellán,hamlet,2.0,0.0,42.89782,-5.31481
+DU0036,downstream,Boñar,village,1252.0,2.9,42.86677,-5.32332
+DU0036,downstream,Cerecedo,hamlet,16.0,2.9,42.88696,-5.30508
+DU0037,downstream,Villafañe,hamlet,174.0,0.0,42.55157,-5.4271
+DU0037,downstream,Palazuelo de Eslonza,hamlet,52.0,0.0,42.56648,-5.39494
+DU0037,downstream,Villarmún,hamlet,14.0,0.0,42.57607,-5.37282
+DU0037,downstream,Santa Olaja de Eslonza,hamlet,39.0,0.0,42.58134,-5.35476
+DU0037,downstream,Mellanzos,hamlet,22.0,0.0,42.59398,-5.32879
+DU0038,downstream,Vilecha,hamlet,969.0,0.0,42.54423,-5.56609
+DU0038,downstream,Villa de Soto,hamlet,171.0,0.0,42.50527,-5.53948
+DU0038,downstream,Vega de Infanzones,village,325.0,0.0,42.48125,-5.53303
+DU0038,downstream,Villarroañe,hamlet,160.0,0.0,42.48255,-5.51232
+DU0038,downstream,Santa Olaja de la Ribera,hamlet,215.0,0.0,42.55852,-5.55419
+DU0038,downstream,Castrillo de la Ribera,hamlet,178.0,0.0,42.54747,-5.54729
+DU0038,downstream,Marialba de la Ribera,hamlet,150.0,0.0,42.53383,-5.54311
+DU0038,downstream,Alija de la Ribera,hamlet,157.0,0.0,42.52285,-5.53422
+DU0038,downstream,Sotico,hamlet,19.0,0.0,42.52939,-5.55253
+DU0039,downstream,Villafañe,hamlet,174.0,0.0,42.55157,-5.4271
+DU0039,downstream,Palazuelo de Eslonza,hamlet,52.0,0.0,42.56648,-5.39494
+DU0039,downstream,Villarmún,hamlet,14.0,0.0,42.57607,-5.37282
+DU0039,downstream,Santa Olaja de Eslonza,hamlet,39.0,0.0,42.58134,-5.35476
+DU0039,downstream,Mellanzos,hamlet,22.0,0.0,42.59398,-5.32879
+DU0040,downstream,Vilecha,hamlet,969.0,0.0,42.54423,-5.56609
+DU0040,downstream,Villa de Soto,hamlet,171.0,0.0,42.50527,-5.53948
+DU0040,downstream,Vega de Infanzones,village,325.0,0.0,42.48125,-5.53303
+DU0040,downstream,Villarroañe,hamlet,160.0,0.0,42.48255,-5.51232
+DU0040,downstream,Santa Olaja de la Ribera,hamlet,215.0,0.0,42.55852,-5.55419
+DU0040,downstream,Castrillo de la Ribera,hamlet,178.0,0.0,42.54747,-5.54729
+DU0040,downstream,Marialba de la Ribera,hamlet,150.0,0.0,42.53383,-5.54311
+DU0040,downstream,Alija de la Ribera,hamlet,157.0,0.0,42.52285,-5.53422
+DU0040,downstream,Sotico,hamlet,19.0,0.0,42.52939,-5.55253
+DU0041,downstream,Vilecha,hamlet,969.0,1.5,42.54423,-5.56609
+DU0041,downstream,Villa de Soto,hamlet,171.0,1.5,42.50527,-5.53948
+DU0041,downstream,Vega de Infanzones,village,325.0,1.5,42.48125,-5.53303
+DU0041,downstream,Villarroañe,hamlet,160.0,1.5,42.48255,-5.51232
+DU0041,downstream,Santa Olaja de la Ribera,hamlet,215.0,1.5,42.55852,-5.55419
+DU0041,downstream,Castrillo de la Ribera,hamlet,178.0,1.5,42.54747,-5.54729
+DU0041,downstream,Marialba de la Ribera,hamlet,150.0,1.5,42.53383,-5.54311
+DU0041,downstream,Alija de la Ribera,hamlet,157.0,1.5,42.52285,-5.53422
+DU0041,downstream,Sotico,hamlet,19.0,1.5,42.52939,-5.55253
+DU0041,upstream,León,city,117498.0,1.5,42.599,-5.56824
+DU0042,downstream,León,city,117498.0,0.0,42.599,-5.56824
+DU0043,downstream,Vilecha,hamlet,969.0,4.6,42.54423,-5.56609
+DU0043,downstream,Villa de Soto,hamlet,171.0,4.6,42.50527,-5.53948
+DU0043,downstream,Vega de Infanzones,village,325.0,4.6,42.48125,-5.53303
+DU0043,downstream,Villarroañe,hamlet,160.0,4.6,42.48255,-5.51232
+DU0043,downstream,Santa Olaja de la Ribera,hamlet,215.0,4.6,42.55852,-5.55419
+DU0043,downstream,Castrillo de la Ribera,hamlet,178.0,4.6,42.54747,-5.54729
+DU0043,downstream,Marialba de la Ribera,hamlet,150.0,4.6,42.53383,-5.54311
+DU0043,downstream,Alija de la Ribera,hamlet,157.0,4.6,42.52285,-5.53422
+DU0043,downstream,Sotico,hamlet,19.0,4.6,42.52939,-5.55253
+DU0043,upstream,Villarrodrigo de las Regueras,village,1499.0,3.1,42.63491,-5.53497
+DU0043,upstream,Robledo de Torío,hamlet,429.0,3.1,42.65103,-5.52917
+DU0043,upstream,Villanueva del Árbol,hamlet,221.0,3.1,42.65844,-5.5274
+DU0043,upstream,Villamoros de las Regueras,hamlet,297.0,3.1,42.62041,-5.53531
+DU0044,downstream,León,city,117498.0,0.0,42.599,-5.56824
+DU0045,downstream,Naredo de Fenar,hamlet,110.0,0.0,42.82807,-5.52424
+DU0045,downstream,Robles de la Valcueva,village,240.0,0.0,42.83834,-5.50728
+DU0045,downstream,La Valcueva,hamlet,76.0,0.0,42.84738,-5.48667
+DU0045,downstream,Pardavé,hamlet,115.0,3.8,42.80757,-5.50495
+DU0045,downstream,Barrio de Arriba,hamlet,,3.8,42.81113,-5.50319
+DU0046,downstream,Vilecha,hamlet,969.0,0.0,42.54423,-5.56609
+DU0046,downstream,Villa de Soto,hamlet,171.0,0.0,42.50527,-5.53948
+DU0046,downstream,Vega de Infanzones,village,325.0,0.0,42.48125,-5.53303
+DU0046,downstream,Villarroañe,hamlet,160.0,0.0,42.48255,-5.51232
+DU0046,downstream,Santa Olaja de la Ribera,hamlet,215.0,0.0,42.55852,-5.55419
+DU0046,downstream,Castrillo de la Ribera,hamlet,178.0,0.0,42.54747,-5.54729
+DU0046,downstream,Marialba de la Ribera,hamlet,150.0,0.0,42.53383,-5.54311
+DU0046,downstream,Alija de la Ribera,hamlet,157.0,0.0,42.52285,-5.53422
+DU0046,downstream,Sotico,hamlet,19.0,0.0,42.52939,-5.55253
+DU0047,downstream,León,city,117498.0,0.0,42.599,-5.56824
+DU0048,downstream,Vilecha,hamlet,969.0,4.6,42.54423,-5.56609
+DU0048,downstream,Villa de Soto,hamlet,171.0,4.6,42.50527,-5.53948
+DU0048,downstream,Vega de Infanzones,village,325.0,4.6,42.48125,-5.53303
+DU0048,downstream,Villarroañe,hamlet,160.0,4.6,42.48255,-5.51232
+DU0048,downstream,Santa Olaja de la Ribera,hamlet,215.0,4.6,42.55852,-5.55419
+DU0048,downstream,Castrillo de la Ribera,hamlet,178.0,4.6,42.54747,-5.54729
+DU0048,downstream,Marialba de la Ribera,hamlet,150.0,4.6,42.53383,-5.54311
+DU0048,downstream,Alija de la Ribera,hamlet,157.0,4.6,42.52285,-5.53422
+DU0048,downstream,Sotico,hamlet,19.0,4.6,42.52939,-5.55253
+DU0048,upstream,Villarrodrigo de las Regueras,village,1499.0,3.1,42.63491,-5.53497
+DU0048,upstream,Robledo de Torío,hamlet,429.0,3.1,42.65103,-5.52917
+DU0048,upstream,Villanueva del Árbol,hamlet,221.0,3.1,42.65844,-5.5274
+DU0048,upstream,Villamoros de las Regueras,hamlet,297.0,3.1,42.62041,-5.53531
+DU0049,downstream,Vilecha,hamlet,969.0,4.6,42.54423,-5.56609
+DU0049,downstream,Villa de Soto,hamlet,171.0,4.6,42.50527,-5.53948
+DU0049,downstream,Vega de Infanzones,village,325.0,4.6,42.48125,-5.53303
+DU0049,downstream,Villarroañe,hamlet,160.0,4.6,42.48255,-5.51232
+DU0049,downstream,Santa Olaja de la Ribera,hamlet,215.0,4.6,42.55852,-5.55419
+DU0049,downstream,Castrillo de la Ribera,hamlet,178.0,4.6,42.54747,-5.54729
+DU0049,downstream,Marialba de la Ribera,hamlet,150.0,4.6,42.53383,-5.54311
+DU0049,downstream,Alija de la Ribera,hamlet,157.0,4.6,42.52285,-5.53422
+DU0049,downstream,Sotico,hamlet,19.0,4.6,42.52939,-5.55253
+DU0049,upstream,Villarrodrigo de las Regueras,village,1499.0,3.1,42.63491,-5.53497
+DU0049,upstream,Robledo de Torío,hamlet,429.0,3.1,42.65103,-5.52917
+DU0049,upstream,Villanueva del Árbol,hamlet,221.0,3.1,42.65844,-5.5274
+DU0049,upstream,Villamoros de las Regueras,hamlet,297.0,3.1,42.62041,-5.53531
+DU0051,downstream,Vilecha,hamlet,969.0,1.5,42.54423,-5.56609
+DU0051,downstream,Villa de Soto,hamlet,171.0,1.5,42.50527,-5.53948
+DU0051,downstream,Vega de Infanzones,village,325.0,1.5,42.48125,-5.53303
+DU0051,downstream,Villarroañe,hamlet,160.0,1.5,42.48255,-5.51232
+DU0051,downstream,Santa Olaja de la Ribera,hamlet,215.0,1.5,42.55852,-5.55419
+DU0051,downstream,Castrillo de la Ribera,hamlet,178.0,1.5,42.54747,-5.54729
+DU0051,downstream,Marialba de la Ribera,hamlet,150.0,1.5,42.53383,-5.54311
+DU0051,downstream,Alija de la Ribera,hamlet,157.0,1.5,42.52285,-5.53422
+DU0051,downstream,Sotico,hamlet,19.0,1.5,42.52939,-5.55253
+DU0051,upstream,León,city,117498.0,1.5,42.599,-5.56824
+DU0052,downstream,Pobladura de Pelayo García,village,369.0,0.0,42.306,-5.6852
+DU0053,downstream,Candemuela,hamlet,18.0,0.0,42.98557,-5.99753
+DU0053,downstream,San Emiliano,village,90.0,0.0,42.97132,-6.00052
+DU0053,downstream,Truébano de Babia,hamlet,25.0,3.7,42.94675,-6.01314
+DU0053,upstream,Torrebarrio,hamlet,116.0,2.8,43.00701,-5.99546
+DU0053,upstream,Genestosa,hamlet,25.0,2.8,43.00632,-6.00991
+DU0054,downstream,Quintana de Fon,hamlet,35.0,0.0,42.53043,-6.03474
+DU0054,downstream,Villamejil,village,119.0,0.0,42.56245,-6.02463
+DU0054,downstream,Sueros de Cepeda,hamlet,223.0,0.0,42.60954,-6.03644
+DU0054,downstream,Castrillos de Cepeda,hamlet,138.0,0.0,42.58353,-6.01835
+DU0054,downstream,Fontoria de Cepeda,hamlet,34.0,0.0,42.51786,-6.04036
+DU0054,downstream,Revilla,hamlet,9.0,0.0,42.53928,-6.03737
+DU0054,downstream,Cogorderos,hamlet,95.0,0.0,42.54397,-6.02892
+DU0054,downstream,Otero de Escarpizo,hamlet,58.0,0.0,42.51636,-6.06138
+DU0054,downstream,La Carrera de Otero,hamlet,101.0,0.0,42.50992,-6.04256
+DU0055,downstream,Quintana de Fon,hamlet,35.0,0.0,42.53043,-6.03474
+DU0055,downstream,Villamejil,village,119.0,0.0,42.56245,-6.02463
+DU0055,downstream,Sueros de Cepeda,hamlet,223.0,0.0,42.60954,-6.03644
+DU0055,downstream,Castrillos de Cepeda,hamlet,138.0,0.0,42.58353,-6.01835
+DU0055,downstream,Fontoria de Cepeda,hamlet,34.0,0.0,42.51786,-6.04036
+DU0055,downstream,Revilla,hamlet,9.0,0.0,42.53928,-6.03737
+DU0055,downstream,Cogorderos,hamlet,95.0,0.0,42.54397,-6.02892
+DU0055,downstream,Otero de Escarpizo,hamlet,58.0,0.0,42.51636,-6.06138
+DU0055,downstream,La Carrera de Otero,hamlet,101.0,0.0,42.50992,-6.04256
+DU0056,downstream,Quintana de Fon,hamlet,35.0,0.0,42.53043,-6.03474
+DU0056,downstream,Villamejil,village,119.0,0.0,42.56245,-6.02463
+DU0056,downstream,Sueros de Cepeda,hamlet,223.0,0.0,42.60954,-6.03644
+DU0056,downstream,Castrillos de Cepeda,hamlet,138.0,0.0,42.58353,-6.01835
+DU0056,downstream,Fontoria de Cepeda,hamlet,34.0,0.0,42.51786,-6.04036
+DU0056,downstream,Revilla,hamlet,9.0,0.0,42.53928,-6.03737
+DU0056,downstream,Cogorderos,hamlet,95.0,0.0,42.54397,-6.02892
+DU0056,downstream,Otero de Escarpizo,hamlet,58.0,0.0,42.51636,-6.06138
+DU0056,downstream,La Carrera de Otero,hamlet,101.0,0.0,42.50992,-6.04256
+DU0057,downstream,Quintana de Fon,hamlet,35.0,0.0,42.53043,-6.03474
+DU0057,downstream,Villamejil,village,119.0,0.0,42.56245,-6.02463
+DU0057,downstream,Sueros de Cepeda,hamlet,223.0,0.0,42.60954,-6.03644
+DU0057,downstream,Castrillos de Cepeda,hamlet,138.0,0.0,42.58353,-6.01835
+DU0057,downstream,Fontoria de Cepeda,hamlet,34.0,0.0,42.51786,-6.04036
+DU0057,downstream,Revilla,hamlet,9.0,0.0,42.53928,-6.03737
+DU0057,downstream,Cogorderos,hamlet,95.0,0.0,42.54397,-6.02892
+DU0057,downstream,Otero de Escarpizo,hamlet,58.0,0.0,42.51636,-6.06138
+DU0057,downstream,La Carrera de Otero,hamlet,101.0,0.0,42.50992,-6.04256
+DU0058,downstream,Rabanal de Luna,hamlet,28.0,0.0,42.93349,-5.97066
+DU0058,downstream,Villafeliz de Babia,hamlet,36.0,0.0,42.94599,-5.9828
+DU0058,downstream,Truébano de Babia,hamlet,25.0,0.0,42.94675,-6.01314
+DU0058,downstream,Sena de Luna,village,24.0,2.5,42.9291,-5.95248
+DU0058,upstream,Villasecino,hamlet,22.0,2.5,42.95183,-6.01924
+DU0058,upstream,Truébano de Babia,hamlet,25.0,2.5,42.94675,-6.01314
+DU0059,downstream,San Emiliano,village,90.0,0.0,42.97132,-6.00052
+DU0059,downstream,La Majua,hamlet,51.0,0.0,42.98142,-6.02468
+DU0060,downstream,Carneros,hamlet,109.0,0.0,42.47566,-6.04744
+DU0060,downstream,Sopeña de Carneros,hamlet,87.0,0.0,42.48745,-6.04659
+DU0060,upstream,Sopeña de Carneros,hamlet,87.0,2.2,42.48745,-6.04659
+DU0060,upstream,Villaobispo de Otero,village,52.0,2.2,42.50053,-6.05786
+DU0060,upstream,La Carrera de Otero,hamlet,101.0,2.2,42.50992,-6.04256
+DU0060,upstream,Otero de Escarpizo,hamlet,58.0,4.7,42.51636,-6.06138
+DU0062,downstream,Oteruelo de la Valduerna,hamlet,28.0,0.0,42.42025,-6.08897
+DU0062,downstream,Val de San Lorenzo,village,364.0,0.0,42.41665,-6.12074
+DU0062,downstream,Nistal,hamlet,253.0,0.0,42.42397,-6.00749
+DU0062,downstream,Cuevas,hamlet,11.0,0.0,42.418,-6.03455
+DU0062,downstream,Morales del Arcediano,hamlet,58.0,0.0,42.42072,-6.09729
+DU0062,downstream,Piedralba,hamlet,55.0,0.0,42.4245,-6.07293
+DU0063,downstream,Quintana de Fon,hamlet,35.0,0.0,42.53043,-6.03474
+DU0063,downstream,Villamejil,village,119.0,0.0,42.56245,-6.02463
+DU0063,downstream,Sueros de Cepeda,hamlet,223.0,0.0,42.60954,-6.03644
+DU0063,downstream,Castrillos de Cepeda,hamlet,138.0,0.0,42.58353,-6.01835
+DU0063,downstream,Fontoria de Cepeda,hamlet,34.0,0.0,42.51786,-6.04036
+DU0063,downstream,Revilla,hamlet,9.0,0.0,42.53928,-6.03737
+DU0063,downstream,Cogorderos,hamlet,95.0,0.0,42.54397,-6.02892
+DU0063,downstream,Otero de Escarpizo,hamlet,58.0,0.0,42.51636,-6.06138
+DU0063,downstream,La Carrera de Otero,hamlet,101.0,0.0,42.50992,-6.04256
+DU0064,downstream,Quintana de Fon,hamlet,35.0,0.0,42.53043,-6.03474
+DU0064,downstream,Villamejil,village,119.0,0.0,42.56245,-6.02463
+DU0064,downstream,Sueros de Cepeda,hamlet,223.0,0.0,42.60954,-6.03644
+DU0064,downstream,Castrillos de Cepeda,hamlet,138.0,0.0,42.58353,-6.01835
+DU0064,downstream,Fontoria de Cepeda,hamlet,34.0,0.0,42.51786,-6.04036
+DU0064,downstream,Revilla,hamlet,9.0,0.0,42.53928,-6.03737
+DU0064,downstream,Cogorderos,hamlet,95.0,0.0,42.54397,-6.02892
+DU0064,downstream,Otero de Escarpizo,hamlet,58.0,0.0,42.51636,-6.06138
+DU0064,downstream,La Carrera de Otero,hamlet,101.0,0.0,42.50992,-6.04256
+DU0065,downstream,Oteruelo de la Valduerna,hamlet,28.0,0.0,42.42025,-6.08897
+DU0065,downstream,Val de San Lorenzo,village,364.0,0.0,42.41665,-6.12074
+DU0065,downstream,Nistal,hamlet,253.0,0.0,42.42397,-6.00749
+DU0065,downstream,Cuevas,hamlet,11.0,0.0,42.418,-6.03455
+DU0065,downstream,Morales del Arcediano,hamlet,58.0,0.0,42.42072,-6.09729
+DU0065,downstream,Piedralba,hamlet,55.0,0.0,42.4245,-6.07293
+DU0066,downstream,San Martín del Agostedo,hamlet,56.0,0.0,42.43836,-6.17414
+DU0066,downstream,Val de San Román,hamlet,85.0,0.0,42.42795,-6.14276
+DU0066,downstream,Val de San Lorenzo,village,364.0,3.9,42.41665,-6.12074
+DU0066,upstream,Pedredo,hamlet,29.0,3.9,42.44623,-6.20104
+DU0066,upstream,Turienzo de Los Caballeros,hamlet,13.0,3.9,42.45042,-6.26473
+DU0066,upstream,Santa Colomba de Somoza,village,94.0,3.9,42.44436,-6.24199
+DU0066,upstream,Tabladillo,hamlet,21.0,3.9,42.43306,-6.23192
+DU0066,upstream,Murias de Pedredo,hamlet,32.0,3.9,42.43444,-6.20178
+DU0066,upstream,San Martín del Agostedo,hamlet,56.0,3.9,42.43836,-6.17414
+DU0067,downstream,Espadaña,village,26.0,0.0,41.06224,-6.28527
+DU0067,downstream,Villargordo,hamlet,18.0,0.0,41.08073,-6.32774
+DU0067,downstream,Barrio de los Prietos,hamlet,,0.0,41.05611,-6.28815
+DU0068,downstream,Sanchón de la Ribera,village,50.0,0.0,41.0884,-6.41378
+DU0068,downstream,Puertas,village,15.0,0.0,41.0972,-6.28696
+DU0068,downstream,Brincones,village,56.0,0.0,41.11468,-6.34793
+DU0068,downstream,Carrasco,hamlet,16.0,0.0,41.10607,-6.38639
+DU0069,downstream,Sanchón de la Ribera,village,50.0,0.0,41.0884,-6.41378
+DU0069,downstream,Puertas,village,15.0,0.0,41.0972,-6.28696
+DU0069,downstream,Brincones,village,56.0,0.0,41.11468,-6.34793
+DU0069,downstream,Carrasco,hamlet,16.0,0.0,41.10607,-6.38639
+DU0070,downstream,Peralejos de Abajo,village,168.0,0.0,41.00427,-6.36205
+DU0071,downstream,Sanchón de la Ribera,village,50.0,0.0,41.0884,-6.41378
+DU0071,downstream,Puertas,village,15.0,0.0,41.0972,-6.28696
+DU0071,downstream,Brincones,village,56.0,0.0,41.11468,-6.34793
+DU0071,downstream,Carrasco,hamlet,16.0,0.0,41.10607,-6.38639
+DU0072,downstream,Corporales,hamlet,97.0,0.0,42.31011,-6.45608
+DU0072,downstream,Baíllo / Vayellu,hamlet,18.0,0.0,42.2843,-6.46296
+DU0073,downstream,Corporales,hamlet,97.0,0.0,42.31011,-6.45608
+DU0073,downstream,Baíllo / Vayellu,hamlet,18.0,0.0,42.2843,-6.46296
+DU0075,downstream,Sanchón de la Ribera,village,50.0,0.0,41.0884,-6.41378
+DU0075,downstream,Puertas,village,15.0,0.0,41.0972,-6.28696
+DU0075,downstream,Brincones,village,56.0,0.0,41.11468,-6.34793
+DU0075,downstream,Carrasco,hamlet,16.0,0.0,41.10607,-6.38639
+DU0076,downstream,Corporales,hamlet,97.0,0.0,42.31011,-6.45608
+DU0076,downstream,Baíllo / Vayellu,hamlet,18.0,0.0,42.2843,-6.46296
+DU0077,downstream,Corporales,hamlet,97.0,0.0,42.31011,-6.45608
+DU0077,downstream,Baíllo / Vayellu,hamlet,18.0,0.0,42.2843,-6.46296
+DU0079,downstream,Pedro Álvaro,hamlet,8.0,0.0,40.89251,-6.43617
+DU0079,downstream,Villares de Yeltes,village,90.0,0.0,40.86693,-6.41327
+DU0080,downstream,Las Uces,hamlet,29.0,0.0,41.09416,-6.47513
+DU0081,downstream,Las Uces,hamlet,29.0,0.0,41.09416,-6.47513
+DU0082,upstream,Pedro Álvaro,hamlet,8.0,2.7,40.89251,-6.43617
+DU0082,upstream,Villares de Yeltes,village,90.0,2.7,40.86693,-6.41327
+DU0084,downstream,Osoño,hamlet,26.0,0.0,41.93586,-7.36981
+DU0084,downstream,A Bemposta,hamlet,43.0,0.0,41.93638,-7.37841
+DU0084,downstream,Ábedes,hamlet,314.0,0.0,41.93822,-7.40981
+DU0084,downstream,As Cavadas,hamlet,,0.0,41.9307,-7.37537
+DU0085,downstream,Albarellos,village,434.0,0.0,41.94781,-7.49656
+DU0085,downstream,Vilaza,hamlet,441.0,0.0,41.93207,-7.48833
+DU0085,downstream,A Portela,hamlet,,0.0,41.91916,-7.47486
+DU0088,downstream,Canaleja,hamlet,14.0,0.0,40.33297,-5.56873
+DU0088,downstream,Solana de Ávila,village,29.0,0.0,40.31545,-5.61224
+DU0088,downstream,Los Narros,hamlet,13.0,0.0,40.32732,-5.59769
+DU0088,downstream,Navalmoro,hamlet,7.0,4.5,40.34593,-5.55907
+DU0088,downstream,La Carrera,village,102.0,4.5,40.34778,-5.55497
+DU0088,downstream,El Barco de Ávila,village,2317.0,4.5,40.35774,-5.52312
+DU0088,upstream,Santiago de Aravalle,hamlet,24.0,4.5,40.30523,-5.62022
+DU0088,upstream,Solana de Ávila,village,29.0,4.5,40.31545,-5.61224
+DU0089,downstream,Piña de Esgueva,village,303.0,0.0,41.72826,-4.42854
+DU0089,downstream,Olmos de Esgueva,village,191.0,0.0,41.68783,-4.5225
+DU0089,downstream,Villarmentero de Esgueva,village,100.0,0.0,41.68543,-4.54674
+DU0089,downstream,Villanueva de los Infantes,village,116.0,0.0,41.70322,-4.48318
+DU0090,downstream,Lugán,hamlet,81.0,0.0,42.77051,-5.33627
+DU0090,upstream,Vegaquemada,village,85.0,1.6,42.81878,-5.33228
+DU0090,upstream,Palazuelo de Boñar,hamlet,97.0,1.6,42.83466,-5.33248
+DU0090,upstream,Candanedo de Boñar,hamlet,9.0,1.6,42.80287,-5.33946
+DU0090,upstream,Laíz de las Arrimadas,hamlet,12.0,1.6,42.81521,-5.31828
+DU0091,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0091,downstream,Las Muñecas,hamlet,5.0,0.0,42.85331,-5.02729
+DU0091,downstream,Puente Almuhey,village,176.0,2.2,42.78596,-4.97454
+DU0091,downstream,Renedo de Valdetuéjar,hamlet,14.0,2.2,42.81393,-5.00024
+DU0091,downstream,Taranilla,hamlet,89.0,2.2,42.79709,-4.9804
+DU0091,downstream,San Martín de Valdetuéjar,hamlet,25.0,2.2,42.80962,-4.99323
+DU0092,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0092,downstream,Las Muñecas,hamlet,5.0,0.0,42.85331,-5.02729
+DU0092,downstream,Puente Almuhey,village,176.0,2.2,42.78596,-4.97454
+DU0092,downstream,Renedo de Valdetuéjar,hamlet,14.0,2.2,42.81393,-5.00024
+DU0092,downstream,Taranilla,hamlet,89.0,2.2,42.79709,-4.9804
+DU0092,downstream,San Martín de Valdetuéjar,hamlet,25.0,2.2,42.80962,-4.99323
+DU0094,downstream,Cogeces de Íscar,village,133.0,0.0,41.40628,-4.54528
+DU0094,downstream,Mojados,village,2729.0,0.0,41.43059,-4.66437
+DU0094,downstream,Megeces,village,420.0,0.0,41.40716,-4.56667
+DU0095,downstream,Puente Almuhey,village,176.0,0.0,42.78596,-4.97454
+DU0095,downstream,Renedo de Valdetuéjar,hamlet,14.0,0.0,42.81393,-5.00024
+DU0095,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0095,downstream,Taranilla,hamlet,89.0,0.0,42.79709,-4.9804
+DU0095,downstream,San Martín de Valdetuéjar,hamlet,25.0,0.0,42.80962,-4.99323
+DU0096,downstream,Burón,village,67.0,0.0,43.02448,-5.05146
+DU0096,downstream,Liegos,hamlet,35.0,0.0,43.02452,-5.0759
+DU0096,downstream,Lario,hamlet,69.0,0.0,43.03887,-5.09479
+DU0096,upstream,Acebedo,village,103.0,3.2,43.03919,-5.11597
+DU0096,upstream,Lario,hamlet,69.0,3.2,43.03887,-5.09479
+DU0097,downstream,Tonín de Arbas,hamlet,23.0,0.0,43.0045,-5.68726
+DU0097,downstream,Camplongo de Arbas,hamlet,20.0,0.0,42.98571,-5.68802
+DU0097,downstream,Villanueva de la Tercia,hamlet,37.0,3.2,42.96494,-5.66747
+DU0097,upstream,Tonín de Arbas,hamlet,23.0,2.3,43.0045,-5.68726
+DU0097,upstream,Pendilla de Arbas,hamlet,23.0,2.3,43.02543,-5.70324
+DU0099,downstream,Lugueros,village,113.0,0.0,42.97312,-5.41239
+DU0099,downstream,Tolibia de Abajo,hamlet,67.0,0.0,42.96626,-5.40302
+DU0099,upstream,Cerulleda,hamlet,45.0,3.7,43.00077,-5.42567
+DU0099,upstream,Redipuertas,hamlet,27.0,3.7,43.01336,-5.44505
+DU0100,downstream,Bayubas de Arriba,village,38.0,0.0,41.55712,-2.88718
+DU0100,downstream,Bayubas de Abajo,village,136.0,0.0,41.52731,-2.8959
+DU0100,downstream,Barrio de la Estación,hamlet,3.0,0.0,41.49732,-2.89061
+DU0102,downstream,Peque,village,108.0,0.0,42.07286,-6.27478
+DU0102,downstream,Muelas de los Caballeros,village,117.0,0.0,42.12999,-6.33534
+DU0103,downstream,Santa Catalina de Somoza,hamlet,45.0,0.0,42.45494,-6.15898
+DU0103,downstream,Castrillo de los Polvazares,hamlet,98.0,0.0,42.46464,-6.12797
+DU0103,downstream,Astorga,town,9891.0,3.9,42.4554,-6.05292
+DU0103,downstream,Murias de Rechivaldo,hamlet,109.0,3.9,42.46012,-6.10605
+DU0103,downstream,Valdeviejas,hamlet,139.0,3.9,42.46217,-6.07904
+DU0104,downstream,Villamanín de la Tercia,village,254.0,0.0,42.9365,-5.65655
+DU0104,downstream,Velilla de la Tercia,hamlet,5.0,0.0,42.94767,-5.63584
+DU0104,downstream,Fontún de la Tercia,hamlet,41.0,0.0,42.94202,-5.64602
+DU0104,downstream,Ventosilla de la Tercia,hamlet,57.0,0.0,42.94083,-5.66222
+DU0104,downstream,Ciñera,hamlet,671.0,2.5,42.88429,-5.63704
+DU0104,downstream,Santa Lucía de Gordón,hamlet,364.0,2.5,42.87475,-5.63727
+DU0104,downstream,Villasimpliz,hamlet,48.0,2.5,42.91409,-5.65538
+DU0104,downstream,La Vid,hamlet,127.0,2.5,42.89332,-5.64043
+DU0105,downstream,Segovia,city,49579.0,0.0,40.94812,-4.11721
+DU0106,downstream,Peque,village,108.0,0.0,42.07286,-6.27478
+DU0106,downstream,Santa Eulalia del Río Negro,hamlet,76.0,0.0,42.03135,-6.26859
+DU0106,downstream,Rionegro del Puente,village,92.0,4.0,42.00559,-6.22811
+DU0106,downstream,Valleluengo,hamlet,8.0,4.0,42.0266,-6.23225
+DU0107,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0107,downstream,Las Muñecas,hamlet,5.0,0.0,42.85331,-5.02729
+DU0107,downstream,Puente Almuhey,village,176.0,2.2,42.78596,-4.97454
+DU0107,downstream,Renedo de Valdetuéjar,hamlet,14.0,2.2,42.81393,-5.00024
+DU0107,downstream,Taranilla,hamlet,89.0,2.2,42.79709,-4.9804
+DU0107,downstream,San Martín de Valdetuéjar,hamlet,25.0,2.2,42.80962,-4.99323
+DU0108,downstream,Castroañe,hamlet,28.0,0.0,42.54669,-5.0541
+DU0108,downstream,Villamartín de Don Sancho,village,131.0,0.0,42.56859,-5.05971
+DU0108,downstream,Villaselán,village,11.0,0.0,42.56104,-5.04752
+DU0108,downstream,Santa María del Río,hamlet,74.0,2.9,42.52829,-5.04775
+DU0108,downstream,Villacerán,hamlet,9.0,2.9,42.52361,-5.03364
+DU0108,upstream,Villaverde de Arcayos,hamlet,96.0,2.9,42.60692,-5.03843
+DU0108,upstream,Arcayos,hamlet,15.0,2.9,42.59252,-5.04403
+DU0109,downstream,Valdealvillo,hamlet,35.0,0.0,41.65022,-2.88951
+DU0109,downstream,Valdenarros,hamlet,14.0,0.0,41.5949,-2.99401
+DU0109,downstream,Santiuste,hamlet,11.0,0.0,41.61932,-2.95143
+DU0109,downstream,Torralba del Burgo,hamlet,7.0,0.0,41.63742,-2.92651
+DU0109,downstream,Velasco,hamlet,,0.0,41.61649,-2.97323
+DU0109,downstream,Osma,village,1220.0,0.0,41.58222,-3.08289
+DU0109,downstream,El Burgo de Osma,town,3637.0,0.0,41.58687,-3.06743
+DU0110,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0110,downstream,La Mata de Monteagudo,hamlet,20.0,0.0,42.83912,-5.04757
+DU0110,downstream,Puente Almuhey,village,176.0,1.2,42.78596,-4.97454
+DU0110,downstream,Renedo de Valdetuéjar,hamlet,14.0,1.2,42.81393,-5.00024
+DU0110,downstream,Taranilla,hamlet,89.0,1.2,42.79709,-4.9804
+DU0110,downstream,San Martín de Valdetuéjar,hamlet,25.0,1.2,42.80962,-4.99323
+DU0111,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0111,downstream,La Mata de Monteagudo,hamlet,20.0,0.0,42.83912,-5.04757
+DU0111,downstream,Puente Almuhey,village,176.0,1.2,42.78596,-4.97454
+DU0111,downstream,Renedo de Valdetuéjar,hamlet,14.0,1.2,42.81393,-5.00024
+DU0111,downstream,Taranilla,hamlet,89.0,1.2,42.79709,-4.9804
+DU0111,downstream,San Martín de Valdetuéjar,hamlet,25.0,1.2,42.80962,-4.99323
+DU0112,downstream,La Magdalena,village,,0.0,42.78442,-5.80349
+DU0112,downstream,Garaño,hamlet,45.0,0.0,42.79214,-5.81035
+DU0112,downstream,Canales,hamlet,378.0,0.0,42.78156,-5.81027
+DU0112,upstream,Mora de Luna,hamlet,57.0,3.4,42.82071,-5.84563
+DU0112,upstream,Vega de Caballeros,hamlet,45.0,3.4,42.8131,-5.83652
+DU0113,downstream,Vegacervera,village,109.0,0.0,42.88604,-5.53445
+DU0113,downstream,Coladilla,hamlet,55.0,0.0,42.8845,-5.55796
+DU0113,downstream,Serrilla,hamlet,42.0,2.6,42.87139,-5.5272
+DU0113,downstream,Villalfeide,hamlet,87.0,2.6,42.88024,-5.51504
+DU0113,downstream,Matallana de Torío,hamlet,82.0,5.0,42.86659,-5.52064
+DU0114,downstream,Valderas,village,1491.0,0.0,42.07878,-5.44474
+DU0115,downstream,Montejo de la Vega de la Serrezuela,village,122.0,0.0,41.54899,-3.65198
+DU0116,downstream,Campo de la Mediana,hamlet,3.0,0.0,42.98918,-5.58039
+DU0116,downstream,Villanueva de Pontedo,hamlet,28.0,0.0,42.97806,-5.57838
+DU0116,downstream,Pontedo,hamlet,28.0,0.0,42.97387,-5.5651
+DU0116,downstream,Cármenes,village,103.0,1.5,42.95908,-5.57175
+DU0116,downstream,Valverdín,hamlet,11.0,2.9,42.9499,-5.54686
+DU0116,downstream,Almuzara,hamlet,5.0,2.9,42.95118,-5.56049
+DU0116,upstream,Piornedo,hamlet,11.0,1.5,43.00314,-5.5847
+DU0116,upstream,Campo de la Mediana,hamlet,3.0,1.5,42.98918,-5.58039
+DU0116,upstream,Villanueva de Pontedo,hamlet,28.0,1.5,42.97806,-5.57838
+DU0116,upstream,Piedrafita de la Mediana,hamlet,16.0,3.3,43.00996,-5.59493
+DU0117,downstream,Los Barrios de Luna,village,81.0,0.0,42.84495,-5.86175
+DU0117,downstream,Mora de Luna,hamlet,57.0,2.5,42.82071,-5.84563
+DU0117,downstream,Vega de Caballeros,hamlet,45.0,2.5,42.8131,-5.83652
+DU0118,downstream,Mora de Luna,hamlet,57.0,0.0,42.82071,-5.84563
+DU0118,downstream,Vega de Caballeros,hamlet,45.0,0.0,42.8131,-5.83652
+DU0118,downstream,Los Barrios de Luna,village,81.0,0.0,42.84495,-5.86175
+DU0118,upstream,Los Barrios de Luna,village,81.0,4.7,42.84495,-5.86175
+DU0119,downstream,Villamanín de la Tercia,village,254.0,0.0,42.9365,-5.65655
+DU0119,downstream,Ciñera,hamlet,671.0,0.0,42.88429,-5.63704
+DU0119,downstream,Santa Lucía de Gordón,hamlet,364.0,0.0,42.87475,-5.63727
+DU0119,downstream,Villasimpliz,hamlet,48.0,0.0,42.91409,-5.65538
+DU0119,downstream,La Vid,hamlet,127.0,0.0,42.89332,-5.64043
+DU0120,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0120,downstream,La Mata de Monteagudo,hamlet,20.0,0.0,42.83912,-5.04757
+DU0120,downstream,Puente Almuhey,village,176.0,1.2,42.78596,-4.97454
+DU0120,downstream,Renedo de Valdetuéjar,hamlet,14.0,1.2,42.81393,-5.00024
+DU0120,downstream,Taranilla,hamlet,89.0,1.2,42.79709,-4.9804
+DU0120,downstream,San Martín de Valdetuéjar,hamlet,25.0,1.2,42.80962,-4.99323
+DU0121,downstream,Vegacervera,village,109.0,0.0,42.88604,-5.53445
+DU0121,downstream,Serrilla,hamlet,42.0,0.0,42.87139,-5.5272
+DU0121,downstream,Villalfeide,hamlet,87.0,0.0,42.88024,-5.51504
+DU0121,downstream,Matallana de Torío,hamlet,82.0,2.4,42.86659,-5.52064
+DU0121,upstream,Vegacervera,village,109.0,2.4,42.88604,-5.53445
+DU0121,upstream,Felmín,hamlet,11.0,2.4,42.91846,-5.54048
+DU0122,downstream,Vegacervera,village,109.0,0.0,42.88604,-5.53445
+DU0122,downstream,Felmín,hamlet,11.0,0.0,42.91846,-5.54048
+DU0122,downstream,Serrilla,hamlet,42.0,2.5,42.87139,-5.5272
+DU0122,downstream,Villalfeide,hamlet,87.0,2.5,42.88024,-5.51504
+DU0122,downstream,Matallana de Torío,hamlet,82.0,5.0,42.86659,-5.52064
+DU0122,upstream,Felmín,hamlet,11.0,2.5,42.91846,-5.54048
+DU0122,upstream,Getino,hamlet,20.0,3.1,42.93511,-5.54184
+DU0122,upstream,Gete,hamlet,33.0,3.1,42.93094,-5.55478
+DU0123,downstream,La Riba,hamlet,16.0,0.0,42.71706,-5.02002
+DU0123,downstream,Cabrera de Almanza,hamlet,10.0,0.0,42.72313,-5.00307
+DU0123,downstream,La Vega de Almanza,hamlet,17.0,0.0,42.73211,-5.00603
+DU0123,downstream,Cebanico,village,15.0,0.0,42.72499,-5.02589
+DU0123,downstream,Quintanilla de Almanza,hamlet,12.0,0.0,42.75126,-5.00671
+DU0123,downstream,Villamorisca,hamlet,26.0,0.0,42.75611,-4.99719
+DU0123,downstream,Carrizal,hamlet,38.0,0.0,42.77453,-4.98294
+DU0124,downstream,Carrizal,hamlet,38.0,0.0,42.77453,-4.98294
+DU0124,downstream,La Riba,hamlet,16.0,2.4,42.71706,-5.02002
+DU0124,downstream,Cabrera de Almanza,hamlet,10.0,2.4,42.72313,-5.00307
+DU0124,downstream,La Vega de Almanza,hamlet,17.0,2.4,42.73211,-5.00603
+DU0124,downstream,Cebanico,village,15.0,2.4,42.72499,-5.02589
+DU0124,downstream,Quintanilla de Almanza,hamlet,12.0,2.4,42.75126,-5.00671
+DU0124,downstream,Villamorisca,hamlet,26.0,2.4,42.75611,-4.99719
+DU0125,downstream,Puente Almuhey,village,176.0,0.0,42.78596,-4.97454
+DU0125,downstream,Renedo de Valdetuéjar,hamlet,14.0,0.0,42.81393,-5.00024
+DU0125,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0125,downstream,Taranilla,hamlet,89.0,0.0,42.79709,-4.9804
+DU0125,downstream,San Martín de Valdetuéjar,hamlet,25.0,0.0,42.80962,-4.99323
+DU0126,downstream,Berlangas de Roa,village,202.0,0.0,41.68927,-3.87359
+DU0126,downstream,Hoyales de Roa,village,209.0,0.0,41.65911,-3.86264
+DU0126,downstream,Hontangas,village,92.0,0.0,41.58265,-3.79583
+DU0126,downstream,Adrada de Haza,village,198.0,0.0,41.59499,-3.82257
+DU0126,downstream,Haza,village,32.0,0.0,41.62106,-3.83107
+DU0127,downstream,La Hija de Dios,village,79.0,0.0,40.52988,-4.96781
+DU0128,downstream,La Hija de Dios,village,79.0,0.0,40.52988,-4.96781
+DU0129,downstream,La Hija de Dios,village,79.0,0.0,40.52988,-4.96781
+DU0130,downstream,La Hija de Dios,village,79.0,0.0,40.52988,-4.96781
+DU0131,downstream,Aldehuela de Calatañazor,hamlet,5.0,0.0,41.71546,-2.78214
+DU0131,downstream,Blacos,village,36.0,0.0,41.68131,-2.85835
+DU0131,downstream,Calatañazor,village,30.0,0.0,41.69883,-2.81867
+DU0132,downstream,Piedrafita de la Mediana,hamlet,16.0,0.0,43.00996,-5.59493
+DU0132,downstream,Piornedo,hamlet,11.0,0.5,43.00314,-5.5847
+DU0132,downstream,Campo de la Mediana,hamlet,3.0,0.5,42.98918,-5.58039
+DU0132,downstream,Villanueva de Pontedo,hamlet,28.0,2.2,42.97806,-5.57838
+DU0132,downstream,Pontedo,hamlet,28.0,4.1,42.97387,-5.5651
+DU0133,downstream,Palaciosrubios,village,281.0,0.0,41.05235,-5.19487
+DU0133,downstream,Villaflores,village,256.0,0.0,41.08447,-5.23335
+DU0134,downstream,La Riba,hamlet,16.0,0.0,42.71706,-5.02002
+DU0134,downstream,Cabrera de Almanza,hamlet,10.0,0.0,42.72313,-5.00307
+DU0134,downstream,La Vega de Almanza,hamlet,17.0,0.0,42.73211,-5.00603
+DU0134,downstream,Cebanico,village,15.0,0.0,42.72499,-5.02589
+DU0134,downstream,Quintanilla de Almanza,hamlet,12.0,0.0,42.75126,-5.00671
+DU0134,downstream,Villamorisca,hamlet,26.0,0.0,42.75611,-4.99719
+DU0134,downstream,Carrizal,hamlet,38.0,0.0,42.77453,-4.98294
+DU0135,downstream,Puente Almuhey,village,176.0,0.0,42.78596,-4.97454
+DU0135,downstream,Valderrueda,hamlet,86.0,0.0,42.81579,-4.94654
+DU0135,downstream,Soto de Valderrueda,hamlet,20.0,0.0,42.80089,-4.9521
+DU0135,downstream,Carrizal,hamlet,38.0,4.7,42.77453,-4.98294
+DU0135,upstream,Morgovejo,hamlet,114.0,3.1,42.84627,-4.96052
+DU0135,upstream,La Sota de Valderrueda,hamlet,24.0,3.1,42.82507,-4.95211
+DU0135,upstream,Valderrueda,hamlet,86.0,3.1,42.81579,-4.94654
+DU0136,downstream,Olmosalbos,hamlet,8.0,0.0,42.23624,-3.66759
+DU0136,downstream,Revillarruz,village,314.0,0.0,42.2305,-3.65277
+DU0136,downstream,Saldaña de Burgos,village,182.0,0.0,42.25771,-3.68517
+DU0136,downstream,Cojóbar,hamlet,225.0,0.0,42.24642,-3.668
+DU0137,downstream,Prioro,village,312.0,0.0,42.89448,-4.96247
+DU0137,downstream,Morgovejo,hamlet,114.0,3.1,42.84627,-4.96052
+DU0138,downstream,La Hija de Dios,village,79.0,0.0,40.52988,-4.96781
+DU0139,downstream,La Hija de Dios,village,79.0,0.0,40.52988,-4.96781
+DU0140,downstream,La Hija de Dios,village,79.0,0.0,40.52988,-4.96781
+DU0141,downstream,Villarrodrigo de las Regueras,village,1499.0,0.0,42.63491,-5.53497
+DU0141,downstream,Robledo de Torío,hamlet,429.0,0.0,42.65103,-5.52917
+DU0141,downstream,Villanueva del Árbol,hamlet,221.0,0.0,42.65844,-5.5274
+DU0141,downstream,Villamoros de las Regueras,hamlet,297.0,0.0,42.62041,-5.53531
+DU0142,downstream,Peque,village,108.0,0.0,42.07286,-6.27478
+DU0142,downstream,Muelas de los Caballeros,village,117.0,0.0,42.12999,-6.33534
+DU0143,downstream,Remolina,hamlet,25.0,0.0,42.91437,-5.05869
+DU0143,downstream,Las Salas,hamlet,36.0,2.6,42.93563,-5.10416
+DU0144,downstream,Correcillas,hamlet,17.0,0.0,42.88537,-5.45368
+DU0144,downstream,Serrilla,hamlet,42.0,0.0,42.87139,-5.5272
+DU0144,downstream,Villalfeide,hamlet,87.0,0.0,42.88024,-5.51504
+DU0145,downstream,Villaescusa de las Torres,hamlet,11.0,0.0,42.75905,-4.2529
+DU0145,downstream,Aguilar de Campoo,town,6221.0,0.0,42.79284,-4.26054
+DU0146,downstream,Puente Almuhey,village,176.0,0.0,42.78596,-4.97454
+DU0146,downstream,Renedo de Valdetuéjar,hamlet,14.0,0.0,42.81393,-5.00024
+DU0146,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0146,downstream,Taranilla,hamlet,89.0,0.0,42.79709,-4.9804
+DU0146,downstream,San Martín de Valdetuéjar,hamlet,25.0,0.0,42.80962,-4.99323
+DU0147,downstream,Zorita,hamlet,11.0,0.0,41.04289,-5.7553
+DU0147,downstream,Valverdón,village,251.0,0.0,41.04685,-5.76957
+DU0147,downstream,El Pino de Tormes,village,135.0,0.0,41.03951,-5.7928
+DU0148,downstream,Juzbado,village,177.0,0.0,41.07755,-5.86098
+DU0148,downstream,Torrecilla del Río,hamlet,7.0,0.0,41.06395,-5.87578
+DU0149,downstream,Puente Almuhey,village,176.0,0.0,42.78596,-4.97454
+DU0149,downstream,Renedo de Valdetuéjar,hamlet,14.0,0.0,42.81393,-5.00024
+DU0149,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0149,downstream,Taranilla,hamlet,89.0,0.0,42.79709,-4.9804
+DU0149,downstream,San Martín de Valdetuéjar,hamlet,25.0,0.0,42.80962,-4.99323
+DU0150,downstream,Sabero,village,488.0,0.0,42.83552,-5.14825
+DU0150,downstream,Olleros de Sabero,hamlet,374.0,0.0,42.8308,-5.1788
+DU0150,downstream,Sahelices de Sabero,hamlet,94.0,0.0,42.83478,-5.16333
+DU0151,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0151,downstream,La Mata de Monteagudo,hamlet,20.0,0.0,42.83912,-5.04757
+DU0151,downstream,Puente Almuhey,village,176.0,1.2,42.78596,-4.97454
+DU0151,downstream,Renedo de Valdetuéjar,hamlet,14.0,1.2,42.81393,-5.00024
+DU0151,downstream,Taranilla,hamlet,89.0,1.2,42.79709,-4.9804
+DU0151,downstream,San Martín de Valdetuéjar,hamlet,25.0,1.2,42.80962,-4.99323
+DU0152,downstream,Horcajo de las Torres,village,425.0,0.0,41.06486,-5.09044
+DU0152,upstream,San Cristobal de Trabancos,hamlet,17.0,4.2,40.98998,-5.07981
+DU0152,upstream,Rasueros,village,134.0,4.2,41.02326,-5.07427
+DU0152,upstream,El Ajo,hamlet,33.0,4.2,40.9658,-5.0802
+DU0153,downstream,Campo de la Mediana,hamlet,3.0,0.0,42.98918,-5.58039
+DU0153,downstream,Villanueva de Pontedo,hamlet,28.0,0.0,42.97806,-5.57838
+DU0153,downstream,Pontedo,hamlet,28.0,0.0,42.97387,-5.5651
+DU0153,downstream,Cármenes,village,103.0,1.5,42.95908,-5.57175
+DU0153,downstream,Valverdín,hamlet,11.0,2.9,42.9499,-5.54686
+DU0153,downstream,Almuzara,hamlet,5.0,2.9,42.95118,-5.56049
+DU0153,upstream,Piornedo,hamlet,11.0,1.5,43.00314,-5.5847
+DU0153,upstream,Campo de la Mediana,hamlet,3.0,1.5,42.98918,-5.58039
+DU0153,upstream,Villanueva de Pontedo,hamlet,28.0,1.5,42.97806,-5.57838
+DU0153,upstream,Piedrafita de la Mediana,hamlet,16.0,3.3,43.00996,-5.59493
+DU0154,downstream,Palaciosrubios,village,281.0,0.0,41.05235,-5.19487
+DU0154,downstream,Villaflores,village,256.0,0.0,41.08447,-5.23335
+DU0155,downstream,Villar del Monte / Villar,hamlet,15.0,0.0,42.23255,-6.32852
+DU0155,downstream,Manzaneda,hamlet,26.0,0.0,42.26091,-6.31863
+DU0156,downstream,Lugueros,village,113.0,0.0,42.97312,-5.41239
+DU0156,downstream,Redilluera,hamlet,33.0,0.0,42.9712,-5.46184
+DU0156,downstream,Llamazares,hamlet,21.0,0.0,42.96765,-5.4444
+DU0156,downstream,Tolibia de Abajo,hamlet,67.0,0.0,42.96626,-5.40302
+DU0157,downstream,Berlanga de Duero,village,705.0,0.0,41.46619,-2.86088
+DU0157,downstream,Ciruela,hamlet,15.0,0.0,41.44202,-2.8206
+DU0157,downstream,Casillas de Berlanga,hamlet,6.0,0.0,41.42937,-2.79643
+DU0157,downstream,Hortezuela,hamlet,18.0,0.0,41.49503,-2.87029
+DU0157,downstream,Caltojar,village,38.0,0.0,41.40308,-2.7648
+DU0157,downstream,Barrio de la Estación,hamlet,3.0,0.0,41.49732,-2.89061
+DU0158,downstream,Barrio de la Estación,hamlet,3.0,0.0,41.49732,-2.89061
+DU0158,upstream,Barrio de la Estación,hamlet,3.0,1.3,41.49732,-2.89061
+DU0159,downstream,Torrebarrio,hamlet,116.0,0.0,43.00701,-5.99546
+DU0159,downstream,Genestosa,hamlet,25.0,0.0,43.00632,-6.00991
+DU0159,downstream,Candemuela,hamlet,18.0,2.1,42.98557,-5.99753
+DU0159,downstream,San Emiliano,village,90.0,2.1,42.97132,-6.00052
+DU0159,upstream,Genestosa,hamlet,25.0,2.1,43.00632,-6.00991
+DU0159,upstream,Torrestío,hamlet,45.0,3.0,43.04569,-6.04566
+DU0160,downstream,Santa Croya de Tera,village,253.0,0.0,41.98338,-5.97598
+DU0160,downstream,Santa Marta de Tera,hamlet,120.0,3.0,41.99493,-5.97069
+DU0160,downstream,Abraveses de Tera,hamlet,103.0,3.0,41.99268,-5.89492
+DU0160,downstream,Sitrama de Tera,hamlet,101.0,3.0,42.00638,-5.90301
+DU0160,downstream,Micereces de Tera,village,125.0,3.0,41.98867,-5.87126
+DU0160,downstream,Aguilar de Tera,hamlet,144.0,3.0,41.98578,-5.84342
+DU0160,upstream,Calzada de Tera,hamlet,70.0,5.0,41.9854,-6.07597
+DU0160,upstream,Calzadilla de Tera,village,147.0,5.0,41.97839,-6.08301
+DU0161,downstream,Berlanga de Duero,village,705.0,0.0,41.46619,-2.86088
+DU0161,downstream,Ciruela,hamlet,15.0,0.0,41.44202,-2.8206
+DU0161,downstream,Casillas de Berlanga,hamlet,6.0,0.0,41.42937,-2.79643
+DU0161,downstream,Hortezuela,hamlet,18.0,0.0,41.49503,-2.87029
+DU0161,downstream,Caltojar,village,38.0,0.0,41.40308,-2.7648
+DU0161,downstream,Barrio de la Estación,hamlet,3.0,0.0,41.49732,-2.89061
+DU0162,downstream,Berlanga de Duero,village,705.0,0.0,41.46619,-2.86088
+DU0162,downstream,Ciruela,hamlet,15.0,0.0,41.44202,-2.8206
+DU0162,downstream,Casillas de Berlanga,hamlet,6.0,0.0,41.42937,-2.79643
+DU0162,downstream,Hortezuela,hamlet,18.0,0.0,41.49503,-2.87029
+DU0162,downstream,Caltojar,village,38.0,0.0,41.40308,-2.7648
+DU0162,downstream,Barrio de la Estación,hamlet,3.0,0.0,41.49732,-2.89061
+DU0163,downstream,Berlanga de Duero,village,705.0,0.0,41.46619,-2.86088
+DU0163,downstream,Ciruela,hamlet,15.0,0.0,41.44202,-2.8206
+DU0163,downstream,Casillas de Berlanga,hamlet,6.0,0.0,41.42937,-2.79643
+DU0163,downstream,Hortezuela,hamlet,18.0,0.0,41.49503,-2.87029
+DU0163,downstream,Caltojar,village,38.0,0.0,41.40308,-2.7648
+DU0163,downstream,Barrio de la Estación,hamlet,3.0,0.0,41.49732,-2.89061
+DU0164,downstream,Villamanín de la Tercia,village,254.0,0.0,42.9365,-5.65655
+DU0164,downstream,Ciñera,hamlet,671.0,0.0,42.88429,-5.63704
+DU0164,downstream,Santa Lucía de Gordón,hamlet,364.0,0.0,42.87475,-5.63727
+DU0164,downstream,Villasimpliz,hamlet,48.0,0.0,42.91409,-5.65538
+DU0164,downstream,La Vid,hamlet,127.0,0.0,42.89332,-5.64043
+DU0165,downstream,Correcillas,hamlet,17.0,0.0,42.88537,-5.45368
+DU0165,downstream,Serrilla,hamlet,42.0,0.0,42.87139,-5.5272
+DU0165,downstream,Villalfeide,hamlet,87.0,0.0,42.88024,-5.51504
+DU0166,downstream,Puente Almuhey,village,176.0,0.0,42.78596,-4.97454
+DU0166,downstream,Renedo de Valdetuéjar,hamlet,14.0,0.0,42.81393,-5.00024
+DU0166,downstream,El Otero de Valdetuéjar,hamlet,9.0,0.0,42.83064,-5.01747
+DU0166,downstream,Taranilla,hamlet,89.0,0.0,42.79709,-4.9804
+DU0166,downstream,San Martín de Valdetuéjar,hamlet,25.0,0.0,42.80962,-4.99323
+DU0167,downstream,Crémenes,village,84.0,0.0,42.90336,-5.14314
+DU0167,downstream,Villayandre,hamlet,30.0,0.0,42.89487,-5.14731
+DU0167,downstream,Valdoré,hamlet,28.0,1.1,42.87026,-5.16321
+DU0167,upstream,Las Salas,hamlet,36.0,4.0,42.93563,-5.10416
+DU0168,downstream,Crémenes,village,84.0,0.0,42.90336,-5.14314
+DU0168,downstream,Valdoré,hamlet,28.0,0.0,42.87026,-5.16321
+DU0168,downstream,Villayandre,hamlet,30.0,0.0,42.89487,-5.14731
+DU0168,downstream,Santa Olaja de la Varga,hamlet,86.0,4.2,42.83709,-5.11622
+DU0168,downstream,Verdiago,hamlet,28.0,4.2,42.8631,-5.13973
+DU0168,downstream,Alejico,hamlet,8.0,4.2,42.84801,-5.13007
+DU0168,downstream,Aleje,hamlet,40.0,4.2,42.85055,-5.12604
+DU0168,upstream,Crémenes,village,84.0,4.2,42.90336,-5.14314
+DU0168,upstream,Villayandre,hamlet,30.0,4.2,42.89487,-5.14731
+DU0169,downstream,El Campo de Peñaranda,village,241.0,0.0,40.98645,-5.25747
+DU0169,downstream,Poveda de las Cintas,village,196.0,0.0,41.04632,-5.26046
+DU0170,downstream,Quintanilla de Yuso / Quintaniella,hamlet,35.0,0.0,42.24142,-6.37753
+DU0170,downstream,Valdavido / Valdaviéu,hamlet,6.0,0.0,42.24038,-6.42292
+DU0171,downstream,Peque,village,108.0,1.9,42.07286,-6.27478
+DU0171,downstream,Santa Eulalia del Río Negro,hamlet,76.0,1.9,42.03135,-6.26859
+DU0171,upstream,Dornillas,hamlet,4.0,1.9,42.08317,-6.35599
+DU0172,downstream,Bercianos del Páramo,village,284.0,0.0,42.38099,-5.70389
+DU0172,downstream,Villar del Yermo,hamlet,117.0,0.0,42.35222,-5.6873
+DU0172,downstream,Zuares del Páramo,hamlet,110.0,0.0,42.3283,-5.68315
+DU0172,downstream,Pobladura de Pelayo García,village,369.0,0.0,42.306,-5.6852
+DU0172,downstream,San Pedro Bercianos,village,111.0,0.0,42.39178,-5.70912
+DU0173,downstream,Monzón de Campos,village,566.0,0.0,42.11645,-4.49422
+DU0173,downstream,Husillos,village,400.0,0.0,42.09046,-4.52651
+DU0174,downstream,Ventosa del Río Almar,village,94.0,2.3,40.92772,-5.34827
+DU0174,downstream,Alconada,village,115.0,2.3,40.91165,-5.36223
+DU0174,downstream,San Vicente,hamlet,13.0,2.3,40.90561,-5.38861
+DU0174,downstream,Jemingómez,hamlet,5.0,2.3,40.88294,-5.41967
+DU0175,downstream,Nava de Sotrobal,village,144.0,0.0,40.88964,-5.28573
+DU0175,downstream,Bóveda del Río Almar,village,187.0,0.0,40.85744,-5.21032
+DU0176,downstream,Ocejo de la Peña,hamlet,24.0,0.0,42.86491,-5.08388
+DU0176,downstream,Santa Olaja de la Varga,hamlet,86.0,0.0,42.83709,-5.11622
+DU0178,upstream,Cantalpino,village,794.0,3.7,41.05259,-5.32994
+DU0178,upstream,Arabayona de Mógica,village,318.0,3.7,41.04726,-5.38611
+DU0179,downstream,Palaciosrubios,village,281.0,0.0,41.05235,-5.19487
+DU0179,downstream,Villaflores,village,256.0,0.0,41.08447,-5.23335
+DU0180,downstream,Burón,village,67.0,0.0,43.02448,-5.05146
+DU0180,upstream,Burón,village,67.0,1.2,43.02448,-5.05146
+DU0180,upstream,Liegos,hamlet,35.0,1.2,43.02452,-5.0759
+DU0180,upstream,Lario,hamlet,69.0,1.2,43.03887,-5.09479
+DU0180,upstream,Acebedo,village,103.0,4.4,43.03919,-5.11597
+DU0181,downstream,Correcillas,hamlet,17.0,0.0,42.88537,-5.45368
+DU0181,downstream,Serrilla,hamlet,42.0,0.0,42.87139,-5.5272
+DU0181,downstream,Villalfeide,hamlet,87.0,0.0,42.88024,-5.51504
+DU0182,downstream,Rabanal de Luna,hamlet,28.0,0.0,42.93349,-5.97066
+DU0182,downstream,Villafeliz de Babia,hamlet,36.0,0.0,42.94599,-5.9828
+DU0182,downstream,Truébano de Babia,hamlet,25.0,0.0,42.94675,-6.01314
+DU0182,downstream,Sena de Luna,village,24.0,2.5,42.9291,-5.95248
+DU0182,upstream,Villasecino,hamlet,22.0,2.5,42.95183,-6.01924
+DU0182,upstream,Truébano de Babia,hamlet,25.0,2.5,42.94675,-6.01314
+DU0183,downstream,Olmo de la Guareña,hamlet,14.0,1.7,41.1619,-5.30613
+DU0183,downstream,Castrillo de la Guareña,village,136.0,4.2,41.22942,-5.32578
+DU0185,downstream,Villasecino,hamlet,22.0,0.0,42.95183,-6.01924
+DU0185,downstream,Truébano de Babia,hamlet,25.0,0.0,42.94675,-6.01314
+DU0185,downstream,Rabanal de Luna,hamlet,28.0,2.6,42.93349,-5.97066
+DU0185,downstream,Villafeliz de Babia,hamlet,36.0,2.6,42.94599,-5.9828
+DU0185,upstream,Villasecino,hamlet,22.0,1.6,42.95183,-6.01924
+DU0185,upstream,Huergas de Babia,hamlet,57.0,4.8,42.95703,-6.09313
+DU0186,downstream,Santa Marta de Tormes,town,14949.0,0.0,40.94921,-5.63062
+DU0186,downstream,Las Torres,hamlet,289.0,0.0,40.90795,-5.65286
+DU0186,downstream,Carbajosa de la Sagrada,village,7779.0,0.0,40.93293,-5.65083
+DU0186,downstream,Valdeherreros,hamlet,,0.0,40.94232,-5.63533
+DU0186,downstream,Las Luminarias,hamlet,,0.0,40.94769,-5.63712
+DU0186,downstream,Carpihuelo,hamlet,4.0,0.0,40.94234,-5.6454
+DU0186,downstream,La Pinilla,hamlet,8.0,0.0,40.92382,-5.66165
+DU0187,downstream,Berlangas de Roa,village,202.0,0.0,41.68927,-3.87359
+DU0187,downstream,Hoyales de Roa,village,209.0,0.0,41.65911,-3.86264
+DU0187,downstream,Hontangas,village,92.0,0.0,41.58265,-3.79583
+DU0187,downstream,Adrada de Haza,village,198.0,0.0,41.59499,-3.82257
+DU0187,downstream,Haza,village,32.0,0.0,41.62106,-3.83107
+DU0188,downstream,Berlangas de Roa,village,202.0,0.0,41.68927,-3.87359
+DU0188,downstream,Hoyales de Roa,village,209.0,0.0,41.65911,-3.86264
+DU0188,downstream,Hontangas,village,92.0,0.0,41.58265,-3.79583
+DU0188,downstream,Adrada de Haza,village,198.0,0.0,41.59499,-3.82257
+DU0188,downstream,Haza,village,32.0,0.0,41.62106,-3.83107
+DU0189,downstream,Berlangas de Roa,village,202.0,0.0,41.68927,-3.87359
+DU0189,downstream,Hoyales de Roa,village,209.0,0.0,41.65911,-3.86264
+DU0189,downstream,Hontangas,village,92.0,0.0,41.58265,-3.79583
+DU0189,downstream,Adrada de Haza,village,198.0,0.0,41.59499,-3.82257
+DU0189,downstream,Haza,village,32.0,0.0,41.62106,-3.83107
+DU0190,downstream,Navamorisca,hamlet,24.0,0.0,40.37981,-5.52425
+DU0190,downstream,El Barco de Ávila,village,2317.0,0.0,40.35774,-5.52312
+DU0190,downstream,El Barquillo,hamlet,11.0,2.6,40.42011,-5.50558
+DU0190,downstream,Los Sauces,hamlet,,2.6,40.40721,-5.50107
+DU0190,downstream,Vallehondo,hamlet,9.0,2.6,40.38491,-5.51302
+DU0190,upstream,Navatejares,village,34.0,2.6,40.33552,-5.5321
+DU0190,upstream,Los Llanos de Tormes,village,40.0,2.6,40.32832,-5.50024
+DU0190,upstream,El Barco de Ávila,village,2317.0,2.6,40.35774,-5.52312
+DU0191,downstream,Estación de El Espinar,hamlet,651.0,0.0,40.73758,-4.18549
+DU0192,downstream,Valdeprados,village,45.0,0.0,40.81749,-4.25686
+DU0192,downstream,Urbanización Los Berrocales,hamlet,,0.0,40.80982,-4.26966
+DU0193,downstream,San Cristobal de Trabancos,hamlet,17.0,0.0,40.98998,-5.07981
+DU0193,downstream,Rasueros,village,134.0,0.0,41.02326,-5.07427
+DU0193,downstream,El Ajo,hamlet,33.0,0.0,40.9658,-5.0802
+DU0194,downstream,Segovia,city,49579.0,0.0,40.94812,-4.11721
+DU0195,downstream,Segovia,city,49579.0,0.0,40.94812,-4.11721
+DU0196,downstream,Segovia,city,49579.0,0.0,40.94812,-4.11721
+DU0198,downstream,Navafría,village,277.0,0.0,41.05472,-3.82506
+DU0199,downstream,Navafría,village,277.0,0.0,41.05472,-3.82506
+DU0200,downstream,Arévalo,town,7869.0,0.0,41.06328,-4.71989
+DU0200,downstream,Donhierro,village,65.0,4.0,41.11584,-4.69529
+DU0201,downstream,Horcajo de las Torres,village,425.0,0.0,41.06486,-5.09044
+DU0201,upstream,San Cristobal de Trabancos,hamlet,17.0,4.2,40.98998,-5.07981
+DU0201,upstream,Rasueros,village,134.0,4.2,41.02326,-5.07427
+DU0201,upstream,El Ajo,hamlet,33.0,4.2,40.9658,-5.0802
+DU0202,downstream,Navafría,village,277.0,0.0,41.05472,-3.82506
+DU0203,downstream,Coca,village,1580.0,3.6,41.21767,-4.52284
+DU0204,downstream,Donhierro,village,65.0,0.0,41.11584,-4.69529
+DU0205,downstream,Zamayón,village,183.0,0.0,41.14758,-5.83004
+DU0206,downstream,Zamayón,village,183.0,0.0,41.14758,-5.83004
+DU0207,upstream,Pajares de Pedraza,hamlet,13.0,4.7,41.16647,-3.85372
+DU0208,downstream,Coca,village,1580.0,0.0,41.21767,-4.52284
+DU0210,downstream,Riaza,town,2025.0,0.0,41.27938,-3.47726
+DU0210,downstream,Gomeznarro,hamlet,7.0,0.0,41.32226,-3.47331
+DU0210,downstream,Riofrío de Riaza,village,29.0,0.0,41.24663,-3.45011
+DU0210,downstream,Cinco Villas,hamlet,6.0,0.0,41.33182,-3.45484
+DU0211,downstream,Villabuena del Puente,village,574.0,0.0,41.37956,-5.40895
+DU0211,downstream,La Bóveda de Toro,village,680.0,0.0,41.34421,-5.41047
+DU0211,downstream,Urbanización El Gejo,hamlet,28.0,0.0,41.48893,-5.3781
+DU0212,downstream,Cogeces de Íscar,village,133.0,0.0,41.40628,-4.54528
+DU0212,downstream,Mojados,village,2729.0,0.0,41.43059,-4.66437
+DU0212,downstream,Megeces,village,420.0,0.0,41.40716,-4.56667
+DU0213,downstream,Renedo de Esgueva,village,1891.0,0.0,41.65399,-4.62763
+DU0213,downstream,Villarmentero de Esgueva,village,100.0,0.0,41.68543,-4.54674
+DU0214,downstream,Aranda de Duero,town,32663.0,0.0,41.67151,-3.68512
+DU0214,downstream,Sinovas,hamlet,177.0,0.0,41.70205,-3.66411
+DU0214,downstream,Baños de Valdearados,village,314.0,0.0,41.77009,-3.55593
+DU0214,downstream,Villanueva de Gumiel,village,276.0,0.0,41.73779,-3.62675
+DU0215,downstream,Molinos de Duero,village,162.0,0.0,41.88537,-2.78781
+DU0215,downstream,Salduero,village,148.0,0.0,41.88937,-2.7974
+DU0216,downstream,Vilaza,hamlet,441.0,0.0,41.93207,-7.48833
+DU0216,downstream,A Portela,hamlet,,0.0,41.91916,-7.47486
+DU0217,downstream,Espinosa de Cerrato,village,119.0,0.0,41.96784,-3.95162
+DU0217,downstream,Royuela de Río Franco,village,162.0,0.0,41.99895,-3.95823
+DU0218,downstream,Rionegro del Puente,village,92.0,0.0,42.00559,-6.22811
+DU0218,downstream,Santa Eulalia del Río Negro,hamlet,76.0,0.0,42.03135,-6.26859
+DU0218,downstream,Valleluengo,hamlet,8.0,0.0,42.0266,-6.23225
+DU0219,downstream,Terroso,hamlet,22.0,0.0,42.03514,-6.726
+DU0219,upstream,Terroso,hamlet,22.0,3.9,42.03514,-6.726
+DU0219,upstream,Requejo de Sanabria,village,99.0,3.9,42.03072,-6.74271
+DU0220,downstream,Husillos,village,400.0,0.0,42.09046,-4.52651
+DU0221,downstream,Terroso,hamlet,22.0,0.0,42.03514,-6.726
+DU0221,upstream,Terroso,hamlet,22.0,3.9,42.03514,-6.726
+DU0221,upstream,Requejo de Sanabria,village,99.0,3.9,42.03072,-6.74271
+DU0222,downstream,Peque,village,108.0,0.0,42.07286,-6.27478
+DU0222,downstream,Santa Eulalia del Río Negro,hamlet,76.0,0.0,42.03135,-6.26859
+DU0222,downstream,Rionegro del Puente,village,92.0,4.0,42.00559,-6.22811
+DU0222,downstream,Valleluengo,hamlet,8.0,4.0,42.0266,-6.23225
+DU0223,downstream,Puebla de Sanabria,town,1160.0,1.3,42.05462,-6.63421
+DU0223,downstream,Castro de Sanabria,hamlet,54.0,1.3,42.06667,-6.64977
+DU0223,upstream,Terroso,hamlet,22.0,1.3,42.03514,-6.726
+DU0224,downstream,Puebla de Sanabria,town,1160.0,1.3,42.05462,-6.63421
+DU0224,downstream,Castro de Sanabria,hamlet,54.0,1.3,42.06667,-6.64977
+DU0224,upstream,Terroso,hamlet,22.0,1.3,42.03514,-6.726
+DU0225,downstream,Peque,village,108.0,0.0,42.07286,-6.27478
+DU0225,downstream,Santa Eulalia del Río Negro,hamlet,76.0,0.0,42.03135,-6.26859
+DU0225,downstream,Rionegro del Puente,village,92.0,4.0,42.00559,-6.22811
+DU0225,downstream,Valleluengo,hamlet,8.0,4.0,42.0266,-6.23225
+DU0226,downstream,Dornillas,hamlet,4.0,0.0,42.08317,-6.35599
+DU0227,downstream,Rioconejos,hamlet,20.0,0.0,42.07443,-6.46118
+DU0227,downstream,Cerezal de Sanabria,hamlet,15.0,0.0,42.06535,-6.44537
+DU0227,downstream,Dornillas,hamlet,4.0,0.0,42.08317,-6.35599
+DU0227,downstream,Sejas de Sanabria,hamlet,22.0,0.0,42.06321,-6.36915
+DU0227,downstream,Lanseros,hamlet,21.0,0.0,42.06603,-6.40979
+DU0227,downstream,Barrio de Lanseros,hamlet,,0.0,42.06127,-6.41315
+DU0228,downstream,Rioconejos,hamlet,20.0,0.0,42.07443,-6.46118
+DU0228,downstream,Cerezal de Sanabria,hamlet,15.0,0.0,42.06535,-6.44537
+DU0228,downstream,Dornillas,hamlet,4.0,0.0,42.08317,-6.35599
+DU0228,downstream,Sejas de Sanabria,hamlet,22.0,0.0,42.06321,-6.36915
+DU0228,downstream,Lanseros,hamlet,21.0,0.0,42.06603,-6.40979
+DU0228,downstream,Barrio de Lanseros,hamlet,,0.0,42.06127,-6.41315
+DU0229,downstream,Rioconejos,hamlet,20.0,0.0,42.07443,-6.46118
+DU0229,downstream,Cerezal de Sanabria,hamlet,15.0,3.8,42.06535,-6.44537
+DU0229,downstream,Dornillas,hamlet,4.0,3.8,42.08317,-6.35599
+DU0229,downstream,Sejas de Sanabria,hamlet,22.0,3.8,42.06321,-6.36915
+DU0229,downstream,Lanseros,hamlet,21.0,3.8,42.06603,-6.40979
+DU0229,downstream,Barrio de Lanseros,hamlet,,3.8,42.06127,-6.41315
+DU0229,upstream,Villarejo de la Sierra,hamlet,25.0,3.8,42.12415,-6.45404
+DU0230,downstream,Dornillas,hamlet,4.0,0.0,42.08317,-6.35599
+DU0231,downstream,Peral de Arlanza,village,161.0,0.0,42.07605,-4.07717
+DU0231,downstream,Pinilla del Arlanza,hamlet,,0.0,42.07951,-4.04174
+DU0231,downstream,Palenzuela,village,210.0,4.4,42.09528,-4.13001
+DU0232,downstream,Rosinos de la Requejada,village,78.0,0.0,42.08838,-6.53477
+DU0232,downstream,Rioconejos,hamlet,20.0,0.0,42.07443,-6.46118
+DU0232,downstream,Anta de Rioconejos,hamlet,57.0,0.0,42.07556,-6.47366
+DU0232,downstream,Villar de los Pisones,hamlet,16.0,0.0,42.07196,-6.5084
+DU0233,downstream,Rosinos de la Requejada,village,78.0,0.0,42.08838,-6.53477
+DU0233,downstream,Rioconejos,hamlet,20.0,0.0,42.07443,-6.46118
+DU0233,downstream,Anta de Rioconejos,hamlet,57.0,0.0,42.07556,-6.47366
+DU0233,downstream,Villar de los Pisones,hamlet,16.0,0.0,42.07196,-6.5084
+DU0234,downstream,Rosinos de la Requejada,village,78.0,4.0,42.08838,-6.53477
+DU0234,upstream,Escuredo,hamlet,3.0,4.0,42.17171,-6.57107
+DU0235,downstream,Arcos de la Llana,village,1773.0,0.0,42.26526,-3.75557
+DU0235,downstream,Villariezo,village,735.0,0.0,42.26993,-3.73297
+DU0235,downstream,Saldaña de Burgos,village,182.0,0.0,42.25771,-3.68517
+DU0235,downstream,Sarracín,village,246.0,0.0,42.25966,-3.69789
+DU0235,downstream,Albillos,village,220.0,0.0,42.27645,-3.79092
+DU0235,downstream,Villamiel de Muñó,hamlet,127.0,0.0,42.26798,-3.78835
+DU0235,downstream,Ventas de Saldaña,hamlet,23.0,0.0,42.26531,-3.69729
+DU0236,downstream,Arcos de la Llana,village,1773.0,0.0,42.26526,-3.75557
+DU0236,downstream,Villariezo,village,735.0,0.0,42.26993,-3.73297
+DU0236,downstream,Saldaña de Burgos,village,182.0,0.0,42.25771,-3.68517
+DU0236,downstream,Sarracín,village,246.0,0.0,42.25966,-3.69789
+DU0236,downstream,Albillos,village,220.0,0.0,42.27645,-3.79092
+DU0236,downstream,Villamiel de Muñó,hamlet,127.0,0.0,42.26798,-3.78835
+DU0236,downstream,Ventas de Saldaña,hamlet,23.0,0.0,42.26531,-3.69729
+DU0237,downstream,La Bañeza,town,9986.0,0.0,42.29981,-5.89701
+DU0237,downstream,Requejo de la Vega,hamlet,475.0,0.0,42.31029,-5.88756
+DU0237,downstream,Santa Colomba de la Vega,hamlet,246.0,0.0,42.32113,-5.90526
+DU0237,downstream,San Mamés de la Vega,hamlet,122.0,0.0,42.31172,-5.91605
+DU0237,downstream,Regueras de Arriba,village,172.0,4.1,42.29283,-5.8597
+DU0237,upstream,Santa Colomba de la Vega,hamlet,246.0,4.1,42.32113,-5.90526
+DU0237,upstream,San Mamés de la Vega,hamlet,122.0,4.1,42.31172,-5.91605
+DU0238,downstream,Destriana,village,246.0,0.0,42.32699,-6.09399
+DU0238,downstream,Robledo de la Valduerna,hamlet,107.0,0.0,42.32814,-6.05853
+DU0238,downstream,Villalís de la Valduerna,hamlet,111.0,0.0,42.31305,-6.03743
+DU0238,downstream,Valle de la Valduerna,hamlet,62.0,0.0,42.31902,-5.99603
+DU0238,downstream,Castrillo de la Valduerna,village,121.0,0.0,42.32379,-6.13385
+DU0238,downstream,Posada y Torre de la Valduerna,hamlet,115.0,0.0,42.31134,-6.02154
+DU0238,downstream,Priaranza de la Valduerna,hamlet,130.0,0.0,42.33331,-6.20041
+DU0238,downstream,Velilla de la Valduerna,hamlet,17.0,0.0,42.32702,-6.14475
+DU0239,downstream,Destriana,village,246.0,0.0,42.32699,-6.09399
+DU0239,downstream,Robledo de la Valduerna,hamlet,107.0,0.0,42.32814,-6.05853
+DU0239,downstream,Villalís de la Valduerna,hamlet,111.0,0.0,42.31305,-6.03743
+DU0239,downstream,Valle de la Valduerna,hamlet,62.0,0.0,42.31902,-5.99603
+DU0239,downstream,Castrillo de la Valduerna,village,121.0,0.0,42.32379,-6.13385
+DU0239,downstream,Posada y Torre de la Valduerna,hamlet,115.0,0.0,42.31134,-6.02154
+DU0239,downstream,Priaranza de la Valduerna,hamlet,130.0,0.0,42.33331,-6.20041
+DU0239,downstream,Velilla de la Valduerna,hamlet,17.0,0.0,42.32702,-6.14475
+DU0240,downstream,Villaveta,hamlet,41.0,0.0,42.33678,-4.15542
+DU0240,downstream,Villasilos,hamlet,102.0,0.0,42.33138,-4.13761
+DU0240,downstream,Villasandino,village,172.0,0.0,42.37141,-4.10976
+DU0241,downstream,Sotopalacios,village,567.0,0.0,42.43326,-3.681
+DU0241,downstream,Sotragero,village,303.0,0.0,42.40997,-3.71275
+DU0241,downstream,Villarmero,hamlet,378.0,0.0,42.39498,-3.71568
+DU0241,downstream,Vivar del Cid,hamlet,255.0,0.0,42.42234,-3.68006
+DU0241,downstream,Quintanilla Vivar,village,649.0,0.0,42.41436,-3.68864
+DU0242,downstream,Castrillo de Villavega,village,165.0,0.0,42.45496,-4.48079
+DU0242,downstream,Villavega,hamlet,,0.0,42.46299,-4.48061
+DU0242,downstream,Abia de las Torres,village,165.0,4.1,42.41969,-4.4227
+DU0242,upstream,Bárcena de Campos,village,52.0,4.1,42.4834,-4.49879
+DU0242,upstream,Villavega,hamlet,,4.1,42.46299,-4.48061
+DU0243,downstream,Espinosa de Villagonzalo,village,164.0,0.0,42.47972,-4.37198
+DU0243,downstream,Santa Cruz de Boedo,village,36.0,0.0,42.5255,-4.37365
+DU0244,downstream,Guardo,town,5360.0,0.0,42.78955,-4.84629
+DU0244,downstream,Celadilla del Río,hamlet,45.0,0.0,42.60787,-4.79526
+DU0244,downstream,Acera de la Vega,hamlet,76.0,0.0,42.61558,-4.81746
+DU0244,downstream,Pino del Río,village,117.0,0.0,42.6442,-4.80797
+DU0244,downstream,Fresno del Río,village,164.0,0.0,42.68207,-4.81734
+DU0244,downstream,Villalba de Guardo,village,184.0,0.0,42.72172,-4.82344
+DU0244,downstream,Mantinos,village,138.0,0.0,42.7523,-4.84128
+DU0245,downstream,Castrejón de la Peña,village,143.0,0.0,42.80811,-4.59923
+DU0245,downstream,Loma de Castrejón,hamlet,43.0,0.0,42.79841,-4.583
+DU0245,downstream,Pisón de Castrejón,hamlet,30.0,0.0,42.80713,-4.62463
+DU0245,downstream,Boedo de Castrejón,hamlet,2.0,0.0,42.79231,-4.57114
+DU0246,downstream,La Robla,village,2563.0,0.0,42.80291,-5.62922
+DU0246,downstream,Cascantes de Alba,hamlet,97.0,0.9,42.76567,-5.63719
+DU0246,downstream,La Seca de Alba,hamlet,152.0,0.9,42.74852,-5.63662
+DU0246,downstream,Cabanillas,hamlet,36.0,5.0,42.72872,-5.63149
+DU0246,upstream,La Robla,village,2563.0,0.9,42.80291,-5.62922
+DU0246,upstream,Puente de Alba,hamlet,31.0,0.9,42.81996,-5.62887
+DU0246,upstream,Llanos de Alba,hamlet,369.0,0.9,42.80615,-5.64349
+DU0246,upstream,Alcedo de Alba,hamlet,139.0,0.9,42.81251,-5.61919
+DU0246,upstream,La Pola de Gordón,village,962.0,3.5,42.85499,-5.6726
+DU0246,upstream,Huergas de Gordón,hamlet,66.0,3.5,42.84406,-5.65251
+DU0246,upstream,Nocedo de Gordón,hamlet,38.0,3.5,42.83458,-5.66111
+DU0246,upstream,Peredilla,hamlet,72.0,3.5,42.82596,-5.64216
+DU0247,downstream,Naredo de Fenar,hamlet,110.0,0.0,42.82807,-5.52424
+DU0247,downstream,Pardavé,hamlet,115.0,0.0,42.80757,-5.50495
+DU0247,downstream,Robles de la Valcueva,village,240.0,0.0,42.83834,-5.50728
+DU0247,downstream,Barrio de Arriba,hamlet,,0.0,42.81113,-5.50319
+DU0247,downstream,Matueca de Torío,hamlet,62.0,2.5,42.77362,-5.51
+DU0247,downstream,Pedrún de Torío,hamlet,66.0,2.5,42.7867,-5.49822
+DU0247,upstream,Naredo de Fenar,hamlet,110.0,2.5,42.82807,-5.52424
+DU0247,upstream,Robles de la Valcueva,village,240.0,2.5,42.83834,-5.50728
+DU0248,downstream,Cervera de Pisuerga,town,1669.0,0.0,42.86355,-4.49722
+DU0248,downstream,Vado,hamlet,24.0,1.6,42.85408,-4.48216
+DU0248,downstream,Ligüérzana,hamlet,47.0,1.6,42.85691,-4.45902
+DU0248,downstream,Quintanaluengos,hamlet,33.0,4.1,42.85292,-4.42403
+DU0248,downstream,Rueda de Pisuerga,hamlet,51.0,4.1,42.85601,-4.41668
+DU0249,downstream,La Pola de Gordón,village,962.0,0.0,42.85499,-5.6726
+DU0249,downstream,Beberino,hamlet,41.0,0.0,42.86442,-5.68092
+DU0249,downstream,Puente de Alba,hamlet,31.0,2.2,42.81996,-5.62887
+DU0249,downstream,Alcedo de Alba,hamlet,139.0,2.2,42.81251,-5.61919
+DU0249,downstream,Huergas de Gordón,hamlet,66.0,2.2,42.84406,-5.65251
+DU0249,downstream,Nocedo de Gordón,hamlet,38.0,2.2,42.83458,-5.66111
+DU0249,downstream,Peredilla,hamlet,72.0,2.2,42.82596,-5.64216
+DU0249,upstream,Geras,hamlet,75.0,1.0,42.89514,-5.76874
+DU0249,upstream,Paradilla de Gordón,hamlet,4.0,1.0,42.88361,-5.73594
+DU0249,upstream,Cabornera,hamlet,53.0,1.0,42.87433,-5.71314
+DU0249,upstream,Beberino,hamlet,41.0,1.0,42.86442,-5.68092
+DU0250,downstream,Cervera de Pisuerga,town,1669.0,0.0,42.86355,-4.49722
+DU0250,downstream,Rebanal de las Llantas,hamlet,15.0,0.0,42.89147,-4.62616
+DU0250,downstream,San Martín de los Herreros,hamlet,10.0,0.0,42.89117,-4.59335
+DU0250,downstream,Ventanilla,hamlet,34.0,0.0,42.87922,-4.55965
+DU0250,downstream,Ruesga,hamlet,32.0,0.0,42.86475,-4.52346
+DU0251,downstream,Cervera de Pisuerga,town,1669.0,0.0,42.86355,-4.49722
+DU0251,downstream,Rebanal de las Llantas,hamlet,15.0,0.0,42.89147,-4.62616
+DU0251,downstream,San Martín de los Herreros,hamlet,10.0,0.0,42.89117,-4.59335
+DU0251,downstream,Ventanilla,hamlet,34.0,0.0,42.87922,-4.55965
+DU0251,downstream,Ruesga,hamlet,32.0,0.0,42.86475,-4.52346
+DU0252,downstream,Las Salas,hamlet,36.0,0.0,42.93563,-5.10416
+DU0253,downstream,Valverdín,hamlet,11.0,0.0,42.9499,-5.54686
+DU0253,downstream,Getino,hamlet,20.0,0.0,42.93511,-5.54184
+DU0253,downstream,Gete,hamlet,33.0,0.0,42.93094,-5.55478
+DU0253,downstream,Felmín,hamlet,11.0,1.0,42.91846,-5.54048
+DU0253,downstream,Vegacervera,village,109.0,3.9,42.88604,-5.53445
+DU0253,upstream,Cármenes,village,103.0,1.0,42.95908,-5.57175
+DU0253,upstream,Valverdín,hamlet,11.0,1.0,42.9499,-5.54686
+DU0253,upstream,Almuzara,hamlet,5.0,1.0,42.95118,-5.56049
+DU0253,upstream,Villanueva de Pontedo,hamlet,28.0,3.6,42.97806,-5.57838
+DU0253,upstream,Pontedo,hamlet,28.0,3.6,42.97387,-5.5651
+DU0253,upstream,Campo de la Mediana,hamlet,3.0,5.0,42.98918,-5.58039
+DU0254,downstream,Vañes,hamlet,9.0,0.0,42.91598,-4.48978
+DU0254,downstream,San Salvador de Cantamuda,village,104.0,0.0,42.96477,-4.49834
+DU0255,downstream,San Salvador de Cantamuda,village,104.0,0.0,42.96477,-4.49834
+DU0255,downstream,Vañes,hamlet,9.0,0.9,42.91598,-4.48978
+DU0255,upstream,El Campo,hamlet,14.0,0.9,42.97754,-4.50873
+DU0255,upstream,Areños,hamlet,7.0,1.5,42.99239,-4.48892
+DU0255,upstream,Camasobres,hamlet,12.0,4.6,43.01524,-4.48802
+DU0256,downstream,Tremaya,hamlet,12.0,0.0,42.98028,-4.4614
+DU0256,downstream,San Juan de Redondo,hamlet,27.0,0.0,42.9886,-4.45121
+DU0256,downstream,Santa María de Redondo,hamlet,43.0,0.0,42.99048,-4.43435
+DU0257,downstream,Burón,village,67.0,0.0,43.02448,-5.05146
+DU0257,downstream,Liegos,hamlet,35.0,0.0,43.02452,-5.0759
+DU0257,downstream,Lario,hamlet,69.0,0.0,43.03887,-5.09479
+DU0257,upstream,Acebedo,village,103.0,3.2,43.03919,-5.11597
+DU0257,upstream,Lario,hamlet,69.0,3.2,43.03887,-5.09479
+DU0258,downstream,Vegacerneja,hamlet,43.0,0.0,43.03556,-5.0121
+DU0258,upstream,Cuénabres,hamlet,24.0,3.9,43.06632,-4.98876
+DU0259,downstream,Castrejón de Trabancos,village,173.0,0.0,41.2529,-5.17094
+DU0259,upstream,Fresno el Viejo,village,816.0,2.5,41.19622,-5.14639
+DU0261,downstream,Ávila,city,58722.0,0.0,40.65648,-4.70022
+DU0262,downstream,Encinas de Abajo,village,486.0,0.0,40.93437,-5.4697
+DU0262,downstream,Huerta,village,279.0,2.1,40.96845,-5.46844
+DU0262,upstream,Cilloruelo,hamlet,123.0,2.1,40.91192,-5.4735
+DU0262,upstream,Villagonzalo de Tormes,village,141.0,2.1,40.89203,-5.49694
+DU0263,downstream,Navafría,village,277.0,0.0,41.05472,-3.82506
+DU0264,downstream,Santibáñez de Esgueva,village,72.0,0.0,41.83365,-3.75882
+DU0264,downstream,Cabañes de Esgueva,village,144.0,0.0,41.83072,-3.78535
+DU0264,downstream,Terradillos de Esgueva,village,58.0,0.0,41.8201,-3.84288
+DU0264,downstream,Pinillos de Esgueva,hamlet,62.0,0.0,41.82279,-3.83714
+DU0264,downstream,Villatuelda,village,42.0,0.0,41.81532,-3.8811
+DU0265,downstream,Puentedura,village,118.0,0.0,42.04203,-3.58308
+DU0265,downstream,Castroceniza,hamlet,18.0,0.0,42.00033,-3.5365
+DU0265,downstream,Quintanilla del Coco,village,32.0,0.0,41.97879,-3.51762
+DU0265,downstream,Ura,hamlet,9.0,0.0,42.01357,-3.55104
+DU0265,downstream,Santibáñez del Val,village,38.0,0.0,41.97392,-3.48085
+DU0266,downstream,Pineda de la Sierra,village,91.0,0.0,42.21611,-3.29722
+DU0267,downstream,Villoldo,village,298.0,0.0,42.2451,-4.59651
+DU0267,upstream,Torre de los Molinos,hamlet,19.0,3.2,42.28807,-4.6305
+DU0267,upstream,Villanueva del Río,hamlet,25.0,3.2,42.28412,-4.61283
+DU0268,downstream,Bercianos del Páramo,village,284.0,0.0,42.38099,-5.70389
+DU0268,downstream,Villar del Yermo,hamlet,117.0,0.0,42.35222,-5.6873
+DU0268,downstream,Zuares del Páramo,hamlet,110.0,0.0,42.3283,-5.68315
+DU0268,downstream,Pobladura de Pelayo García,village,369.0,0.0,42.306,-5.6852
+DU0268,downstream,San Pedro Bercianos,village,111.0,0.0,42.39178,-5.70912
+DU0269,downstream,Guardo,town,5360.0,0.0,42.78955,-4.84629
+DU0269,downstream,Velilla del Río Carrión,village,901.0,0.0,42.82603,-4.84737

@@ -1,0 +1,110 @@
+removal_id,direction,people_t100,municipalities,arpsi
+DU0002,downstream,101,"Modúbar de la Emparedada, Revillarruz, Saldaña de Burgos, Sarracín",ES020/0018
+DU0003,downstream,137,Burgo de Osma-Ciudad de Osma,ES020/0021
+DU0003,upstream,137,Burgo de Osma-Ciudad de Osma,ES020/0021
+DU0007,downstream,111,"Cervera de Pisuerga, Dehesa de Montejo",ES020/0017
+DU0011,downstream,137,Burgo de Osma-Ciudad de Osma,ES020/0021
+DU0012,downstream,101,"Modúbar de la Emparedada, Revillarruz, Saldaña de Burgos, Sarracín",ES020/0018
+DU0015,downstream,137,Burgo de Osma-Ciudad de Osma,ES020/0021
+DU0020,downstream,0,Crémenes,ES020/0008
+DU0021,downstream,0,Crémenes,ES020/0008
+DU0022,downstream,0,Crémenes,ES020/0008
+DU0023,downstream,0,Crémenes,ES020/0008
+DU0026,downstream,0,Crémenes,ES020/0008
+DU0028,downstream,0,Crémenes,ES020/0008
+DU0029,downstream,0,Crémenes,ES020/0008
+DU0030,downstream,1,Villafranca de la Sierra,ES020/0023
+DU0031,downstream,28,"Santa Colomba de Curueño, Vegas del Condado",ES020/0008
+DU0031,upstream,12,"Vecilla, La",ES020/0008
+DU0037,downstream,75,Villasabariego,ES020/0008
+DU0039,downstream,75,Villasabariego,ES020/0008
+DU0043,upstream,0,Villaquilambre,ES020/0008
+DU0048,upstream,0,Villaquilambre,ES020/0008
+DU0049,upstream,0,Villaquilambre,ES020/0008
+DU0050,downstream,4,Puente del Congosto,ES020/0023
+DU0053,downstream,10,San Emiliano,ES020/0006
+DU0054,downstream,97,Villamejil,ES020/0005
+DU0055,downstream,97,Villamejil,ES020/0005
+DU0056,downstream,97,Villamejil,ES020/0005
+DU0057,downstream,97,Villamejil,ES020/0005
+DU0058,downstream,10,San Emiliano,ES020/0006
+DU0058,upstream,10,San Emiliano,ES020/0006
+DU0063,downstream,97,Villamejil,ES020/0005
+DU0064,downstream,97,Villamejil,ES020/0005
+DU0085,downstream,357,"Monterrei, Verín",ES020/0001
+DU0088,downstream,1,"Barco de Ávila, El",ES020/0023
+DU0089,downstream,6,Villanueva de los Infantes,ES020/0014
+DU0094,downstream,15,Mojados,ES020/0022
+DU0099,downstream,5,Valdelugueros,ES020/0008
+DU0104,downstream,267,"Pola de Gordón, La, Villamanín",ES020/0008
+DU0105,downstream,16,Segovia,ES020/0022
+DU0106,downstream,0,Rionegro del Puente,ES020/0003
+DU0109,downstream,137,Burgo de Osma-Ciudad de Osma,ES020/0021
+DU0112,downstream,33,"Carrocera, Soto y Amío",ES020/0007
+DU0113,downstream,9,"Matallana de Torío, Vegacervera",ES020/0008
+DU0119,downstream,267,"Pola de Gordón, La, Villamanín",ES020/0008
+DU0121,downstream,9,"Matallana de Torío, Vegacervera",ES020/0008
+DU0121,upstream,7,Vegacervera,ES020/0008
+DU0122,downstream,9,"Matallana de Torío, Vegacervera",ES020/0008
+DU0136,downstream,101,"Modúbar de la Emparedada, Revillarruz, Saldaña de Burgos, Sarracín",ES020/0018
+DU0141,downstream,0,Villaquilambre,ES020/0008
+DU0144,downstream,2,Matallana de Torío,ES020/0008
+DU0145,downstream,10,Aguilar de Campoo,ES020/0017
+DU0156,downstream,5,Valdelugueros,ES020/0008
+DU0157,downstream,0,Berlanga de Duero,ES020/0021
+DU0160,downstream,35,"Camarzana de Tera, Micereces de Tera, Quiruelas de Vidriales, Santa Croya de Tera, Santibáñez de Tera",ES020/0003
+DU0161,downstream,0,Berlanga de Duero,ES020/0021
+DU0162,downstream,0,Berlanga de Duero,ES020/0021
+DU0163,downstream,0,Berlanga de Duero,ES020/0021
+DU0164,downstream,267,"Pola de Gordón, La, Villamanín",ES020/0008
+DU0165,downstream,2,Matallana de Torío,ES020/0008
+DU0171,downstream,0,Rionegro del Puente,ES020/0003
+DU0172,downstream,53,"Bercianos del Páramo, San Pedro Bercianos",ES020/0009
+DU0181,downstream,2,Matallana de Torío,ES020/0008
+DU0182,downstream,10,San Emiliano,ES020/0006
+DU0182,upstream,10,San Emiliano,ES020/0006
+DU0185,downstream,10,San Emiliano,ES020/0006
+DU0185,upstream,10,"Cabrillanes, San Emiliano",ES020/0006
+DU0186,downstream,1472,"Cabrerizos, Salamanca, Santa Marta de Tormes",ES020/0025
+DU0190,downstream,1,"Barco de Ávila, El",ES020/0023
+DU0190,upstream,1,"Barco de Ávila, El",ES020/0023
+DU0194,downstream,16,Segovia,ES020/0022
+DU0195,downstream,16,Segovia,ES020/0022
+DU0196,downstream,16,Segovia,ES020/0022
+DU0200,downstream,0,Arévalo,ES020/0022
+DU0207,upstream,6,Arahuetes,ES020/0022
+DU0211,downstream,26,Toro,ES020/0011
+DU0212,downstream,15,Mojados,ES020/0022
+DU0213,downstream,9254,Valladolid,ES020/0014
+DU0214,downstream,531,Aranda de Duero,ES020/0021
+DU0215,downstream,20,Vinuesa,ES020/0020
+DU0216,downstream,357,"Monterrei, Verín",ES020/0001
+DU0218,downstream,0,Rionegro del Puente,ES020/0003
+DU0220,downstream,1217,"Grijota, Palencia",ES020/0013
+DU0222,downstream,0,Rionegro del Puente,ES020/0003
+DU0225,downstream,0,Rionegro del Puente,ES020/0003
+DU0235,downstream,76,"Modúbar de la Emparedada, Saldaña de Burgos, Sarracín, Villariezo",ES020/0018
+DU0236,downstream,76,"Modúbar de la Emparedada, Saldaña de Burgos, Sarracín, Villariezo",ES020/0018
+DU0237,downstream,717,"Bañeza, La, Regueras de Arriba, Soto de la Vega",ES020/0005
+DU0237,upstream,658,"Bañeza, La, Soto de la Vega",ES020/0005
+DU0238,downstream,38,"Castrillo de la Valduerna, Destriana, Villamontán de la Valduerna",ES020/0005
+DU0239,downstream,38,"Castrillo de la Valduerna, Destriana, Villamontán de la Valduerna",ES020/0005
+DU0241,downstream,191,"Merindad de Río Ubierna, Quintanilla Vivar",ES020/0018
+DU0243,downstream,15,Osorno la Mayor,ES020/0017
+DU0244,downstream,481,"Guardo, Mantinos, Villalba de Guardo",ES020/0013
+DU0246,downstream,50,"Cuadros, Robla, La",ES020/0008
+DU0246,upstream,215,"Pola de Gordón, La, Robla, La",ES020/0008
+DU0247,upstream,2,Matallana de Torío,ES020/0008
+DU0248,downstream,111,"Cervera de Pisuerga, Dehesa de Montejo",ES020/0017
+DU0249,downstream,180,"Pola de Gordón, La, Robla, La",ES020/0008
+DU0250,downstream,111,"Cervera de Pisuerga, Dehesa de Montejo",ES020/0017
+DU0251,downstream,111,"Cervera de Pisuerga, Dehesa de Montejo",ES020/0017
+DU0253,downstream,7,Vegacervera,ES020/0008
+DU0261,downstream,1677,Ávila,ES020/0022
+DU0261,upstream,1677,"Fresno, El, Ávila",ES020/0022
+DU0262,downstream,74,"Calvarrasa de Abajo, Encinas de Abajo, Huerta, Machacón, Villagonzalo de Tormes",ES020/0025
+DU0262,upstream,42,"Encinas de Abajo, Machacón, Villagonzalo de Tormes",ES020/0025
+DU0265,downstream,77,Puentedura,ES020/0019
+DU0267,downstream,1,Manquillos,ES020/0013
+DU0268,downstream,53,"Bercianos del Páramo, San Pedro Bercianos",ES020/0009
+DU0269,downstream,460,Guardo,ES020/0013

@@ -1,0 +1,66 @@
+site_id,site,kind,zone,model,flood_passes_before,flood_passes_after,note,n_before,n_after,b,se,effect,lo95,hi95
+N01,Murcia,real,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N01,Murcia,real,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N01,Murcia,real,Z3,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N01,Murcia,real,Z4,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N01,Murcia,placebo,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N01,Murcia,placebo,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N01,Murcia,placebo,Z3,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N01,Murcia,placebo,Z4,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,real,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,real,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,real,Z3,vs controls,1.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,real,Z4,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,placebo,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,placebo,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,placebo,Z3,vs controls,1.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N02,Lleida,placebo,Z4,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,real,Z1,vs controls,0.0,1.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,real,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,real,Z3,vs controls,1.0,1.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,real,Z4,vs controls,5.0,9.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,placebo,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,placebo,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,placebo,Z3,vs controls,1.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N04,Manlleu,placebo,Z4,vs controls,3.0,2.0,not estimable: no flood detected in one period (controls),,,,,,,
+N05,Badajoz,real,Z2,vs controls,0.0,16.0,not estimable: no flood detected in one period,,,,,,,
+N05,Badajoz,real,Z1,vs controls,14.0,37.0,,31.0,45.0,-0.2813105225936534,0.4952072446485329,0.75,0.28,2.03
+N05,Badajoz,real,Z3,vs controls,3.0,18.0,,31.0,45.0,-0.6567009493687505,0.5422108625712144,0.52,0.18,1.53
+N05,Badajoz,real,Z4,vs controls,5.0,39.0,,31.0,45.0,0.7581539231804719,0.5747136166183615,2.13,0.68,6.74
+N05,Badajoz,placebo,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N05,Badajoz,placebo,Z1,vs controls,8.0,6.0,,23.0,8.0,-0.4610075303012896,0.8152615563598253,0.63,0.12,3.22
+N05,Badajoz,placebo,Z3,vs controls,2.0,1.0,,23.0,8.0,-0.37036800950102833,0.9573481593439873,0.69,0.1,4.68
+N05,Badajoz,placebo,Z4,vs controls,2.0,3.0,,23.0,8.0,2.74679967641367,0.9158089587089966,15.59,2.5,97.36
+N06,Villagonzalo,real,Z1,vs controls,0.0,10.0,not estimable: no flood detected in one period,,,,,,,
+N06,Villagonzalo,real,Z3,vs controls,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N06,Villagonzalo,real,Z2,vs controls,1.0,26.0,,35.0,63.0,3.0548253834676045,0.6823631824829505,21.22,5.42,83.06
+N06,Villagonzalo,real,Z4,vs controls,2.0,30.0,,35.0,64.0,0.9194580858304796,0.6328329353417017,2.51,0.71,8.89
+N06,Villagonzalo,placebo,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N06,Villagonzalo,placebo,Z2,vs controls,0.0,1.0,not estimable: no flood detected in one period,,,,,,,
+N06,Villagonzalo,placebo,Z3,vs controls,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N06,Villagonzalo,placebo,Z4,vs controls,0.0,2.0,not estimable: no flood detected in one period,,,,,,,
+N07,La Bañeza,real,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N07,La Bañeza,real,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N07,La Bañeza,real,Z3,vs controls,4.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N07,La Bañeza,real,Z4,vs controls,5.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N07,La Bañeza,placebo,Z1,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N07,La Bañeza,placebo,Z2,vs controls,0.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N07,La Bañeza,placebo,Z3,vs controls,4.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N07,La Bañeza,placebo,Z4,vs controls,5.0,0.0,not estimable: no flood detected in one period (controls),,,,,,,
+N10,Ribadesella / Cangas de Onís,real,Z1,site-only before/after,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N10,Ribadesella / Cangas de Onís,real,Z2,site-only before/after,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N10,Ribadesella / Cangas de Onís,real,Z4,site-only before/after,4.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N10,Ribadesella / Cangas de Onís,real,Z3,site-only before/after,5.0,2.0,,88.0,10.0,24.56873507042317,,46780630239.41,,
+N10,Ribadesella / Cangas de Onís,placebo,Z1,site-only before/after,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N10,Ribadesella / Cangas de Onís,placebo,Z2,site-only before/after,0.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N10,Ribadesella / Cangas de Onís,placebo,Z3,site-only before/after,5.0,0.0,not estimable: no flood detected in one period,,,,,,,
+N10,Ribadesella / Cangas de Onís,placebo,Z4,site-only before/after,4.0,0.0,not estimable: no flood detected in one period,,,,,,,
+POOLED,primary (Badajoz),real,Z1,vs controls,,,no detectable change,,,,,0.75,0.28,2.03
+POOLED,primary (Villagonzalo),real,Z2,vs controls,,,worse,,,,,21.22,5.42,83.06
+POOLED,primary (Badajoz),real,Z3,vs controls,,,no detectable change,,,,,0.52,0.18,1.53
+POOLED,"primary (Badajoz, Villagonzalo)",real,Z4,vs controls,,,no detectable change,,,,,2.3,0.98,5.38
+POOLED,"primary (Badajoz, Villagonzalo)",real,all zones,vs controls,,,no detectable change,,,,,1.67,1.0,2.79
+POOLED,primary (Badajoz),placebo,Z1,vs controls,,,no detectable change,,,,,0.63,0.12,3.22
+POOLED,primary (Badajoz),placebo,Z3,vs controls,,,no detectable change,,,,,0.69,0.1,4.68
+POOLED,primary (Badajoz),placebo,Z4,vs controls,,,worse,,,,,15.59,2.5,97.36
+POOLED,primary (Badajoz),placebo,all zones,vs controls,,,no detectable change,,,,,1.78,0.64,4.97

@@ -1,0 +1,30 @@
+area,site_id,site,height_m,height_known,bed_slope,L_m,upstream_line_m,Z1_floodplain_ha,Z1_town_share,Z2_floodplain_ha,Z2_town_share,Z3_floodplain_ha,Z4_floodplain_ha,control_floodplain_ha
+N01,N01,Murcia,1.5,False,0.0009,1667.0,5000.0,255.3,1.0,144.2,0.75,904.6,26.1,
+N01_C1,N01,Murcia,,,,,,,,,,,,1734.6
+N01_C2,N01,Murcia,,,,,,,,,,,,1089.0
+N02,N02,Lleida,1.5,False,0.0028,1000.0,5000.0,157.3,0.84,138.1,0.4,613.4,577.7,
+N02_C1,N02,Lleida,,,,,,,,,,,,2167.0
+N02_C2,N02,Lleida,,,,,,,,,,,,1896.0
+N03,N03,Aranjuez,1.5,False,0.00022,5000.0,5000.0,720.9,0.01,120.3,0.0,75.2,2547.7,
+N03_C1,N03,Aranjuez,,,,,,,,,,,,2900.2
+N03_C2,N03,Aranjuez,,,,,,,,,,,,2038.5
+N04,N04,Manlleu,2.5,True,0.00444,1000.0,5000.0,47.2,0.66,49.6,0.98,258.3,39.2,
+N04_C1,N04,Manlleu,,,,,,,,,,,,471.6
+N04_C2,N04,Manlleu,,,,,,,,,,,,575.2
+N05,N05,Badajoz,1.5,False,0.00124,1210.0,5000.0,207.6,0.22,145.7,0.75,289.4,1193.2,
+N05_C1,N05,Badajoz,,,,,,,,,,,,2180.1
+N05_C2,N05,Badajoz,,,,,,,,,,,,2976.6
+N06,N06,Villagonzalo,1.5,False,0.00118,1271.0,5000.0,202.7,0.22,189.3,0.31,37.0,781.8,
+N06_C1,N06,Villagonzalo,,,,,,,,,,,,1426.4
+N06_C2,N06,Villagonzalo,,,,,,,,,,,,1311.0
+N07,N07,La Bañeza,1.5,False,0.00214,1000.0,5000.0,125.0,1.0,84.2,1.0,590.2,493.6,
+N07_C1,N07,La Bañeza,,,,,,,,,,,,2275.4
+N07_C2,N07,La Bañeza,,,,,,,,,,,,2323.1
+N08,N08,Husillos (Palencia),1.5,False,0.00122,1230.0,5000.0,158.1,1.0,155.4,0.58,536.8,374.2,
+N09,N09,Renedo de Esgueva (Valladolid),1.5,False,0.00128,701.0,701.0,216.1,0.43,107.4,0.0,974.4,682.0,
+N09_C1,N09,Renedo de Esgueva (Valladolid),,,,,,,,,,,,1457.7
+N09_C2,N09,Renedo de Esgueva (Valladolid),,,,,,,,,,,,1310.2
+N10,N10,Ribadesella / Cangas de Onís,1.5,False,0.00056,2679.0,5000.0,25.9,0.0,25.2,0.01,64.3,262.1,
+N11,N11,Cavia,0.9,True,0.00182,1000.0,5000.0,146.2,0.88,71.1,0.76,734.1,826.0,
+N11_C1,N11,Cavia,,,,,,,,,,,,1703.6
+N11_C2,N11,Cavia,,,,,,,,,,,,1947.9

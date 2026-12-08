@@ -1,0 +1,11 @@
+site_id,flow,Q,note,P,t100_km2_in_domain,mod_km2,t100_share_inside_model,model_share_inside_t100
+N05,Q100 GloFAS 1997-2026,17078818114.4,not estimable: Q100 missing or above the sweep,,,,,
+N05,Q100 gauge PRADO RUANO 1913-1931,168249485867.8,not estimable: Q100 missing or above the sweep,,,,,
+N06,Q100 GloFAS 1997-2026,1098.8,,,17.516,4.38,0.221,0.883
+N06,Q100 GloFAS 1997-2026,1098.8,,0.5,17.516,4.397,0.222,0.883
+N06,Q100 GloFAS 1997-2026,1098.8,,1.0,17.516,4.405,0.222,0.883
+N06,Q100 gauge VALVERDE 2009-2022,45165.6,not estimable: Q100 missing or above the sweep,,,,,
+N10,Q100 GloFAS 1997-2026,268.1,,,4.914,2.384,0.479,0.989
+N10,Q100 GloFAS 1997-2026,268.1,,0.5,4.914,2.384,0.479,0.989
+N10,Q100 GloFAS 1997-2026,268.1,,1.0,4.914,2.384,0.479,0.989
+N10,Q100 gauge ARRIONDAS 2018-2022,,not estimable: Q100 missing or above the sweep,,,,,

@@ -1,0 +1,18 @@
+level,test,c,n_test,reject,pass
+single,half1->half2,3.6809,5145,0.0556,PASS
+single,half2->half1,3.7272,5600,0.0462,PASS
+single,all a -> design b,3.7272,5377,0.0,PASS
+pooled,reps0-99->100-199,1.9047,100,0.04,PASS
+pooled,reps100-199->0-99,1.676,100,0.09,FAIL
+pooled,all a -> design b Z1,1.8976,200,0.0,PASS
+pooled,all a -> design b Z2,1.8976,200,0.275,FAIL
+single,power +1 pp design a,3.7272,10745,0.1169,
+pooled,power +1 pp design a fake,1.8976,200,0.99,
+single,power +1 pp design b,3.7272,5377,0.0768,
+pooled,power +1 pp design b Z1,1.8976,200,1.0,
+pooled,power +1 pp design b Z2,1.8976,200,1.0,
+single,power +3 pp design a,3.7272,10745,0.2564,
+pooled,power +3 pp design a fake,1.8976,200,1.0,
+single,power +3 pp design b,3.7272,5377,0.1679,
+pooled,power +3 pp design b Z1,1.8976,200,1.0,
+pooled,power +3 pp design b Z2,1.8976,200,1.0,

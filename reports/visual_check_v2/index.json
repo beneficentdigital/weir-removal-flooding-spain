@@ -1,0 +1,162 @@
+[
+ {
+  "site_id": "N07",
+  "site": "La Ba\u00f1eza",
+  "removal_year": 2022,
+  "when": "before",
+  "peak_date": "2019-12-19",
+  "image_date": "2019-12-19",
+  "lag_days": 0,
+  "peak_q_m3s": 280.8,
+  "flooded_ha": 0.1,
+  "files": {
+   "aerial": "N07_before_aerial.jpg",
+   "change": "N07_before_change.jpg",
+   "outline": "N07_before_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N07",
+  "site": "La Ba\u00f1eza",
+  "removal_year": 2022,
+  "when": "after",
+  "peak_date": "2024-02-27",
+  "image_date": "2024-03-02",
+  "lag_days": 4,
+  "peak_q_m3s": 117.6,
+  "flooded_ha": 0.4,
+  "files": {
+   "aerial": "N07_after_aerial.jpg",
+   "change": "N07_after_change.jpg",
+   "outline": "N07_after_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N10",
+  "site": "Ribadesella / Cangas de On\u00eds",
+  "removal_year": 2024,
+  "when": "before",
+  "peak_date": "2019-01-23",
+  "image_date": "2019-01-23",
+  "lag_days": 0,
+  "peak_q_m3s": 252.5,
+  "flooded_ha": 45.5,
+  "files": {
+   "aerial": "N10_before_aerial.jpg",
+   "change": "N10_before_change.jpg",
+   "outline": "N10_before_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N10",
+  "site": "Ribadesella / Cangas de On\u00eds",
+  "removal_year": 2024,
+  "when": "after",
+  "peak_date": "2026-03-07",
+  "image_date": "2026-03-10",
+  "lag_days": 3,
+  "peak_q_m3s": 133.0,
+  "flooded_ha": 11.4,
+  "files": {
+   "aerial": "N10_after_aerial.jpg",
+   "change": "N10_after_change.jpg",
+   "outline": "N10_after_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N04",
+  "site": "Manlleu",
+  "removal_year": 2021,
+  "when": "before",
+  "peak_date": "2014-11-30",
+  "image_date": "2014-11-30",
+  "lag_days": 0,
+  "peak_q_m3s": 519.0,
+  "flooded_ha": 2.8,
+  "files": {
+   "aerial": "N04_before_aerial.jpg",
+   "change": "N04_before_change.jpg",
+   "outline": "N04_before_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N04",
+  "site": "Manlleu",
+  "removal_year": 2021,
+  "when": "after",
+  "peak_date": "2026-03-07",
+  "image_date": "2026-03-08",
+  "lag_days": 1,
+  "peak_q_m3s": 282.1,
+  "flooded_ha": 11.5,
+  "files": {
+   "aerial": "N04_after_aerial.jpg",
+   "change": "N04_after_change.jpg",
+   "outline": "N04_after_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N05",
+  "site": "Badajoz",
+  "removal_year": 2023,
+  "when": "before",
+  "peak_date": "2019-12-21",
+  "image_date": "2019-12-24",
+  "lag_days": 3,
+  "peak_q_m3s": 1053.4,
+  "flooded_ha": 8.4,
+  "files": {
+   "aerial": "N05_before_aerial.jpg",
+   "change": "N05_before_change.jpg",
+   "outline": "N05_before_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N05",
+  "site": "Badajoz",
+  "removal_year": 2023,
+  "when": "after",
+  "peak_date": "2026-02-08",
+  "image_date": "2026-02-08",
+  "lag_days": 0,
+  "peak_q_m3s": 1874.0,
+  "flooded_ha": 216.9,
+  "files": {
+   "aerial": "N05_after_aerial.jpg",
+   "change": "N05_after_change.jpg",
+   "outline": "N05_after_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N06",
+  "site": "Villagonzalo",
+  "removal_year": 2023,
+  "when": "before",
+  "peak_date": "2019-12-21",
+  "image_date": "2019-12-24",
+  "lag_days": 3,
+  "peak_q_m3s": 504.8,
+  "flooded_ha": 5.8,
+  "files": {
+   "aerial": "N06_before_aerial.jpg",
+   "change": "N06_before_change.jpg",
+   "outline": "N06_before_outline.jpg"
+  }
+ },
+ {
+  "site_id": "N06",
+  "site": "Villagonzalo",
+  "removal_year": 2023,
+  "when": "after",
+  "peak_date": "2026-02-08",
+  "image_date": "2026-02-08",
+  "lag_days": 0,
+  "peak_q_m3s": 1123.6,
+  "flooded_ha": 14.0,
+  "files": {
+   "aerial": "N06_after_aerial.jpg",
+   "change": "N06_after_change.jpg",
+   "outline": "N06_after_outline.jpg"
+  }
+ }
+]

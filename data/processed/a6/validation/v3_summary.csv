@@ -1,0 +1,16 @@
+level,delta,design,zone,n,reject_rate
+single,0.0,a,all,11000,0.12836363636363637
+single,0.0,b,all,6800,0.0
+single,1.0,a,all,11000,0.25263636363636366
+single,1.0,b,all,6800,0.16544117647058823
+single,3.0,a,all,11000,0.4721818181818182
+single,3.0,b,all,6800,0.37191176470588233
+pooled,0.0,a,fake,200,0.015
+pooled,0.0,b,Z1,200,0.25
+pooled,0.0,b,Z2,200,0.0
+pooled,1.0,a,fake,200,0.74
+pooled,1.0,b,Z1,200,0.185
+pooled,1.0,b,Z2,200,0.55
+pooled,3.0,a,fake,200,1.0
+pooled,3.0,b,Z1,200,1.0
+pooled,3.0,b,Z2,200,1.0

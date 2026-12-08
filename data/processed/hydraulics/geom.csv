@@ -1,0 +1,6 @@
+site_id,site,upland_km2,n_sections,upstream_km,downstream_km,B_m,B_source,B_n,town_sections,town_sections_upstream,centreline
+N04,Manlleu,246.3,159,8.0,7.8,72.9,OSM,28,76,44,OSM: el Gurri
+N05,Badajoz,46262.8,159,8.0,7.8,89.5,OSM,28,55,7,OSM: Río Guadiana
+N06,Villagonzalo,39279.1,159,8.0,7.8,132.4,OSM,28,0,0,OSM: Río Guadiana
+N07,La Bañeza,1280.4,159,8.0,7.8,15.0,"PNOA by eye: 15, 10, 20 m at 250/850/2050 m downstream (canopy hides 2 of 5)",3,96,49,OSM: Río Tuerto
+N10,Ribadesella / Cangas de Onís,1251.8,140,8.0,6.0,71.9,OSM,28,37,0,OSM: Río Sella

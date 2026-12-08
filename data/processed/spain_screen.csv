@@ -1,0 +1,39 @@
+removal_id,name,year,river,district,municipality,town,place,town_pop,people_t100,t100_municipalities,upstream_km2,height_m,sources,snap_ambiguous,lat,lon,score
+ES00592,Azud del Rincón de Beniscornia,2021.0,,,,Javalí Nuevo,town,3230.0,31269.0,"Alcantarilla, Molina de Segura, Murcia, Torres de Cotillas, Las",10079.7,,DRE,False,37.98479,-1.16986,0.857
+ES00639,Vado de Butsenit,2022.0,,,,,,,1341.0,Lleida,11958.6,,DRE,False,41.57466,0.58817,0.645
+ES00608,Estación RECCA Aranjuez,2022.0,,,,,,,442.0,"Aranjuez, Borox, Seseña",21041.8,,DRE,False,40.0,-3.722,0.632
+ES00530,Resclosa Can Grau o Salami,2021.0,GURRI,Cuencas Internas de Cataluña,les Masies de Roda,Manlleu,city,20647.0,2098.0,"Gurb, Les Masies de Roda, Les Masies de Voltregà, Manlleu, Roda de Ter",1383.9,2.5,ENRR+DRE,False,41.98362,2.29897,0.629
+ES00600,Vado,2023.0,,,,,,,750.0,Badajoz,46262.8,,DRE,False,38.89951,-6.92283,0.618
+ES00144,Corindón,2017.0,Turia,Jucar,Chulilla,Chulilla,village,772.0,29.0,"Bugarra, Gestalgar",4854.3,1.5,ENRR+DRE,False,39.62741,-0.87471,0.585
+ES00601,Badén de Villagonzalo,2023.0,,,,,,,117.0,"Guareña, Valverde de Mérida, Villagonzalo",39279.1,,DRE,False,38.90136,-6.19013,0.548
+ES00675,Weir on the Tuerto River,2022.0,,,,La Bañeza,town,11057.0,1375.0,"Bañeza, La, Regueras de Arriba, Soto de la Vega",1280.4,,DRE,False,42.30567,-5.89069,0.542
+ES00642,Can Poc Oli Dam (Riera de Rajadell structure),2022.0,,,,Manresa,city,76250.0,551.0,"Manresa, Sant Joan de Vilatorrada",1153.5,,DRE,False,41.70771,1.83695,0.527
+ES00651,Gauging Station of the Automatic Hydrogical Information System -  Palencia,2023.0,,,,Husillos,village,200.0,1217.0,"Grijota, Palencia",2248.5,,DRE,False,42.03621,-4.55807,0.515
+ES00641,Finca la fe,2023.0,,,,Villarmentero de Esgueva,village,127.0,9254.0,Valladolid,1009.0,,DRE,False,41.67744,-4.55356,0.512
+ES00916,AS5511 - Omedina,2024.0,,,,Ribadesella,town,5730.0,1774.0,"Cangas de Onís, Parres, Ribadesella",1251.8,,DRE,False,43.4305,-5.0671,0.483
+ES00123,Carburos,2017.0,Turia,Jucar,Teruel,,,,953.0,Teruel,868.0,2.0,ENRR+DRE,False,40.35655,-1.18277,0.469
+ES00638,Gauge System Automatic Hydrological Information Megeces,2022.0,,,,Mojados,town,3054.0,15.0,Mojados,2276.8,,DRE,False,41.41572,-4.57198,0.43
+ES00015,Azud de El Picazo,2019.0,Río Júcar,Jucar,Villanueva de la Jara,El Picazo,village,742.0,0.0,,3292.9,1.0,ENRR+DRE,False,39.44686,-2.08595,0.417
+ES00848,GU079001,2022.0,,,,Oria,town,17842.0,91.0,"Donostia/San Sebastián, Lasarte-Oria, Usurbil",836.9,,DRE,False,43.26858,-2.05589,0.396
+ES00878,Puente Lles Dam,2022.0,,,,,,,777.0,"Peñamellera Baja, Ribadedeva, Val de San Vicente",1172.7,,DRE,False,43.32245,-4.60234,0.391
+ES00850,Pistas Michelin 1,2023.0,,,,Oria,town,17842.0,91.0,"Donostia/San Sebastián, Lasarte-Oria, Usurbil",836.9,,DRE,False,43.27147,-2.02776,0.363
+ES00852,Asteasuainzarra,2023.0,,,,Oria,town,17842.0,91.0,"Donostia/San Sebastián, Lasarte-Oria, Usurbil",836.9,,DRE,False,43.27434,-2.03082,0.363
+ES00849,Pistas Michelin 2,2023.0,,,,Oria,town,17842.0,91.0,"Donostia/San Sebastián, Lasarte-Oria, Usurbil",836.9,,DRE,False,43.27127,-2.02699,0.363
+ES00605,Presa de Henchideros,2022.0,,,,Valdeganga,village,1871.0,0.0,,4844.3,,DRE,False,39.13987,-1.67726,0.355
+ES00026,Azud el Molino en Cavia,2016.0,Arlanzon,Duero,Burgos,Buniel,village,269.0,0.0,,1689.5,0.9,ENRR+DRE,False,42.28603,-3.84712,0.35
+ES00224,Presa de Yecla de Yeltes,2018.0,Yeltes,Duero,Yecla de Yeltes,Pozos de Hinojo,village,62.0,0.0,,1322.4,5.5,ENRR+DRE,False,40.94093,-6.47145,0.325
+ES00612,Estación RECCA Paracuellos del Jarama,2022.0,,,,,,,13.0,"Alcobendas, Coslada, Madrid, Paracuellos de Jarama, San Fernando de Henares",2671.6,,DRE,False,40.51,-3.552,0.321
+ES00551,azud C.R. Adrada de Haza,2015.0,Riaza,Duero,Adrada de Haza,Hoyales de Roa,village,269.0,0.0,,1101.5,2.5,ENRR,False,41.59348,-3.81388,0.307
+ES00105,azud C.R. Fuentecen,2015.0,Riaza,Duero,Fuentecen,Hoyales de Roa,village,269.0,0.0,,1101.5,3.0,ENRR+DRE,False,41.6286,-3.84157,0.307
+ES00560,Azud C.R. Adrada de Haza,2015.0,,,,Hoyales de Roa,village,269.0,0.0,,1101.5,,DRE,False,41.5954,-3.8128,0.307
+ES00636,Weir on the Guareña River,2023.0,,,,Villabuena del Puente,village,874.0,26.0,Toro,1080.3,,DRE,False,41.35753,-5.3964,0.297
+ES00610,Estación RECCA San Fernando de Henares,2022.0,,,,,,,5.0,"Coslada, Madrid, San Fernando de Henares",2841.8,,DRE,False,40.407,-3.509,0.295
+ES00055,azud C.R.Viejo Riego del Riaza,2015.0,Riaza,Duero,Torregalindo,Milagros,village,494.0,0.0,,948.4,2.0,ENRR+DRE,False,41.58438,-3.72469,0.292
+ES00629,Weir of Molino del Tío Pons,2022.0,,,,Donhierro,village,93.0,0.0,,2040.8,,DRE,False,41.13351,-4.70089,0.269
+ES00625,Weir of Molino Don Álvaro de Luna,2022.0,,,,Arévalo,town,7689.0,0.0,Arévalo,1297.5,,DRE,False,41.05958,-4.71507,0.268
+ES00662,Granja Pinilla,2023.0,,,,Palenzuela,village,266.0,0.0,,2416.5,,DRE,False,42.07413,-4.04361,0.252
+ES00529,Resclosa de la CH Matabosch o Casarramona,2021.0,TER,Cuencas Internas de Cataluña,Torelló,Vilaseca,village,147.0,0.0,"Sant Quirze de Besora, Santa Maria de Besora",923.2,2.0,ENRR+DRE,False,42.05221,2.24246,0.223
+ES00358,Restos de azud,2021.0,Guadaira,Guadalquivir,Morón de la Frontera/Arahal/Carmona/Mairena del Alcor/Alcalá de Guadaira,,,,4.0,Alcalá de Guadaíra,1034.2,0.25,ENRR+DRE,False,37.31263,-5.79431,0.22
+ES00257,Desembocadura Central As Conchas,2021.0,Grou (Fragoso),Miño-Sil,Lobios,,,,4.0,"Entrimo, Lobios",918.9,4.0,ENRR+DRE,False,41.94211,-8.05609,0.208
+ES00649,Passera de les Gambires,2022.0,,,,Santa Cecília de Voltregà,village,206.0,0.0,"Gurb, Les Masies de Voltregà, Manlleu",1055.8,,DRE,False,42.03088,2.25273,0.203
+ES00597,Puente sobre río Ardila,2024.0,,,,,,,6.0,Jerez de los Caballeros,1586.9,,DRE,False,38.2809,-6.7483,0.176

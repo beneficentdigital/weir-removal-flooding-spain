@@ -1,0 +1,14 @@
+site_id,site,flow,Q,P,n_town_sections,dT_central_m,dT_min_m,dT_max_m,T_without_m,note
+N05,Badajoz,lowest Q2,57.6,0.5,7.0,0.8,0.0,3.2,136.3,
+N05,Badajoz,lowest Q2,57.6,1.0,7.0,3.0,0.0,6.3,136.3,
+N05,Badajoz,lowest Q2,57.6,1.5,7.0,7.2,5.0,10.8,136.3,
+N05,Badajoz,lowest Q2,57.6,2.0,7.0,14.4,12.2,18.0,136.3,
+N05,Badajoz,lowest Q2,57.6,2.5,7.0,21.6,19.3,25.1,136.3,
+N05,Badajoz,Q2 gauge PRADO RUANO 1913-1931,263.0,0.5,7.0,0.9,0.0,2.5,158.2,
+N05,Badajoz,Q2 gauge PRADO RUANO 1913-1931,263.0,1.0,7.0,2.0,0.0,7.3,158.2,
+N05,Badajoz,Q2 gauge PRADO RUANO 1913-1931,263.0,1.5,7.0,4.8,0.0,10.9,158.2,
+N05,Badajoz,Q2 gauge PRADO RUANO 1913-1931,263.0,2.0,7.0,10.8,0.0,15.7,158.2,
+N05,Badajoz,Q2 gauge PRADO RUANO 1913-1931,263.0,2.5,7.0,18.6,0.0,30.5,158.2,
+N06,Villagonzalo,lowest Q2,72.0,,,,,,,no town sections upstream of the weir
+N06,Villagonzalo,Q2 GloFAS 1997-2026,258.2,,,,,,,no town sections upstream of the weir
+N10,Ribadesella,lowest Q2,161.4,,,,,,,no town sections upstream of the weir

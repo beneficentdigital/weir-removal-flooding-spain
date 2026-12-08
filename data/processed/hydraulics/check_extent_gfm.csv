@@ -1,0 +1,3 @@
+site_id,acq,Q_glofas,model,valid_share,iou,hit_rate,false_alarm,obs_km2,mod_km2,iou_incl_ref_water,sweep_best_Q,sweep_best_iou
+N05,20260215T062630,1126.2,"no weir, central",0.7423935964195034,0.182,0.326,0.709,2.644,2.958,0.275,2194,0.214
+N06,20260214T182638,679.77,"no weir, central",0.6922960212769755,0.195,0.248,0.525,2.47,1.291,0.248,2185,0.365
