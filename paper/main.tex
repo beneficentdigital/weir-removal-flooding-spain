@@ -1,0 +1,250 @@
+% Working paper v2 (Hannah Ferrier-Grusch, Beneficent Digital).
+% Source reconstructed 2026-12-10 from the December 2026 PDF (docs/working-paper-2026-12.pdf); the original .tex
+% was not available. Model-dependent passages are marked %% MODEL and are regenerated from exports/paper_v2/.
+% Build: tectonic paper/main.tex   (or pdflatex + bibtex-free: references are inline)
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{siunitx}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\sisetup{group-separator={,},group-minimum-digits=4}
+\newcommand{\mps}{\,m$^3$\,s$^{-1}$}
+\graphicspath{{../exports/paper_v2/}{../exports/paper/}}
+\input{numbers.tex}
+
+\title{\textbf{Removing low weirs does not raise flood levels:}\\hydraulic and gauge evidence from Spain}
+\author{Hannah Ferrier-Grusch\\\small Beneficent Digital}
+\date{Working paper, \PaperDate}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent\input{abstract.tex}
+
+\smallskip\noindent\textbf{Keywords:} weir removal; dam removal; flooding; backwater; submerged weir; hydraulic
+modelling; river gauges; Spain; river restoration
+\end{abstract}
+
+\input{keyfigures.tex}
+
+\section{Introduction}
+River barrier removal is a central measure of river restoration in Europe. In 2021 Spain accounted for 108 of the
+barriers removed across the European Union, 87\% of them weirs (MITECO, 2022). The official national river
+restoration inventory lists 559 weir removals to March 2022, and Dam Removal Europe lists 1,019 Spanish removals. Most
+of these structures are \emph{azudes}: low weirs built to divert water to mills, irrigation channels or small power
+plants, most of which no longer serve any water use.
+
+A weir could influence flood levels in three ways. It raises the water surface upstream of itself; it holds a volume of
+water that could, in principle, delay a flood; and its removal changes the channel, by releasing stored sediment
+downstream and letting the bed adjust upstream. Hydraulic theory predicts that the first effect shrinks as flow rises
+and the weir becomes submerged (Chow, 1959; Villemonte, 1947), and that run-of-river weirs, which store little water,
+do little to attenuate floods. The quantitative evidence is thin. Published assessments are mostly single-site
+engineering models made before a removal (Roberts et al., 2007; Wyrick et al., 2009; Olson and Simeone, 2021), rarely
+span a range of weir heights and flows, and are rarely checked against measurements, because river gauges are seldom
+placed within the short reach a weir can affect.
+
+We address four questions:
+\begin{enumerate}[nosep]
+\item How much does a low weir raise the water level across the full range of flows, from low water to large floods,
+and over what distance?
+\item How large are these effects when the model is brought into line with an observed flood?
+\item How much flood water does a weir hold back, compared with the flood itself?
+\item Do gauge records at removed weirs show any change in medium- and high-flow behaviour after removal?
+\end{enumerate}
+
+\input{intro_methods_summary.tex}
+
+\section{Background}
+\subsection{How a weir affects water level}
+A weir holds water up behind it, like a step in the river. At low and normal flows this raises the water surface for a
+short distance upstream, the backwater (Chow, 1959). Downstream of the weir it has no effect. In a flood the water
+downstream rises too, until the step is under water. From then on the weir barely changes the water level; hydraulic
+engineers call this a drowned or submerged weir (Villemonte, 1947). So a weir's effect on water level is largest at low
+flow and shrinks as a flood grows (Figure~\ref{fig:schematic}). Removing it lowers water upstream at ordinary flows and
+changes little in a flood.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+% (a) normal flow
+\begin{scope}
+\node[anchor=west] at (0,3.1) {\textbf{(a)} Normal flow};
+\fill[brown!25] (0,0) -- (3.6,0.36) -- (3.6,1.1) -- (3.8,1.1) -- (3.8,0.33) -- (7,0.05) -- (7,-0.3) -- (0,-0.3) -- cycle;
+\fill[blue!25] (0,1.25) .. controls (2.0,1.25) and (3.0,1.22) .. (3.6,1.2) -- (3.6,0.36) -- (0,0) -- cycle;
+\fill[blue!25] (3.8,0.7) -- (7,0.45) -- (7,0.05) -- (3.8,0.33) -- cycle;
+\draw[blue!60!black,thick] (0,1.25) .. controls (2.0,1.25) and (3.0,1.22) .. (3.6,1.2);
+\draw[blue!60!black,thick] (3.8,0.7) -- (7,0.45);
+\draw[blue!60!black,dashed] (0,0.62) -- (7,0.45);
+\node[anchor=south,align=center,font=\footnotesize] at (1.8,1.3) {backwater: water held up\\for a short stretch upstream};
+\node[anchor=north] at (3.7,-0.35) {weir};
+\node[anchor=west,font=\footnotesize] at (4.1,1.05) {dashed: without weir};
+\end{scope}
+% (b) flood
+\begin{scope}[xshift=8cm]
+\node[anchor=west] at (0,3.1) {\textbf{(b)} Flood};
+\fill[brown!25] (0,0) -- (3.6,0.36) -- (3.6,1.1) -- (3.8,1.1) -- (3.8,0.33) -- (7,0.05) -- (7,-0.3) -- (0,-0.3) -- cycle;
+\fill[blue!25] (0,2.05) -- (7,1.8) -- (7,0.05) -- (3.8,0.33) -- (3.8,1.1) -- (3.6,1.1) -- (3.6,0.36) -- (0,0) -- cycle;
+\draw[blue!60!black,thick] (0,2.05) -- (7,1.8);
+\draw[blue!60!black,dashed] (0,2.0) -- (7,1.8);
+\node[anchor=north] at (3.7,-0.35) {weir};
+\node[anchor=south,align=center,font=\footnotesize] at (3.5,2.1) {weir drowned: water level almost\\the same with or without it};
+\end{scope}
+\end{tikzpicture}
+\caption{How a weir affects water level. (a) At normal flows the weir raises the water upstream of itself; downstream
+it has no effect. (b) In a flood the water downstream rises until the weir is under water, and its effect on the water
+level fades. Schematic, not to scale.}
+\label{fig:schematic}
+\end{figure}
+
+\subsection{Previous studies}
+Hydraulic modelling is the standard way to assess the flood effect of a removal, and published studies point the same
+way. Roberts et al.\ (2007) assessed the removal of the Secor Dam, a 2.5\,m low-head dam on the Ottawa River in Toledo,
+Ohio, with HEC-RAS models on LiDAR terrain, and concluded that removal would have minimal effects on flood hazard; an
+earlier report of the same modelling gives the largest difference in flood elevation as under 25\,cm, with no difference
+evident 1\,km above or below the dam (Roberts, 2003). The U.S. Geological Survey modelled dam-removal and culvert-retrofit
+sites in the northeastern United States before and after removal, and the 1\% annual-exceedance flood level fell at
+every site studied (Olson and Simeone, 2021). Reviewing small removals across the eastern United States, Tonitto and
+Riha (2016) note that low-head dams are generally not used for flood control, so their removal does not directly drive
+flooding. Wyrick et al.\ (2009) used hydraulic modelling to assess the local effects of removing small mill dams in
+southern New Jersey. Monitoring after the removal of the Pilchuck River Diversion Dam in Washington State found a rapid
+and modest channel response (Anderson et al., 2023).
+
+\subsection{The official Spanish position}
+The Cantábrico river basin authority (CH Cantábrico) states that weirs, whether in use or not, do not reduce the
+adverse effects of floods; that, unlike dams with storage, they do not attenuate flood peaks; and that they can
+increase damage by raising the water level and, when the force of the water breaks them, by sending soil and stones
+downstream (CH Cantábrico, 2026a,b). It promotes removing weirs that no longer serve any water use.
+
+\section{Data and methods}
+\subsection{Removals and gauges}
+Removals come from the official national river restoration inventory (ENRR; ENRR, 2022, 559 weir removals to March
+2022, with river, municipality, height and year) and from Dam Removal Europe's inventory (1,019 Spanish removals with
+year; Dam Removal Europe, 2026). After merging duplicates, 536 removals have a usable year between 1960 and 2021. Gauge
+records come from the ROEA yearbook (ROEA, 2022): 1,114 gauges in six basins (Cantábrico, Duero, Ebro, Guadiana,
+Segura, Tajo) with daily water level and flow to September 2022. Because gauge records go back decades, removals from
+before the satellite era count too.
+
+%% MODEL: section 3.2 and 3.3 text
+\input{methods_model.tex}
+
+\subsection{Gauge test}
+A gauge can only see a weir's effect if it sits inside the stretch where the weir held the water up: upstream of the
+weir, closer than roughly the weir height divided by the river slope (typically a few hundred metres to 2\,km). We
+screened every dated removal for such a gauge. Of the 536 removals, 182 have a gauge within 5\,km in a straight line,
+and 58 of these have at least two years of water-level records on each side of the removal year. From channel
+elevation and position on the river network, at 42 the gauge is downstream, at 11 it is upstream but beyond the weir's
+reach (for example 2\,km away where the backwater reaches about 130\,m), and 3 apparently close pairs (Segovia,
+Salamanca, Monroy) turned out to be downstream. Two remain:
+\begin{itemize}[nosep]
+\item the Esla at Cistierna (León), where the 2.0\,m Vegamediana weir was removed in 2010 about 0.1 to 0.5\,km below
+the gauge;
+\item the Bernesga at Villamanín (León), where a 15\,m hydroelectric dam from 1922 was removed in 2011 about 1.2 to
+1.6\,km below the gauge, and a weir of unknown height in 2012 about 0.1 to 0.5\,km below it.
+\end{itemize}
+The yearbook's flows are calculated from water level with each station's rating curve, so level and flow cannot be
+compared directly. Instead we compared each gauge's flow with a neighbouring gauge on the same river with its own
+rating. If the weir had been holding the water up at the gauge and the rating stayed the same, the gauge's flow would
+drop relative to its neighbour after removal. Ratios are medians of daily values per hydrological year (October to
+September), in three flow classes (thirds of the neighbour's flow).
+
+\section{Results}
+%% MODEL: sections 4.1 to 4.7, Tables 1 to 3, Figures 2 to 6
+\input{results_model.tex}
+
+\subsection{Gauges: no change after removal}
+At medium and high flows, the ones relevant to flooding, neither gauge shows a change after removal
+(Table~\ref{tab:gauges}, Figure~\ref{fig:gauges}). At low flows the ratios swing far more from year to year than any
+weir could explain (Cistierna 0.83 to 3.96; Villamanín 0.13 to 2.0), because of irrigation and reservoir releases, so
+they cannot be read.
+
+\begin{table}[t]
+\centering\small
+\caption{Change in the median flow ratio (gauge / neighbour) after removal.}
+\label{tab:gauges}
+\begin{tabularx}{\textwidth}{@{}Xlrrr@{}}
+\toprule
+Gauge pair & Removal & Low flows & Medium flows & High flows\\
+\midrule
+Cistierna vs Riaño reservoir outlet (15\,km upstream) & 2010, 2.0\,m weir & +13\% & $-2$\% & +1\%\\
+Villamanín vs León (44\,km downstream) & 2011 dam, 2012 weir & $-54$\% & +2\% & +4\%\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig_gauges.pdf}
+\caption{Yearly median flow ratio of each gauge to its neighbour at medium and high flows. Dashed lines mark removals.
+If the removed structure had been holding up the water at the gauge, the ratio would drop after removal. It does not.}
+\label{fig:gauges}
+\end{figure}
+
+\section{Discussion}
+%% MODEL: discussion 5.1, 5.2, Table 5 row, 5.4
+\input{discussion_model.tex}
+
+\section{Conclusions}
+%% MODEL
+\input{conclusions.tex}
+
+\section*{Methods record}
+\input{methods_record.tex}
+
+\section*{Data and code availability}
+All code, frozen analysis plans and the data behind every figure are openly available at
+\url{https://github.com/beneficentdigital/weir-removal-flooding-spain}. Code is released under the MIT licence; text
+under CC BY 4.0. \input{licence_terrain.tex}
+
+\section*{Author contributions}
+Hannah Ferrier-Grusch: conceptualisation, methodology, analysis, writing.
+
+\appendix
+\section{Satellite flood maps on small rivers}
+A direct measurement would compare flooded area near removed weirs with matched control rivers before and after
+removal. We set this up with Sentinel-1 radar and report here why current open radar data cannot resolve the question
+on rivers this small, as a guide for others. The full record is in the repository.
+
+\paragraph{The Copernicus archive.} The Global Flood Monitoring service (GFM) publishes a flood map for every
+Sentinel-1 pass since 2015, the majority vote of three algorithms (DLR, LIST, TU Wien) at 20\,m. At five shortlisted
+sites it had data for only about 40\% of high-flow passes and flagged flooding on very few. More importantly, its
+archive ends in April 2024 and later maps come from newer algorithm versions, so in a before/after design ``after
+removal'' coincides with ``new algorithm''.
+
+\paragraph{Our own maps.} To avoid that break we mapped every pass ourselves with one fixed method, the TU Wien
+Bayesian algorithm (Bauer-Marschallinger et al., 2022), at 43 of 109 eligible removals, and set up a
+before-after-control-impact comparison (Stewart-Oaten et al., 1992) with a paired-catchment calibration estimator
+(Alila et al., 2009). The statistics could be made to work: after the fix, false alarms on fake removals were 5.6\% and
+4.6\% for single sites (Bertrand et al., 2004). The maps could not. Checked against GFM's two independent algorithms on
+the same radar pass at 10 random sites, our maps marked 5 to 24\% of the floodplain flooded at six sites where neither
+saw any flood, and the median agreement (critical success index) where they did see water was 0.26 against a pass mark
+of 0.70 (Figure~\ref{fig:v1}). Our implementation agrees well with GFM's own TU Wien layer, so the problem is the method
+on these rivers, not the code.
+
+\paragraph{Why.} Calm water looks dark to radar, but so do waterlogged fields after rain, smooth or freshly worked ground
+and slopes in radar shadow. The floodplain strips beside these weirs are often only a few 20\,m pixels wide, so a single
+wet field can decide the result. This matches the literature: Sentinel-1 struggles with rivers narrower than about
+100\,m (Liz and Ribas, 2022), its water omission errors are highest where narrow rivers dominate (Vanderhoof et al.,
+2023), and small floods score lower for every method (Roth et al., 2025). Add mostly modest events (2015--2025 included
+long droughts) and a small expected effect, and the question is beyond what the sensor can resolve. Better routes are
+very high-resolution optical imagery on cloud-free days after floods, or a revisit once more large floods have been
+recorded after recent removals.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig_v1.pdf}
+\caption{Share of the floodplain mapped as flooded by our map and by GFM's DLR and LIST algorithms, on the same radar
+pass, at 10 random sites. * Neither DLR nor LIST mapped 50 or more flooded pixels: no flood in the reference.}
+\label{fig:v1}
+\end{figure}
+
+{\sloppy\input{references.tex}}
+\end{document}

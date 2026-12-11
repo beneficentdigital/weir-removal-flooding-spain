@@ -1,0 +1,135 @@
+# Check H (analysis-plan.md Addendum 7): run HEC-RAS 1D steady projects from hecras/ on a Windows runner.
+# Triggered by pushes to the hecras-check branch. Results come back as the "hecras-results" artifact.
+name: hecras
+on:
+  push:
+    branches: [hecras-check]
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: windows-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download HEC-RAS 7.0.2 (USACE HEC official release)
+        shell: pwsh
+        run: |
+          $u = "https://github.com/HydrologicEngineeringCenter/hec-downloads/releases/download/1.0.48/HEC-RAS_702_with_Linux_Setup.exe"
+          Invoke-WebRequest $u -OutFile "$env:RUNNER_TEMP\setup.exe"
+          (Get-Item "$env:RUNNER_TEMP\setup.exe").Length
+      - name: Silent install
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force out | Out-Null
+          $p = Start-Process "$env:RUNNER_TEMP\setup.exe" -ArgumentList '/s','/v"/qn /l*v C:\hecras_install.log"' -PassThru
+          if (-not $p.WaitForExit(1200000)) { $p.Kill(); "install timed out" | Out-File out\install_status.txt }
+          "exit $($p.ExitCode)" | Out-File -Append out\install_status.txt
+          Copy-Item C:\hecras_install.log out\ -ErrorAction SilentlyContinue
+          Get-ChildItem "C:\Program Files*\HEC" -Recurse -Include *.exe -ErrorAction SilentlyContinue | Select-Object FullName, Length | Out-File out\exe_list.txt -Width 300
+          Get-Content out\exe_list.txt
+      - name: Runtime libraries for RasSteady (DLL check, VC++ runtimes)
+        shell: pwsh
+        run: |
+          $x64 = "C:\Program Files (x86)\HEC\HEC-RAS\7.0.2\x64"
+          $dumpbin = Get-ChildItem "C:\Program Files*\Microsoft Visual Studio" -Recurse -Filter dumpbin.exe -ErrorAction SilentlyContinue | Where-Object FullName -match 'Hostx64\\x64' | Select-Object -First 1
+          $deps = & $dumpbin.FullName /dependents "$x64\RasSteady.exe" | Where-Object { $_ -match '^\s+\S+\.dll\s*$' } | ForEach-Object { $_.Trim() }
+          foreach ($dll in $deps) {
+            $here = Test-Path "$x64\$dll"; $sys = Test-Path "C:\Windows\System32\$dll"
+            "$dll  in_x64=$here  in_system32=$sys" | Out-File -Append out\dll_check.txt
+          }
+          Get-Content out\dll_check.txt
+          Get-ChildItem $x64 -Filter *.dll | Select-Object Name | Out-File out\x64_dlls.txt
+          foreach ($u in "https://aka.ms/vs/17/release/vc_redist.x64.exe", "https://aka.ms/vs/17/release/vc_redist.x86.exe") {
+            $f = "$env:RUNNER_TEMP\" + ($u -split '/')[-1]; Invoke-WebRequest $u -OutFile $f
+            Start-Process $f -ArgumentList '/install', '/quiet', '/norestart' -Wait
+          }
+          # every DLL any file in x64 needs, and whether Windows can find it (exe folder, System32, PATH)
+          $need = @{}
+          foreach ($f in (Get-ChildItem $x64 -Include *.dll, *.exe -Recurse)) {
+            & $dumpbin.FullName /dependents $f.FullName | Where-Object { $_ -match '^\s+\S+\.dll\s*$' } | ForEach-Object { $need[$_.Trim()] += @($f.Name) }
+          }
+          foreach ($dll in $need.Keys | Sort-Object) {
+            $found = (Test-Path "$x64\$dll") -or (Test-Path "C:\Windows\System32\$dll") -or [bool](Get-Command $dll -ErrorAction SilentlyContinue)
+            if (-not $found -and $dll -notmatch '^api-ms-|^ext-ms-') { "MISSING $dll  needed by: $($need[$dll] -join ', ')" | Out-File -Append out\dll_missing.txt }
+          }
+          if (Test-Path out\dll_missing.txt) { Get-Content out\dll_missing.txt } else { "nothing missing" | Out-File out\dll_missing.txt }
+          # Visual C++ 2010 and 2008 runtimes (MSVCR100, MSVCP100, MSVCR90): normally installed by the HEC-RAS setup,
+          # skipped by the silent install
+          choco install vcredist2010 vcredist2008 -y --no-progress | Select-Object -Last 3
+          "after runtimes: MSVCR100 $(Test-Path C:\Windows\System32\MSVCR100.dll)" | Out-File -Append out\dll_missing.txt
+          pip install h5py --quiet
+      - name: Run plans (with screenshots to see any dialog)
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          function Shot($f) {
+            $b = [System.Windows.Forms.SystemInformation]::VirtualScreen
+            $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+            $g = [System.Drawing.Graphics]::FromImage($bmp); $g.CopyFromScreen($b.Left, $b.Top, 0, 0, $bmp.Size)
+            $bmp.Save($f); $g.Dispose(); $bmp.Dispose()
+          }
+          function Wins($tag) {
+            Get-Process | Where-Object { $_.MainWindowTitle } | Select-Object Id, ProcessName, MainWindowTitle |
+              Out-File -Append out\windows.txt -Width 300
+            "---- $tag" | Out-File -Append out\windows.txt
+          }
+          $ras = Get-ChildItem "C:\Program Files*\HEC" -Recurse -Filter Ras.exe -ErrorAction SilentlyContinue | Select-Object -First 1
+          "Ras.exe: $($ras.FullName)" | Out-File out\run_log.txt
+          Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
+          # HEC-RAS Terms and Conditions for Use: accepted on the user's instruction (2026-12-09). Saves the full text.
+          function AcceptTCU {
+            $root = [System.Windows.Automation.AutomationElement]::RootElement
+            $cond = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::NameProperty, "Terms and Conditions for Use (TCU)")
+            $win = $root.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $cond)
+            if (-not $win) { "TCU window not found" | Out-File -Append out\run_log.txt; return }
+            $all = $win.FindAll([System.Windows.Automation.TreeScope]::Descendants, [System.Windows.Automation.Condition]::TrueCondition)
+            foreach ($e in $all) { "$($e.Current.ControlType.ProgrammaticName) | $($e.Current.Name)" | Out-File -Append out\tcu_controls.txt }
+            foreach ($e in $all) {
+              if ($e.Current.Name -like "Copy Statement*") {
+                try { $e.GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 2; Get-Clipboard | Out-File out\tcu_text.txt } catch { "copy failed: $_" | Out-File -Append out\run_log.txt }
+              }
+            }
+            foreach ($e in $all) {
+              if ($e.Current.Name -like "I agree*") { $e.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select(); Start-Sleep 1 }
+            }
+            foreach ($e in $all) {
+              if ($e.Current.Name -like "Next*") { $e.GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 3 }
+            }
+            "TCU accepted" | Out-File -Append out\run_log.txt
+          }
+          # the synthetic reach first; the sites only if it produced steady results
+          $dirs = @(Get-Item hecras\synthetic) + @(Get-ChildItem hecras -Directory | Where-Object Name -ne 'synthetic')
+          foreach ($d in $dirs) {
+            if ($d.Name -ne 'synthetic') {
+              python -c "import h5py,sys; h=h5py.File(r'C:\work\synthetic\synth.p02.hdf','r'); sys.exit(0 if 'Results/Steady' in h else 1)"
+              if ($LASTEXITCODE -ne 0) { "synthetic has no steady results: sites skipped" | Out-File -Append out\run_log.txt; break }
+            }
+            $w = "C:\work\$($d.Name)"; New-Item -ItemType Directory -Force $w | Out-Null
+            Copy-Item "$($d.FullName)\*" $w -Recurse
+            $prj = Get-ChildItem $w -Filter *.prj | Select-Object -First 1
+            foreach ($plan in Get-ChildItem $w -Filter *.p0?) {
+              $tag = "$($d.Name)_$($plan.Name)"
+              $t0 = Get-Date
+              $p = Start-Process $ras.FullName -ArgumentList '-c', "`"$($prj.FullName)`"", "`"$($plan.FullName)`"" -PassThru
+              Start-Sleep 30
+              Shot "out\shot_$($tag)_1.png"; Wins "$tag after 30 s"
+              AcceptTCU
+              Start-Sleep 20
+              Shot "out\shot_$($tag)_2.png"; Wins "$tag after TCU"
+              $ok = $p.WaitForExit(180000)
+              Shot "out\shot_$($tag)_3.png"; Wins "$tag end"
+              if (-not $ok) { Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue }
+              Get-Process | Where-Object { $_.ProcessName -match 'Ras' } | Stop-Process -Force -ErrorAction SilentlyContinue
+              "$tag finished=$ok exit=$($p.ExitCode) seconds=$(((Get-Date)-$t0).TotalSeconds)" | Out-File -Append out\run_log.txt
+              # a hung first plan means a data-error dialog for the whole project: skip its other plans
+              if (-not $ok -and $plan.Name -like '*.p01') { "$($d.Name): p01 hung, other plans skipped" | Out-File -Append out\run_log.txt; break }
+            }
+            Copy-Item $w "out\$($d.Name)" -Recurse
+          }
+          Get-Content out\run_log.txt
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hecras-results
+          path: out

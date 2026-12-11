@@ -7,7 +7,10 @@ Check 1: elevation-model water-surface step across the weir (mean centre elevati
   0-500 m downstream) vs the modelled step at the median daily flow (ws at the weir section minus ws one
   section downstream), with the weir minus without.
 Output: data/processed/hydraulics/results.csv, check_weir_step.csv
+        (with --terrain mdt02: results_mdt02.csv, check_weir_step_mdt02.csv; Amendment 4 sites only)
 """
+import sys
+
 import numpy as np
 import pandas as pd
 
@@ -15,6 +18,9 @@ OUT = "data/processed/hydraulics"
 SITES = {"N04": "Manlleu", "N05": "Badajoz", "N06": "Villagonzalo", "N07": "La Bañeza", "N10": "Ribadesella"}
 CENTRAL_C = 1.575
 NEG = 0.05
+TAG = "_" + sys.argv[2] if sys.argv[1:2] == ["--terrain"] and sys.argv[2] != "fabdem" else ""
+if TAG:
+    SITES = {k: v for k, v in SITES.items() if k in ("N05", "N06", "N10")}
 
 
 def at_q(df, q, col):
@@ -30,7 +36,7 @@ def at_q(df, q, col):
 marks = pd.read_csv(f"{OUT}/flow_markers.csv")
 rows, checks = [], []
 for sid, name in SITES.items():
-    df = pd.read_csv(f"{OUT}/summary_{sid}.csv")
+    df = pd.read_csv(f"{OUT}/summary_{sid}{TAG}.csv")
     q2 = marks[marks.site_id == sid].Q2.min()
     a = at_q(df, q2, "dh_weir").merge(at_q(df, q2, "dh_town_max")).merge(at_q(df, q2, "reach_m"))
     reg = a[np.isclose(a.C, 1.44) | np.isclose(a.C, 1.71)]
@@ -46,8 +52,8 @@ for sid, name in SITES.items():
                      "reach_central_m": c.reach_m, "reach_min_m": s.reach_m.min(), "reach_max_m": s.reach_m.max(),
                      "town_negligible_all": bool((s.dh_town_max < NEG).all()) if s.dh_town_max.notna().any() else None})
     # check 1
-    g = np.load(f"{OUT}/geom_{sid}.npz")
-    r = np.load(f"{OUT}/run_{sid}.npz")
+    g = np.load(f"{OUT}/geom_{sid}{TAG}.npz")
+    r = np.load(f"{OUT}/run_{sid}{TAG}.npz")
     pos = g["pos"]
     zc = g["Z"][np.arange(len(pos)), g["cen"]]
     kw = int(np.argmin(np.abs(pos)))
@@ -61,9 +67,9 @@ for sid, name in SITES.items():
                        "model_step_median_flow_m": round(step_w, 2)})
 
 res = pd.DataFrame(rows)
-res.to_csv(f"{OUT}/results.csv", index=False)
+res.to_csv(f"{OUT}/results{TAG}.csv", index=False)
 ch = pd.DataFrame(checks).drop_duplicates(["site_id", "P"])
-ch.to_csv(f"{OUT}/check_weir_step.csv", index=False)
+ch.to_csv(f"{OUT}/check_weir_step{TAG}.csv", index=False)
 pd.set_option("display.width", 250)
 print(res.round(3).to_string(index=False))
 print(ch.pivot(index="site_id", columns="P", values="model_step_median_flow_m").assign(dem_step=ch.groupby("site_id").dem_step_m.first()))

@@ -1,0 +1,67 @@
+\subsection{What the evidence shows}
+The evidence covers the three routes by which a weir could influence flooding. A weir raises the water only upstream of
+itself, most at ordinary flows and less as the flow deepens, so its removal lowers water levels upstream or leaves them
+unchanged. How much a weir still matters in a flood depends on the site and the weir: at Ribadesella weirs up to
+1.5\,m add about a tenth of a metre at flood flows, while the 2 to 2.5\,m Villagonzalo weir held 10- to 100-year flood
+levels up by 0.4 to 1.5\,m, so that its removal lowered them. A weir pool holds minutes of flood flow, too little to
+delay a flood. Across Spain, most removed weirs were low and on steep rivers, and could have influenced water levels
+over a few hundred metres at most. The two Spanish gauges able to see a weir's effect show no change at medium and
+high flows after removal. Published modelling of removals and the Cantábrico basin authority's position reach the same
+conclusion. The remaining route, sediment released after removal, matters for structures that held back large volumes
+of sediment: after the Elwha River dam removals, 1.0 to 1.5\,m of widespread riverbed aggradation was measured
+downstream (Ritchie et al., 2018), and Tonitto and Riha (2016) identify sediment as the main way a removal can affect
+flooding. Small run-of-river weirs hold little sediment, but a removal project should check it.
+
+\subsection{Robustness}
+Four features of the analysis bear on how far the conclusion can be trusted.
+\begin{itemize}[nosep]
+\item Every number compares two runs with the same terrain, flows and roughness, one with the weir and one without.
+Errors common to both runs largely cancel; the analysis does not rely on predicting absolute flood levels or flood
+extents.
+\item Two independent solvers, ours and HEC-RAS, agree on the same geometry: 99\% of no-weir water levels within
+0.10\,m, and the weir's effect within 0.10\,m or 20\% at 97 to 100\% of flows. At Ribadesella they differ by up to
+0.09\,m at flood flows, and we report both.
+\item The size of the effect is uncertain; its direction is not. The 190 sensitivity runs move the rise next to the
+weir by up to about 30\% at the 2-year flood, and the observed flood of February 2026 could not narrow it
+(Section~4.5). In no run, at no flow, was the water next to the weir lower with the weir than without it. The few
+cells far upstream where it was are a one-dimensional numerical effect that both programs show in different places
+(Section~\ref{sec:sens}).
+\item The gauge records and every published study we found point the same way.
+\end{itemize}
+
+\subsection{Comparison with published studies}
+Table~\ref{tab:lit} sets our results beside the published hydraulic studies of removals we could verify. All report
+minimal change or a fall in flood levels after removal; none reports a rise.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Published studies of the flood effect of low dam and weir removal, and this study.}
+\label{tab:lit}
+\begin{tabularx}{\textwidth}{@{}p{2.3cm}p{2.9cm}p{3.1cm}X@{}}
+\toprule
+Study & Site & Method & Flood-level finding\\
+\midrule
+Roberts et al.\ (2007); Roberts (2003) & Secor Dam, 2.5\,m, Ottawa River, Ohio & HEC-RAS on LiDAR, before and after &
+Minimal effect on flood hazard; under 25\,cm next to the dam, none 1\,km away\\
+Olson and Simeone (2021) & Nine dam-removal and culvert sites, northeastern US & 1D and 2D HEC-RAS, before and after,
+50\% to 0.2\% annual floods & 1\% annual-exceedance flood level fell at every site studied\\
+Wyrick et al.\ (2009) & Small mill dams, southern New Jersey & Hydraulic modelling & Used to assess local effects of
+removal\\
+Tonitto and Riha (2016) & Small removals across the eastern US & Review & Low-head dams generally not flood-control
+structures; removal does not directly drive flooding\\
+This study & Two Spanish weirs, 0.5--2.5\,m; 161 removals Spain-wide; two gauges & 1D with/without-weir model on LiDAR,
+checked against HEC-RAS; 190 sensitivity runs; gauge test & Removal lowers flood levels upstream or leaves them
+unchanged; 0.4--1.5\,m fall in 10- to 100-year levels at Villagonzalo; storage of minutes of flood flow; no change at
+two gauges\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Scope}
+The results describe how low weirs behave and what their removal changes at the river. They are not flood maps for any
+town: a specific removal still calls for a local study with surveyed terrain, the real weir height, and bridges and
+other structures on the reach. The modelled sites are two, and how fast a weir's effect fades differs between them, so
+the general pattern sets the direction, not a site's numbers. The flows come from a global reanalysis (GloFAS), not
+from local gauges. The Spain-wide estimate uses a single ratio from those two sites and slopes from 90\,m terrain, and
+its sample is dominated by steep northern rivers (Cantábrico and Miño-Sil hold 146 of the 180 weirs); weirs on flatter
+lowland rivers reach further. The gauge test rests on two stations.

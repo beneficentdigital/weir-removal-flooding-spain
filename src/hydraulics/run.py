@@ -7,6 +7,8 @@ line, centred on the section's channel centre. Overbank n on both sides, channel
 Weir: crest at bed + P across the channel, at the section nearest the weir point (pos = 0).
 
 Usage: python src/hydraulics/run.py N06 [N05 ...]
+       python src/hydraulics/run.py --terrain mdt02 N06 ...   (Amendment 4: reads geom_<site>_mdt02.npz,
+                                                               writes run_/summary_<site>_mdt02.*)
 Output per site: data/processed/hydraulics/run_<site>.npz (all water-surface profiles) and
                  data/processed/hydraulics/summary_<site>.csv (one row per flow x combination)
 """
@@ -30,6 +32,7 @@ SUBM_SET = [True, False]
 CENTRAL = dict(C=1.44 + (1.71 - 1.44) / 2, nch=0.040, nfp=0.045, subm=True)  # C central = midpoint
 NEGLIGIBLE = 0.05
 MIN_UP_SLOPE = 1e-4
+TAG = ""  # terrain tag: "" = FABDEM, "_mdt02" = LiDAR (Amendment 4)
 
 
 def rect_normal_depth(Q, B, n, S):
@@ -79,8 +82,8 @@ def build_sections(g, zb, B, nch, nfp):
 
 
 def _run(args):
-    sid, combo, flows = args
-    g = dict(np.load(f"{OUT}/geom_{sid}.npz"))
+    sid, combo, flows, tag = args
+    g = dict(np.load(f"{OUT}/geom_{sid}{tag}.npz"))
     zb, B, S_d = g["_zb"], float(g["_B"]), float(g["_S_down"])
     secs, _ = build_sections(g, zb, B, combo["nch"], combo["nfp"])
     kw = int(np.argmin(np.abs(g["pos"])))
@@ -96,13 +99,13 @@ def _run(args):
 
 
 def site(sid):
-    g = dict(np.load(f"{OUT}/geom_{sid}.npz"))
+    g = dict(np.load(f"{OUT}/geom_{sid}{TAG}.npz"))
     gm = pd.read_csv(f"{OUT}/geom.csv").set_index("site_id").loc[sid]
     B = float(gm.B_m)
     flows = pd.read_csv(f"{OUT}/flows.csv").query("site_id == @sid").Q.values
     zc = g["Z"][np.arange(len(g["Z"])), g["cen"]]
     zb, bl = bed_line(g["pos"], zc, B, flows[0])
-    np.savez_compressed(f"{OUT}/geom_{sid}.npz", **{k: v for k, v in g.items() if not k.startswith("_")},
+    np.savez_compressed(f"{OUT}/geom_{sid}{TAG}.npz", **{k: v for k, v in g.items() if not k.startswith("_")},
                         _zb=zb, _B=B, _S_down=bl["S_down"])
     _, clamped = build_sections(g, zb, B, 0.04, 0.045)
     print(sid, {k: round(v, 5) for k, v in bl.items()}, "sections with bed above a bank:", clamped, flush=True)
@@ -113,7 +116,7 @@ def site(sid):
     # central C (midpoint of the Table 8-1 range) is run too, for the central statement
     combos += [dict(P=p, C=CENTRAL["C"], nch=CENTRAL["nch"], nfp=CENTRAL["nfp"], subm=True) for p in P_KNOWN.get(sid, P_SET)]
     with Pool() as pool:
-        res = pool.map(_run, [(sid, c, flows) for c in combos])
+        res = pool.map(_run, [(sid, c, flows, TAG) for c in combos])
     base = {(c["nch"], c["nfp"]): ws for c, ws, _ in res if c["P"] is None}
     base_modes = {(c["nch"], c["nfp"]): m for c, _, m in res if c["P"] is None}
     pos, town = g["pos"], g["town"].astype(bool)
@@ -135,12 +138,16 @@ def site(sid):
                          "dh_town_max": dh[i, tz].max() if tz.any() else np.nan,
                          "reach_m": reach, "reach_capped": not len(below),
                          "dh_down_max_abs": np.abs(dh[i, kw + 1:]).max()})
-    np.savez_compressed(f"{OUT}/run_{sid}.npz", flows=flows, pos=pos, zb=zb, **store)
+    np.savez_compressed(f"{OUT}/run_{sid}{TAG}.npz", flows=flows, pos=pos, zb=zb, **store)
     df = pd.DataFrame(rows)
-    df.to_csv(f"{OUT}/summary_{sid}.csv", index=False)
+    df.to_csv(f"{OUT}/summary_{sid}{TAG}.csv", index=False)
     return df
 
 
 if __name__ == "__main__":
-    for s in sys.argv[1:]:
+    args = sys.argv[1:]
+    if args[:1] == ["--terrain"]:
+        TAG = "" if args[1] == "fabdem" else f"_{args[1]}"
+        args = args[2:]
+    for s in args:
         site(s)

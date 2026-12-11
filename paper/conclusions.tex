@@ -1,0 +1,29 @@
+Removing a low weir does not raise flood levels. A weir holds the water up only upstream of itself, most at ordinary
+flows and less as the flow deepens, and its pool holds minutes of flood flow, too little to delay a flood. In models of
+two Spanish sites on LiDAR terrain, checked against HEC-RAS, across weir heights from 0.5 to 2.5\,m and 190 sensitivity
+runs, removal lowered water levels next to the weir or left them unchanged at every flow. Where a weir is tall relative
+to the river, as at Villagonzalo, it held flood levels up by up to 1.5\,m at the 10-year flow, and its removal lowered
+them over about 2.7\,km. Across 161 removals in Spain, the median weir could have influenced water levels over less
+than 100\,m of river. The only two Spanish gauges placed to see a weir's effect show no change after removal, and
+published studies and the Cantábrico basin authority agree.
+
+\section{Changes from the first version}\label{sec:changes}
+The first version (December 2026) used a model on 30\,m global terrain (FABDEM) with a channel of fixed width. For this
+version the model was rebuilt on 2\,m LiDAR with channel banks from LiDAR at each section, and checked section by
+section against HEC-RAS 7.0.2 on identical geometry under pass/fail checks agreed in advance; the reported numbers are
+now HEC-RAS's. The comparison exposed errors in our first solver, now fixed and logged. What changed:
+\begin{itemize}[nosep]
+\item The Villagonzalo weir's effect on flood levels is larger: 0.4 to 1.5\,m at the 10- to 100-year flows for a 2 to
+2.5\,m weir (first version 0.5 to 0.9\,m), 1.7 to 2.2\,m at the 2-year flood (1.0 to 1.3\,m), over about 2.7\,km
+(about 3\,km).
+\item At Ribadesella the effect no longer disappears by the 2-year flood: weirs up to 1.5\,m add 0.10 to 0.15\,m at
+flood flows (first version 0.01\,m or less).
+\item The calibration test no longer shows the values to be upper values: the LiDAR model floods about as much as the
+observed flood, but with poor overlap, so the observed flood cannot narrow the values.
+\item The weir pool holds at most 12 minutes of the 10- to 100-year flow (first version 11); the Spain-wide estimate is
+unchanged in its median (92\,m) and share under 1\,km (96\%), with an upper factor of 2.9 (3.2).
+\item The first version reported up to 0.16\,m of lower water with the weir than without in some sensitivity runs and
+called it a solver artefact under investigation. With the rebuilt model this never happens next to the weir; it does
+happen in a small share of cells far upstream, in both our model and HEC-RAS, and is reported in Section~\ref{sec:sens}.
+\end{itemize}
+The direction of every finding, and the conclusion, are unchanged.

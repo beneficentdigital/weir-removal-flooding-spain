@@ -1,0 +1,11 @@
+Every analysis was written down before it ran (\texttt{specs/001-basin-flood-story/analysis-plan.md}). The gauge test
+and the original model and sensitivity design were frozen before they were run. The hydraulic model was then rebuilt
+(Addendum~7 of the plan): its pass/fail checks, synthetic tests (S), agreement with HEC-RAS (H) and geometry flags
+(G), were agreed before any rebuilt result was looked at, and every change to the model made after seeing a check is
+logged there with its reason, including the errors in our own solver that the HEC-RAS comparison exposed (each a
+departure from HEC-RAS's documented method), one change to the HEC-RAS set-up (the downstream water level given as a
+known value equal to our normal depth, after HEC-RAS's own normal-depth routine fell back to critical depth), and the
+two choices made after seeing results (HEC-RAS's energy method as the reference for drowned weirs, and channel banks
+taken from LiDAR at each section). The backwater reach is measured without a break from the weir, a definition made
+explicit after isolated cells far upstream were seen to inflate the furthest-point version. Analyses added after seeing results (terrain, calibration, storage, common scale,
+Spain-wide estimate) are marked post hoc. Findings, including failed approaches, are logged in \texttt{research.md}.

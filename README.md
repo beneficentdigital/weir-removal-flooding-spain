@@ -14,6 +14,28 @@ of every decision is in [`specs/001-basin-flood-story/`](specs/001-basin-flood-s
 
 Created by [@beneficentdigital](https://github.com/beneficentdigital).
 
+## Version 2 (December 2026): hydraulic model rebuilt and checked against HEC-RAS
+
+The working paper is [`docs/working-paper-2026-12-v2.pdf`](docs/working-paper-2026-12-v2.pdf) (LaTeX source in
+[`paper/`](paper/); "Changes from the first version" is its section 7). The hydraulic model was rebuilt on the CNIG
+2 m LiDAR (MDT02) with channel banks measured at each section, and checked against **HEC-RAS 7.0.2** run on identical
+geometry under pass/fail checks agreed in advance (analysis-plan.md, Addendum 7): 99 % of no-weir water levels within
+0.10 m, and the weir's effect within 0.10 m or 20 % at 97-100 % of flows. Reported numbers are HEC-RAS's.
+
+- The direction is unchanged: a weir raises the water only upstream of itself, and at no flow was the water next to a
+  weir lower with it than without it. Removal lowers flood levels upstream or leaves them unchanged.
+- The sizes changed. At Villagonzalo (Guadiana) a 2-2.5 m weir held 10- to 100-year flood levels up by 0.4-1.5 m
+  (v1: 0.5-0.9 m) over about 2.7 km. At Ribadesella (Sella) weirs up to 1.5 m add 0.10-0.15 m at flood flows (v1:
+  0.01 m or less).
+- The observed flood of 14 February 2026 no longer supports calling the values upper values; the paper says so.
+- In a small share of cells far upstream (under 1 %), both our solver and HEC-RAS give a lower level with the weir
+  than without, in different cells: a one-dimensional two-solution effect, reported in the paper (section 4.4).
+
+Where things are: solver `src/hydraulics/step.py`, v2 runs `src/hydraulics/run_v2.py`, HEC-RAS project writer
+`src/hydraulics/hecras_io.py` and projects `hecras/`, the GitHub Actions workflow that runs HEC-RAS
+`.github/workflows/hecras.yml`, check summaries `data/processed/hydraulics_v2/hecras_run17/`, paper numbers and
+figures `src/paper/v2_*.py` -> `exports/paper_v2/`.
+
 This repository is published as a **starting point**: the code, the frozen analysis plans, the validation results
 and the failures, so that others can build on them rather than repeat them.
 
@@ -24,7 +46,7 @@ and the failures, so that others can build on them rather than repeat them.
 | # | Approach | Outcome | Where |
 |---|---|---|---|
 | 1 | Copernicus GFM flood archive, before/after at 5 shortlisted towns | No usable answer: GFM flags few floods on these rivers, and its algorithm changes in April 2024, which confounds "after removal" | `src/floodmap/gfm*.py`, research.md F |
-| 2 | 1D with/without-weir hydraulic models at 5 towns | 3 usable. The weir's effect is largest at low flow and fades to nothing in large floods (≤ 0.1–0.6 m at a 2-year flood, depending on the assumed weir height) | `src/hydraulics/`, research.md G–I |
+| 2 | 1D with/without-weir hydraulic models at 5 towns | 3 usable (v1). Rebuilt in v2 on LiDAR and checked against HEC-RAS (see Version 2 above): the weir's effect is largest at low flow and shrinks as the flow deepens; how far it shrinks depends on the site | `src/hydraulics/`, research.md G–I |
 | 3 | Our own Sentinel-1 flood maps (TU Wien Bayesian method) at 109 removals with paired control rivers, before/after/control/impact | Statistics validated after a fix (calibration regression and randomization inference). **The flood maps failed the independent check (V1)**, so no effect is reported. 43 of 109 sites computed | `src/a6/`, analysis-plan.md Addendum 6 and Amendments 1–4 |
 | 4 | Spain-wide screen for river gauges inside a removed weir's backwater | Only 2 of 536 dated removals qualify (Esla at Cistierna; Bernesga at Villamanín). Both show no change at medium and high flows | `src/gauges/stage_screen.py`, research.md Q |
 | – | Before/after LiDAR of the river bed (Addendum 5) | Stopped: about 2,600 manual tile downloads and about 300 GB | `src/lidar/` |

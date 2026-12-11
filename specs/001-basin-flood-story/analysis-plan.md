@@ -890,7 +890,7 @@ knowing it will likely fail for Z1 on the 43 sites.
 **Previous status: DRAFT, awaiting the user's approval.** User decision of 2026-12-05: no result (pooled, interim or case
 study) is reported until the method passes these tests. Disclosure: the interim 43-site estimates, the case-study
 estimates, one control-vs-control placebo (39 tests) and the dry-day zone shares of the 43 sites have already been
-printed (docs/PROJECT_HISTORY.md, 2026-12-05). The pass marks below come from the sources, not from those numbers, except where
+printed (HANDOVER 2026-12-05). The pass marks below come from the sources, not from those numbers, except where
 marked "our choice".
 
 **Sources read in full for this amendment:** Roth et al. 2025 (Sci. Remote Sens. 11:100210, multi-event validation
@@ -955,7 +955,7 @@ the free EODC catalogue. Before V1: export ONE site, read its `batch_eecu_usage_
 estimate for 10 before submitting more (memory: compute-budget-rules).
 
 ### Amendment 4 to Addendum 6 (FROZEN 2026-12-07, before any run of the new estimator): calibration-regression estimator
-**Why:** V3 failed (Amendment 3). Exploratory diagnosis (docs/PROJECT_HISTORY.md, 2026-12-07): D = zone − control is not additive.
+**Why:** V3 failed (Amendment 3). Exploratory diagnosis (HANDOVER 2026-12-07): D = zone − control is not additive.
 Zones barely flood when controls do, so D tracks flood size and placebo effects follow the flood-size difference
 between periods. False positives come mostly from the regression branch, which is chosen by an additivity pre-test.
 **Sources read in full:** Stewart-Oaten, Bence & Osenberg 1992 (Ecology 73:1396). Non-additivity: "transform the
@@ -1034,3 +1034,287 @@ not floods visible to GFM.
 - **Decision (pre-specified):** "the maps are not fit for purpose. Stop and rethink the classifier before anything
   else." The 66 low-weir sites are not computed. No A6 effect estimate is reported.
 - **Cost:** V1 used 132.7 EECU-h (estimate 61; per-site 3–29 h; area-based estimates were up to 4 × low).
+
+## Addendum 7 (agreed 2026-12-09; drafted 2026-12-08, before any new hydraulic run): rebuild the hydraulic model to a checked standard
+**Why:** the user wants the model run for every barrier in Spain and shown on the site ("Calcular"). The model as run
+has known defects. It must pass the checks below before any number from it is used again.
+
+### Known defects (from research.md and the 08 Dec diagnostics)
+- **D1, sections cross ridges.** Sections are straight ±1.5 km lines. At Ribadesella's weir the section crosses a 47 m
+  ridge into low ground below the river bed; the 1D model counts it as flow area and the flood bypasses the weir.
+  Diagnostic (sections cut at the first ground 10 m above the bed): Villagonzalo unchanged; Ribadesella P 1.0 Δh at
+  ~Q2 0.01 → 0.19 m.
+- **D2, downstream structures ignored.** The straight bed line runs through structures (Badajoz: 2.4–2.7 m drop at +3.7 km).
+- **D3, inline weir method.** Δh < 0 at the weir section in the energy branch (to −0.20 m); a patch failed a synthetic
+  test and was reverted. HEC-RAS manual ch. 8 (inline structures) not yet read in full or followed.
+- **D4, crest across the floodplain at ground level**, so the weir equation carries floodplain flow at high flows.
+- **D5, Sella low-flow artefact** (no-weir water below the bed at 17–30 m³/s).
+- **D6, extent fit poor** (IoU 0.08–0.25 vs GFM). Not addressed here; recorded with every result.
+
+### Method
+1. **Reference solver: HEC-RAS itself** (USACE, Linux build, RasSteady), run on the same geometry and flows.
+   Our solver is kept only if it matches HEC-RAS (check H below); otherwise HEC-RAS results are used.
+2. **D3/D4:** read HEC-RAS Hydraulic Reference Manual ch. 8 in full and follow it (weir crest only across the structure,
+   energy vs weir flow choice as the manual states). Changes recorded here before they are run.
+3. **D1:** ineffective / disconnected flow area as in HEC-RAS: each section ends at the first ground point outward from
+   the channel above a set level (the highest modelled no-weir water surface + 2 m), and low ground behind a higher point
+   is ineffective until the water overtops it. Cut-level sensitivity: +1, +2, +5 m.
+4. **D2:** other barriers within the reach are added as inline weirs (position and height from the inventory, or from
+   LiDAR where measured), and the bed line steps at them.
+5. Outputs to `data/processed/hydraulics_v2/`; the current outputs are not overwritten.
+
+### Checks (all must pass; set before any run)
+- **S, synthetic reaches** (saved as tests in `src/hydraulics/tests/`): prismatic channel, no weir → normal depth
+  within 0.01 m of Manning; free weir → upstream level within 0.02 m of the weir equation; Δh ≥ −0.01 m at every section
+  for every flow and weir height; a section with a ridge and a disconnected low area gives the same result as the same
+  section cut at the ridge.
+- **H, HEC-RAS agreement** (Villagonzalo, Ribadesella, Badajoz; central settings; all 25 flows; P 0.5–2.5):
+  no-weir water surface within 0.10 m at 95 % of sections; Δh at the weir within 0.10 m or 20 % (whichever is larger)
+  in 95 % of cases. Disagreements listed, not averaged away.
+- **G, geometry flags per site** (a flagged site is not reported): centreline > 150 m from OSM at > 10 % of sections;
+  bed above a bank at > 10 % of sections; section truncated inside the channel; another structure in the reach
+  without a known height.
+- **R, real-site checks recorded with every result** (not pass/fail): weir step vs LiDAR (check 1), GFM extent IoU (check 2).
+- **Pilot before any national run:** 50 random inventory barriers; time per site, share flagged by G.
+
+### Status
+AGREED 2026-12-09: the user approved the checks as written. Work starts with S (synthetic tests) and D1 (ridge cut); HEC-RAS install follows once disk space was freed (26 GB free).
+
+### Log
+- **2026-12-09, S written** (`src/hydraulics/tests/test_synthetic.py`, 24 cases). Baseline on the unchanged solver:
+  S1 pass; S3 pass (on a regular two-floodplain reach; the real-site dips are not reproduced here, so S3 alone does
+  not clear D3, which H must settle); S2 fail by 0.025 m; S4 fail.
+- **S2 cause, a bug:** the weir crest was sampled on a 1 m grid including both end points, so a 20 m crest counted as
+  21 m. Fixed: 0.5 m strips at their midpoints. This also changes v1 results slightly if v1 is rerun.
+- **D1 implemented as HEC-RAS levee stations:** `Section(..., connected=True)` (v2 only; v1 default unchanged):
+  ground behind a higher point takes no water until the water overtops that point; the solver's lowest level is the
+  channel invert, not the section low point (expected to remove D5). The section-end cut (no-weir level + 2 m,
+  sensitivity +1/+5 m) is applied in the v2 geometry build, not yet written.
+- **After both changes: S 24/24 pass.** Not yet done: D3/D4 (ch. 8), D2, geometry v2, check H, check G, pilot.
+- **2026-12-09, D3/D4: what the manual says** (HEC-RAS 5.0 Hydraulic Reference Manual, CPD-69, 2016; read from the
+  PDF; User's Manual "Inline Structures" web page for crest entry):
+  - Layout (ch. 8 p. 8-3 to 8-6): four sections; the weir sits *between* section 3 (headwater, just upstream; physical
+    channel) and section 2 (tailwater, just downstream); ineffective areas at 2 and 3 with 1:1 expansion/contraction
+    until overtopped; C/E coefficients from Table 3-2.
+  - Crest (User's Manual): stations/elevations of the weir *and embankment* across the section, "filled in down to the
+    ground". So a crest at ground level outside the weir is HEC-RAS practice; D4 is not a departure from the manual.
+  - Weir flow (5-22, 8-13): Q = C L H^1.5, H = energy head at section 3; crest split into segments, L, H, submergence
+    and Q per segment, summed.
+  - Submergence (5-22 and 8-12): depth over the weir at section 2 / energy head over the weir at section 3. Broad-
+    crested: FHWA (Bradley 1978) curve, Fig. 5-8; ogee: EM 1110-2-1603; **Villemonte only for sharp-crested**.
+    Fig. 5-8 digitised by eye from the PDF image (percent submergence: factor): 76: 1.00, 84: 0.985, 88: 0.958,
+    90: 0.928, 92: 0.878, 94: 0.82, 96: 0.72, 98: 0.575, 99.4: 0.40, 100: 0.
+  - Switch (5-22, 5-25): above 0.95 submergence (default) the headwater is computed by the energy equation.
+- **D3/D4 changes (recorded before running):**
+  1. Submergence for azudes (broad-crested): Fig. 5-8 curve, linear between the digitised points. Villemonte kept
+     only as a sensitivity case (it reduces flow far more: factor 0.48 vs 0.93 at 90 %, so v1 overstated drowned
+     weirs).
+  2. Layout: the weir lies between the headwater section k (unblocked ground, as surveyed) and the tailwater
+     section k+1. Weir branch unchanged (energy at k from the weir equation; ws at k on the unblocked section).
+     Energy branch (submergence > 0.95): standard step from k+1 to an internal structure section (section k ground
+     with the channel filled to the crest) over L/2, then from it to the unblocked section k over L/2. The reported
+     ws at k is the unblocked section's, not the blocked one's (v1 reported the blocked section: suspected D3 cause).
+  3. Ineffective areas at k and k+1: not added in this step (a weir spanning the whole channel with ground-level
+     embankment has no gate constriction to contract to); revisit if H fails.
+  Tests: S as agreed; plus a diagnostic rerun of `check_weir_dip.py` on the three sites (not a result).
+- **2026-12-09, results of the D3/D4 changes on S (in order):**
+  1. Changes 1-2 as recorded: S2 passed with C 1.44 but S3 failed badly (dh to -1.06 m). Cause found: in the energy
+     branch the secant trials did not converge stepping up from the blocked structure section and the solver fell
+     back to *critical depth* (2.93 m) although a subcritical balance existed (4.01 m). Likely also the v1 D3 cause.
+     Fix (v2 only, `step(..., robust=True)`): if the trials fail or end at/below critical, bisect for the
+     subcritical root above critical depth before falling back to critical.
+  2. Then, using HEC-RAS's default rule alone (weir unless submergence > 0.95): S3 still failed (dh to -0.40 m) on
+     submerged weirs: with the crest at ground level across the floodplain the weir equation ignores floodplain
+     friction. Kept v1's rule "energy answer if the weir answer is lower", citing the manual's advice for structures
+     at floodplain ground level / high tailwater (5-26, 5-27).
+  3. That rule then failed S2 at C 1.71 (energy method 0.03-0.17 m above the lossless weir in free flow). **Decided
+     after seeing the test:** the energy floor applies only when the weir is submerged (tailwater above the crest);
+     in free flow the weir equation controls, as in HEC-RAS. Check H must confirm this rule; if HEC-RAS differs, H
+     decides.
+  4. v2 drops the free-flow (no submergence) sensitivity case: HEC-RAS always applies submergence.
+  **S 24/24 pass** with: FHWA submergence, v2 layout, robust root, energy floor for submerged weirs only.
+- **2026-12-09, D2 rule (recorded before any v2 site run)** (`src/hydraulics/geometry_v2.py`):
+  - Candidate structures: LiDAR (MDT02) channel low points; a drop that persists (median of 3 sections above minus
+    median of 3 below, reach slope removed) > 0.5 m; the main weir (|pos| <= 150 m) excluded. On FABDEM the same
+    test picks mostly noise (7 candidates at Badajoz), so D2 uses LiDAR only.
+  - **Modelled as an inline weir only if confirmed** by an OSM waterway=weir/dam within 200 m of the river at that
+    position (fetched 2026-12-09: `data/raw/osm/weirs/`). Crest = median low point of the 3 sections above.
+  - Unconfirmed candidates are listed with every result; one >= 1.0 m inside the weir's effect reach raises the
+    G flag "another structure without a known height".
+  - Found: Badajoz +3.65 km, drop 2.28 m, OSM dam 56 m away -> modelled. Villagonzalo: -4.95 km (1.04 m),
+    -1.75 km (0.67 m), +6.25 km (0.95 m), none confirmed. Ribadesella: 7 candidates 0.50-0.88 m (steep river,
+    riffles likely), none confirmed. OSM weir coverage is thin (1 feature within 10 km at N06 and N10).
+  - Bed line: per stretch between modelled structures, Amendment 2 method (fit, lowered by normal depth).
+- **2026-12-09, first v2 site runs (diagnostic, not results; `src/hydraulics/run_v2.py`, central settings, MDT02):**
+  - Section ends: sections reaching ground at the cut level on both sides: Badajoz 44/159, Villagonzalo 68/159
+    (wide flat floodplains within ±1.5 km), Ribadesella 137/140. Open ends act as vertical walls in both models.
+  - Found a v2 artefact: the weir effect fell to ~0.1 m then jumped to ~0.8 m between neighbouring flows
+    (Badajoz, Ribadesella). Cause: rule 3 above judged "free flow" by the main crest only, so drowned ground-level
+    floodplain strips acted as lossless spillways. **Changed after seeing this:** the weir equation alone controls
+    only when every strip carrying flow is free; otherwise the higher of weir and energy answers. S still 24/24.
+    Effects then fall smoothly with flow and rise with weir height at all three sites.
+  - Remaining dh < -0.01 m: Badajoz P 2.0/2.5, one flow (2867 m3/s), 2.9-7.6 km upstream, min -0.087 m (+0.013 m at
+    the weir); Villagonzalo P 1.0, one flow (1305 m3/s), 2.2-3.3 km upstream, min -0.02 m. Suspected near-critical
+    sections upstream; check H to show whether HEC-RAS does the same. Ribadesella: none.
+- **2026-12-10, check H, synthetic reach (HEC-RAS 7.0.2 on a GitHub Windows runner, default inline-weir settings:
+  broad-crested, C 1.575, max submergence 0.95):**
+  - No-weir water surface: **100 %** of section-flows within 0.10 m of HEC-RAS (pass).
+  - Weir effect, free flow (2, 10, 30 m3/s): identical (e.g. 1.366 vs 1.367 m).
+  - Weir effect, submerged (60-800 m3/s): **HEC-RAS on default settings gives water LOWER with the weir**: -0.08 to
+    -0.17 m at the headwater section, still -0.04 m 500 m upstream. Ours (energy floor): +0.02 to +0.16 m. dh check
+    37.5 % (fail as written).
+  - So the "lower with the weir" artefact is also produced by HEC-RAS itself with a ground-level crest across the
+    floodplain; it is the case the manual warns about (5-26, 5-27).
+  - **Not decided (user's call):** which HEC-RAS setting counts for H. Next run adds a third plan per project: the
+    same weir with max submergence 0.01 (energy method once submerged, the manual's advice for this case). Both
+    HEC-RAS settings will be reported.
+- **2026-12-10, first site comparison (48 HEC-RAS runs):** no-weir agreement only 47-70 % (max 1.2-4.2 m). Cause found
+  and confirmed: the D1 ridge rule was in our solver but not in the HEC-RAS files. Same sections without the rule:
+  Ribadesella **100 % within 0.10 m (max 0.09 m)**. So the standard-step hydraulics match HEC-RAS on real geometry.
+- **D1 changed to HEC-RAS's form (so both models see identical geometry):** one levee station per side, at the
+  highest point between the channel and the lowest ground cut off from it (`Section(connected="levee")`), written as
+  HEC-RAS `Levee=` lines (format from HEC's BaldEagle.g01). S 24/24. Effect on our diagnostics: Villagonzalo P 1.0
+  min dh -0.02 -> -0.149 m.
+- The max-submergence 0.01 plan (p03) gave results identical to the default (p02) although HEC-RAS stored 0.01 and
+  used the right geometry: the setting does not change this inline weir's steady result. Not yet understood.
+  - Site projects failed first time: HEC-RAS rejected duplicate station-elevation points (bank point equal to the
+    bed where the bed is clamped). Fixed in the writer (dedupe on printed values).
+- 2026-12-10, run 8 (levees in HEC-RAS): all 45 site plans hung on a HEC-RAS data-error dialog, "Right levee
+  station is less than left bank station". In some sections the one-levee rule had picked a high point inside the
+  channel (e.g. a bar). HEC-RAS accepts levees only on the floodplain side of the banks. Fix, applied to both
+  models alike so they still see the same geometry: cut-off points and levees are searched outside the channel
+  only (the bank point may be the levee). Site diagnostics unchanged (min dh at P1.0: N06 -0.149, N10 -0.003,
+  N05 -0.003). The writer now refuses a levee inside the channel; the workflow skips a project's plans if p01 hangs.
+- 2026-12-10, run 9 (all 45 site plans + synthetic ran). No-weir agreement within 0.10 m: N06 97.8 %, N10 98.8 %
+  (pass); N05 84.3 % (fail). Weir effect at the weir, HEC-RAS default: N06 0.00-0.68, N10 0.32-0.84 (fail). p03
+  (MaxSub 0.01) again identical to p02. Two bugs in OUR solver found from the disagreements (fixed, tests 24/24):
+  1. The weir-equation search started at the main crest, so the upstream level could never be below the crest even
+     where floodplain ground beside the weir is lower (water goes around the weir there). Now starts at the lowest
+     point of the crest profile (v2 only). N06 P2.5 at 5.8 m3/s: dh 2.30 -> 0.90 m (HEC-RAS 1.07).
+  2. The blocked section used for the energy branch recomputed levees with the channel raised to the crest, so the
+     weir itself became a "levee" cutting off the floodplain. Now keeps the original section's levees. Removed a
+     +0.6 m jump in our dh from 99 m3/s up (N06 P2.5).
+  After both fixes, re-scored against run 9 (N06, N10 geometry unchanged; N05 geometry changed via its second
+  structure, needs run 10): weir-effect pass 60.8 %. All 98 failures: ours HIGHER than HEC-RAS (median +0.16 m,
+  max +0.96 m), all at drowned flows, where our rule takes the energy answer if it is higher than the weir answer.
+  Variant with HEC-RAS's own rule (weir equation unless submergence > 0.95; opt-in energy_floor=False): pass 89.6 %,
+  but our model then also gives dh < 0 at the weir in 6.4 % of cases (to -0.135 m), which check S forbids.
+  HEC-RAS itself gives dh < 0 at the weir in 35 % of comparisons (high flows). Check H FAILS under both rules
+  (95 % needed). Per Method 1, the fallback is HEC-RAS results. Decision put to the user 2026-12-10.
+- 2026-12-10, run 10 (N05 with the updated geometry): N05 no-weir agreement fell to 76.3 % (max 8.2 m). Cause, OUR
+  solver: at the existing 2.28 m structure (+3.65 km), with the weir search now starting below the crest, the weir
+  answer's energy fell below the section's critical energy; ws_from_energy capped the critical-depth search at that
+  energy and returned a near-empty section (bed + 0.01 m), and the sections upstream went to 165-171 m. Fix:
+  critical depth searched without the cap, so the answer is never below critical depth. Tests 24/24; N06/N10
+  unchanged; N05 geometry changed again (sections closed both sides 42 -> 44 of 159). Run 11 pushed for N05.
+- 2026-12-10, user decision: use HEC-RAS results for the study (Method 1 fallback, check H failed), after one more run
+  to obtain HEC-RAS's energy method for drowned weirs; then redo the study where results change.
+  Why p03 = p02: the current HEC-RAS documentation (Hydraulic Reference Manual, inline structures; User's Manual,
+  inline structure editor) has no energy switch for inline weirs without gates; submergence only reduces the weir
+  coefficient (FHWA curve for broad-crested shape). The "maximum submergence -> energy" rule cited earlier (5-22) is
+  for bridge/culvert roadway overflow, not inline weirs. New p03 (recorded before running): the tested weir as raised
+  ground in an extra cross-section 45 m below the headwater section (crest profile as ground, same levees and n), no
+  inline structure, so HEC-RAS uses the energy equation through it (as the manual describes for drop structures
+  modelled with cross sections). Other structures in the reach stay inline weirs. Run 12.
+- 2026-12-10, run 12 (p03 = weir as cross-section, energy method): no-weir N05 84.7 % (fail), N06 97.8 %, N10 98.8 %.
+  Weir effect at the weir, all 375 site cases: vs HEC-RAS default 61.6 % (HEC-RAS dh < 0 in 36.8 %, to -0.07 m);
+  vs HEC-RAS energy (weir as XS) 87.2 %, HEC-RAS dh never < 0 at the weir (min +0.002 m). Of 48 failures, 43 ours
+  higher; all at low flows with tall weirs (P >= 1.5), where HEC-RAS levels off at ~0.8-1.1 m.
+  Cause (geometry, both models): the crest covered only the modelled channel (width B), but the LiDAR river is
+  wider (ground beside the channel 0.3-0.4 m above the bed at all three sites: water surface at survey). The weir
+  left a slot at bed level (N10: -20 to -16 m), so water passed beside the crest. Change (recorded before run 13):
+  the crest spans bank top to bank top: from each bank station outward until the ground reaches the crest or falls
+  > 0.1 m below the highest point so far. Low floodplain beyond the bank top stays a path around the weir. Same span
+  in our solver (weir equation and blocked section) and in HEC-RAS (g02, g03), for the tested weir and the other
+  structures. Spans now: N10 P2.5 -20 to 56 m (was -16), N06 P2.5 -80 to 76 m (was -56). Tests 24/24.
+- 2026-12-10, run 13 (crest bank top to bank top): weir effect vs HEC-RAS energy (weir as XS) 95.7 % of 375 (PASS
+  the 95 % mark); HEC-RAS energy dh at the weir never < 0 (min +0.002 m); vs HEC-RAS default 72.8 %. No-weir:
+  N06 97.8 %, N10 98.8 % (pass), N05 84.6 % (fail).
+  N05 no-weir cause, found at the downstream boundary (normal depth): areas and wetted perimeters identical to
+  HEC-RAS's output, conveyance 14 % lower at high flows. HEC-RAS computes overbank conveyance separately for each wet
+  stretch separated by dry ground; with that rule ours reproduces HEC-RAS's right-overbank conveyance exactly
+  (56,693 at 1,678 m3/s; 35,164 at 982 m3/s) and the left overbank exactly at 982 m3/s (39,844); the left overbank
+  at 1,678 m3/s is still 9 % low (not understood). Change: v2 sections use per-wet-stretch overbank conveyance
+  (channel lumped, as in HEC-RAS). Tests 24/24. Geometry changes at all three sites (cut level), run 14 needed.
+  Noted: at the highest flow (1,840 m3/s) N10 shows dh -0.22 m about 0.9 km upstream of the weir in our model, and
+  HEC-RAS's energy run shows -0.23 m there too: a flip between two valid water levels where floodplain ridges go
+  under water (1D multiple roots), not a weir effect. Reported with every result, not hidden.
+- 2026-12-10, run 14 (per-wet-stretch conveyance): **check H result.** No-weir within 0.10 m: N05 95.9 %, N06
+  99.3 %, N10 98.9 % (all pass). Weir effect at the weir vs HEC-RAS with the weir as a cross-section (energy
+  method): 359/375 = 95.7 % (pass); vs HEC-RAS inline weir default (weir equation): 277/375 = 73.9 % (fail; HEC-RAS
+  default gives dh < 0 at the weir in 36.8 % of cases). The 16 energy-reference failures are all tall weirs
+  (P 2.0-2.5) except one; ours mostly higher. NOTE: which HEC-RAS method is the reference was chosen after the
+  default failed (the plan says "HEC-RAS itself"); put to the user.
+- 2026-12-10, **check G** (`src/hydraulics/check_g.py`, output `data/processed/hydraulics_v2/check_g.csv`):
+  G1 0 % at all sites (centreline is OSM by construction). G2 bed above a bank: N05 19.5 %, N06 17.6 % (FLAG, > 10 %;
+  excess median 0.20 / 0.69 m, max 0.52 / 1.66 m), N10 3.6 %. G3 cut inside the channel: N05 1 section, N06 4
+  (incl. 150 m upstream of the weir, 36 m inside), N10 10 (FLAG at all three). G4: unconfirmed LiDAR steps listed
+  (N05 2, N06 3, N10 7); under the agreed D2 rule they are not structures, so not counted as a flag.
+  Cause: the channel is a rectangle of fixed photo width B centred on the lowest LiDAR point. Tested (not adopted):
+  best-fit placement of the B-wide window lowers G2 only to 17.0 / 13.2 / 1.4 % and clears G3. LiDAR trough width
+  (ground within 0.3-0.5 m of the low point) varies 30-260 m along the reaches (medians 70-90 / 70-80 / 40-50 m vs
+  B 89.5 / 132.4 / 71.9 m). A per-section channel from LiDAR is a geometry method change: put to the user.
+- 2026-12-10, **user decisions**: (1) check H reference = HEC-RAS with the weir as a cross-section (energy method);
+  the HEC-RAS inline-weir default (weir equation) is reported alongside as a sensitivity. (2) Channel edges per
+  section from LiDAR. Paper source: the user's Downloads holds only the PDF (identical to docs/); no .tex found.
+- **Geometry change for G (recorded before run 15)** (`run_v2.lidar_banks`, `geometry_v2.bed_line_stepped`):
+  bank stations per section = first crossing, outward from the low point near the OSM centreline, of the low point
+  + 0.5 m (linear interpolation, width >= 5 m), replacing the photo width B centred on the low point. Bed lowered by
+  the low-flow normal depth for that section's width. Bed line never above the local LiDAR low point (the straight
+  line through N06 ran 0.6-1.5 m above the river for 2 km downstream of the weir's own step).
+  Check G after: G1 0/0/0 %, G2 0/0/0 %, G3 N05 1 section (pos +7050: OSM line ~130 m from the river, low point
+  picked on a terrace), N06 0, N10 0. N05 stays FLAGGED (not reported; it is a check-H site only, same geometry in
+  both models). N06 and N10 pass G.
+  Our model, new geometry: dh at the weir never < 0; elsewhere dips at high flows (N10 P2.5 to -0.67 m at 842 m3/s,
+  850 m upstream, 28 of 3,500 cells < -0.05 m; N06 P2.5 to -0.22 m, 20 of 3,975). Run 15 to see if HEC-RAS shares them.
+- 2026-12-10, run 15: all site plans hung on HEC-RAS data errors ("bank station not in station elevation data"):
+  with LiDAR-interpolated banks, the Bank Sta line printed more digits (or fewer, :g = 6 significant) than the
+  8-character station table. Fix in the writer only (no model change): bank and levee stations written exactly as
+  the table prints them. A local validator now checks every geometry file before upload (7,009 sections, 0 bad).
+  Run 16 pushed. Meanwhile (v2 solver, central geometry): sensitivity runs (19 settings x 2 sites) and the v2
+  calibration test have run; results not reported until H and G pass on this geometry.
+- 2026-12-10 (night), **run 16**: all 48 plans finished. Check H FAILS on the new geometry: no-weir within 0.10 m
+  N05 68.8 %, N06 94.6 %, N10 88.4 % (all < 95 %). Weir effect vs HEC-RAS energy: N05 100 %, N06 96-100 %,
+  N10 76-100 % (P2.5 76 %). N05 cause found: at section k 131 (just overtopping a levee, area jumps 80 -> 799 m2)
+  `critical_ws` golden-section search converged onto the jump and returned the midpoint just BELOW it (Fr 6,
+  velocity head 75 m); every section upstream then sat at 251 m (HEC-RAS ~169 m). Fix (solver, recorded before
+  running): `critical_ws` returns whichever of the bracket ends / midpoint has the lower specific energy.
+  Tested first on the frozen run-16 geometry (same sections as HEC-RAS), then a full rerun if it changes the cut.
+  Result on frozen run-16 geometry: N05 no-weir 68.8 -> 87.9 %; N06 and N10 unchanged (94.6 / 88.4 %).
+- 2026-12-10 (night), **remaining check-H misses explained**: in every flow with misses, HEC-RAS (and usually our
+  solver) failed to balance the energy equation somewhere and defaulted to critical depth (HEC-RAS "Critical Water
+  Surface" = its water surface). Away from those cells the two models agree to the cm (conveyance equal to 5
+  digits). Two differences: (a) where the energy curve has several minima, ours took the global one, often AT a
+  levee top; HEC-RAS (Hydraulic Ref. Manual CPD-69 p. 2-15 and App. C-4) takes the lowest-energy minimum that is
+  not at a break caused by a levee, and only if all are at breaks the lowest-energy one (N06 k78 Q 2185: ours
+  221.92 at the levee 221.915, HEC-RAS 221.18; N10 k95). (b) N10 downstream boundary: HEC-RAS returned critical
+  depth instead of normal depth at 7 of 25 flows (e.g. Q 260: normal 1.78 m, HEC-RAS -1.57 m = its critical depth;
+  ours is the root of K sqrt(S) = Q). Fixes (recorded before running): (a) `critical_ws` follows the manual rule
+  (local minima on the grid, each refined; a minimum within 1.5 grid steps of a levee elevation is a break);
+  (b) HEC-RAS downstream boundary = known water surface equal to our normal depth (same start in both models; the
+  check is of the step and structure methods, not of the boundary routine).
+  After (a) on the frozen geometry: N06 98.3 % (passes); N05 91.7 %; N10 89.9 % (boundary misses need the rerun).
+- 2026-12-10 (night), **N05 low flows at the existing structure** (k 116, Q 6-23: ours 0.76-0.91 m below HEC-RAS):
+  the crest profile written to both models includes ground BEHIND the section's levees (stations 690-720 and
+  1390-1440 at 161.6-162.5 m, behind the right levee at 360 m, 168.9 m). Our weir let water flow over those strips
+  at any level; HEC-RAS's answer (163.01 m at Q 6.1) is what the reachable notch at stations 290-300 (162.5 m,
+  inside the levee) alone gives. Fix (recorded before running): a crest strip behind a levee of the headwater
+  section takes flow only once the energy level is above that levee (as the section's own conveyance does);
+  the search starts at the lowest reachable crest point.
+  Result: N05 low flows now equal HEC-RAS to 1 cm (163.00 vs 163.01 m at Q 6.1). Frozen-geometry H: N05 94.2 %.
+- 2026-12-10 (night), **critical-depth pick refined**: p. 2-15 says "the one with the minimum energy", App. C-4
+  "the lowest valid minimum". HEC-RAS's actual picks in run 16 (6 cases with several minima: N05 k131 at Q 336.6,
+  439.9, 2867, 3748; N06 k78 Q 2185; N10 k95 Q 1513) all equal the LOWEST-ELEVATION minimum not at a levee break,
+  else the lowest-elevation minimum; the lowest-energy rule disagrees at 2 of 6 (N05 k131 Q 336.6, minima 1 mm of
+  energy apart, a 5 m slot section; Q 3748). `critical_ws` changed to the lowest-elevation rule (before running).
+  Frozen run-16 geometry after this: N05 98.7 %, N06 98.2 %, N10 89.7 % (N10 misses = HEC-RAS boundary fallback).
+- 2026-12-10 (night), **run 17** (commit 1cde2a6; all three fixes; full rebuild, so the cut geometry follows the
+  fixed solver; HEC-RAS boundary = known WS = our normal depth): 48/48 plans finished. **Check H PASSES**:
+  no-weir within 0.10 m N05 99.1 %, N06 99.2 %, N10 98.6 % (>= 95 %); weir effect vs HEC-RAS energy (weir as XS)
+  N05 100 %, N06 96-100 %, N10 96-100 % (>= 95 %). HEC-RAS default (inline weir equation) 60-100 %, reported as
+  sensitivity only (user decision). Check G (rerun): N06, N10 pass; N05 flagged (G3, 1 section), check-H site only.
+  With-weir minus no-weir below -0.05 m anywhere on the reach: ours 0-32 cells of 3,975 / 3,500 per height, HEC-RAS
+  (energy) 0-23; never the same cells (1 shared of 116); always at a few flows (N06 465-1305, N10 260-842 m3/s) and
+  away from the weir (rise at the weir never < 0 in either model). Read as 1D two-solution flips (both models;
+  see critical-depth defaults above), not a weir effect; disclosed in the paper, not removed.
+  Sensitivity (19 settings) and calibration rerun with the run-17 solver (old outputs kept in sens_run16/).

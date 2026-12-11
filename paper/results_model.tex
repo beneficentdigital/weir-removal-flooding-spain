@@ -1,0 +1,144 @@
+\subsection{The weir's effect shrinks as the flow deepens}
+Table~\ref{tab:rise} and Figure~\ref{fig:rise} give the water each weir adds at the model section just upstream of it.
+At both sites and for every height, the weir adds about its own height at low flow, and less as the flow rises. At no
+flow, for no height, is the water next to the weir lower with the weir than without it. The rate at which the effect
+fades differs between the sites. At Villagonzalo it fades slowly: a 1.0\,m weir still adds 0.83\,m at the 2-year
+flood, 0.26\,m at the 10-year and 0.12\,m at the 100-year flow, and at the largest modelled flow, 2,827\mps, the five
+heights still add 0.08 to 0.48\,m. At Ribadesella the effect falls quickly to about 0.1\,m and then stays there: weirs
+of 0.5 to 1.5\,m add 0.10 to 0.15\,m at the 2- to 100-year flows, and 0.02 to 0.03\,m at the largest modelled flow. Our
+own solver gives less at Ribadesella, 0.02 to 0.08\,m at the same flows for weirs up to 1.5\,m. Between 300 and
+900\mps\ the Ribadesella curves are irregular: there the no-weir water level at the weir does not rise steadily with
+flow (it falls between 468 and 569\mps), a sign of the one-dimensional behaviour described in Section~\ref{sec:sens}.
+Downstream of the weir, the weir adds nothing at either site at any flow.
+
+\begin{table}[t]
+\centering\small
+\caption{Water level added by the weir (m) at the model section just upstream of it, by weir height. HEC-RAS on 2\,m
+LiDAR terrain, weir as a cross-section (energy method), central settings. Return periods from GloFAS v4.}
+\label{tab:rise}
+\input{tab_rise.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig_rise_vs_flow.pdf}
+\caption{Water level added by the weir against flow, next to the weir, for weir heights of 0.5 to 2.5\,m (HEC-RAS,
+central settings). The dashed line marks the 2-year flood (GloFAS). At both sites and every height the weir adds most
+at low flow. At Villagonzalo its effect fades over a wide range of flows; at Ribadesella it falls to about 0.1\,m by
+the 2-year flood.}
+\label{fig:rise}
+\end{figure}
+
+\subsection{The Villagonzalo weir held flood levels up}
+The LiDAR step puts the Villagonzalo weir at 2 to 2.5\,m. At those heights the weir raised the water next to it by 1.7
+to 2.2\,m at the 2-year flood, by 1.1 to 1.5\,m at the 10-year flow and by 0.4 to 0.8\,m at the 100-year flow.
+Figure~\ref{fig:profile} follows the effect of a 2.5\,m weir along the river. At low flow the raised water extends about
+4\,km upstream; from the 2-year flood to the 100-year flow it still extends about 2.7\,km; above about 1,300\mps\ it is
+confined to the section next to the weir. Removing this weir therefore lowered flood levels over about 2.7\,km of river
+upstream, by over a metre next to it at the 2- and 10-year floods.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig_backwater_profile.pdf}
+\caption{Water level added by a 2.5\,m weir along the river at Villagonzalo (Guadiana), the height indicated by LiDAR,
+at five flows (HEC-RAS, central settings). Upstream of the weir (left of the line) the weir holds flood levels up over
+about 2.7\,km up to the 100-year flow. Downstream (right) it adds nothing.}
+\label{fig:profile}
+\end{figure}
+
+\subsection{A common pattern, with site-specific rates}
+Figure~\ref{fig:collapse} puts every run on the common scale. At both sites and for every height, the weir's effect is
+close to its full height while the flow is shallow ($h_0/P$ below about 0.5; median $\Delta h/P$ 1.04 at Villagonzalo
+and 0.77 at Ribadesella) and falls as the flow deepens. Once the flow is more than twice as deep as the weir is tall,
+the median weir adds 14\% of its height at Villagonzalo and 8\% at Ribadesella (range 2 to 67\%). Within the modelled
+flows the effect levels off rather than reaching zero. The direction is the same at both sites; the rate is set by
+the site.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig_general_curve.pdf}
+\caption{Every model run on a common scale: water added by the weir divided by weir height, against flow depth at the
+weir without the weir divided by weir height. Coloured lines: HEC-RAS, central settings, one line per weir height (0.5
+to 2.5\,m). Grey dots: the 18 other sensitivity settings (our solver), each at 25 flows and five heights. The shaded
+band marks flows more than twice as deep as the weir.}
+\label{fig:collapse}
+\end{figure}
+
+\subsection{Sensitivity to the uncertain parameters}\label{sec:sens}
+Table~\ref{tab:sens} gives the rise next to the weir at the 2-year flood and at the largest modelled flow, for the
+central settings and the range across the 19 settings (our solver). At the 2-year flood the uncertain parameters move
+the result at Villagonzalo by up to about 30\% either way (2.12\,m for a 2.5\,m weir, range 1.75 to 2.43\,m); at
+Ribadesella the range is narrow. At the largest modelled flow the range reaches 0.68\,m at Villagonzalo and 0.31\,m at
+Ribadesella. In no setting is the water next to the weir lower with the weir than without it.
+
+Away from the weir the picture is less tidy. In a small share of cells, at a few flows, the run with the weir gives a
+lower water level than the run without it. In the central settings this happens in at most 32 of 3,975 cells
+(sections $\times$ flows) per weir height at Villagonzalo and 28 of 3,500 at Ribadesella in our solver, and in at most
+21 and 23 in HEC-RAS, by up to 0.16 and 0.88\,m. The two models show it in different cells (one cell shared, of 116
+in ours and 76 in HEC-RAS), always 0.25 to 8\,km upstream, never at the weir itself. Across the sensitivity runs, 12\% (Villagonzalo) and
+9\% (Ribadesella) of the run--flow combinations at or above the 2-year flood have at least one such cell below
+$-0.05$\,m, down to $-0.9$ and $-1.8$\,m. A weir cannot lower the water upstream of itself. These cells sit where the
+one-dimensional energy equation has two valid solutions, a deep and a shallow one, often where a section's levee
+or floodplain edge is just overtopped, and the solver, in either program, can land on a different one with and
+without the weir. We report them rather than remove them; the numbers in this paper are taken next to the weir,
+where neither model shows them.
+
+\begin{table}[t]
+\centering\small
+\caption{Water added next to the weir (m): central settings, with the range across 19 combinations of weir coefficient
+and channel and floodplain roughness in brackets (our solver; at Ribadesella its central values are up to 0.09\,m
+below HEC-RAS's, Table~\ref{tab:rise}). 2-year flood: Villagonzalo 258, Ribadesella 161\mps. Largest modelled flow:
+2,827 and 1,840\mps.}
+\label{tab:sens}
+\input{tab_sensitivity.tex}
+\end{table}
+
+\subsection{The observed flood does not narrow the numbers}
+At the flood of 14 February 2026 the no-weir model at Villagonzalo flooded 3.0\,km$^2$ against 2.5\,km$^2$ observed.
+The areas are close, but the shapes are not: the model covered 44\% of the observed flood, and the intersection over
+union was 0.24, below the 0.38 to 0.65 reported for HEC-RAS on LiDAR (Horritt and Bates, 2002). Raising the flow or
+the roughness only enlarged the modelled flood further beyond the observed one (Figure~\ref{fig:calib}); it lowered the
+weir's effect (for the 2.5\,m weir from 1.28\,m to 0.15 to 0.48\,m) but improved the fit only slightly (best
+intersection over union 0.33, at more than twice the observed area). The observed flood therefore cannot tell us
+whether the values in Table~\ref{tab:rise} are too high or too low. In the first version of this paper the uncalibrated
+model flooded less than the river did, and calibration argued that its values were upper values; with the LiDAR model
+that argument no longer holds, and we do not make it.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig_calibration.pdf}
+\caption{Villagonzalo, flood of 14 February 2026: water added by the weir against the flooded area of the no-weir model
+(our solver), as the flow (circles) or the roughness (squares) is raised from the uncalibrated model. The shaded band
+is the observed flood extent ($\pm$10\%). The uncalibrated model already floods slightly more than observed.}
+\label{fig:calib}
+\end{figure}
+
+\subsection{Weirs store too little water to delay a flood}
+The extra water a weir holds in a flood is small (Table~\ref{tab:storage}). For a 2.5\,m weir at Villagonzalo it is
+0.42 million m$^3$ at the 10-year flow and 0.25 million m$^3$ at the 100-year flow, which the river delivers in 12 and
+4 minutes; at the 2-year flood, 0.45 million m$^3$ or 29 minutes. For a 1.0\,m weir it is 4 minutes or less at
+Villagonzalo and about a minute at Ribadesella. Floods on rivers of this size last days, so a weir pool, already full
+before the flood arrives, can at most delay the peak by minutes. Weirs do not attenuate floods, in line with the
+Cantábrico basin authority's position.
+
+\begin{table}[t]
+\centering\small
+\caption{Extra water held upstream of the weir in a flood (HEC-RAS, central settings), and the time the river takes to
+deliver it at that flow.}
+\label{tab:storage}
+\input{tab_storage.tex}
+\end{table}
+
+\subsection{How far removed weirs raised the water across Spain}
+At the two model sites the modelled reach at the 2-year flood was between 0.1 and 2.7 times $L_0 = P/S$, and the
+longest reach at any flow between 1.05 and 2.9 times $L_0$, the upper end for the lowest weir at Ribadesella. We
+therefore use $L_0$ as the typical estimate and $2.9\,L_0$ as an upper estimate.
+
+The 161 Spain-wide removals are mostly low weirs on steep rivers: 101 of them were 2\,m tall or less, and the median
+bed slope is 2.2\%. Their estimated reach is short (Figure~\ref{fig:national}). The median is 92\,m; 86\% are under
+500\,m and 96\% under 1\,km. With the upper estimate, 81\% are still under 1\,km and 96\% under 3\,km. Most of the
+weirs Spain removed in these years could only have influenced water levels over a few hundred metres of river.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig_national_reach.pdf}
+\caption{Estimated stretch of river upstream over which each of 161 Spanish weirs removed in 2016--2021 raised the
+water, from its recorded height $P$ and the river bed slope $S$. Solid: typical estimate $P/S$. Dashed: upper
+estimate, $2.9\,P/S$, the largest ratio found in the model runs.}
+\label{fig:national}
+\end{figure}

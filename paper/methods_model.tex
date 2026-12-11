@@ -1,0 +1,71 @@
+\subsection{Hydraulic model}
+We built a one-dimensional steady-flow model following the HEC-RAS Hydraulic Reference Manual (USACE, 2016): a
+standard-step solver with inline weirs laid out as in HEC-RAS, the weir equation (central coefficient 1.575) with the
+FHWA submergence correction (Bradley, 1978), and the energy equation where the weir is drowned. Sites were chosen from
+the removal inventory on data quality. Two are reported: Villagonzalo on the Guadiana (catchment 39,279\,km$^2$, bed
+slope 0.066\%, LiDAR channel width median 79\,m) and Ribadesella on the Sella (1,252\,km$^2$, 0.11\%, 46\,m). Each reach
+runs 8\,km upstream and 6 to 8\,km downstream of the weir, with sections every 100\,m.
+
+\paragraph{Terrain and channel.} Sections are cut from the CNIG 2\,m LiDAR (MDT02, second coverage 2015--2021, flown
+before the removals). At each section the channel banks are where the ground first rises 0.5\,m above the section's
+lowest point, either side of the river line (minimum width 5\,m), and the bed is lowered below the LiDAR water surface
+by the low-flow normal depth for that width. Each section is trimmed at 2\,m above the highest modelled water level
+and keeps HEC-RAS levee stations where ground behind a high point cannot fill until the water overtops it. Other weirs
+on the reach that are visible in the LiDAR and confirmed in OpenStreetMap are included in both runs, with and without
+the weir. Each site was run with and without the weir across 25 flows, from the median daily flow to well beyond the
+100-year flow. Return periods are taken from one source at both sites, GloFAS v4 reanalysis 1997--2026: 2-, 10- and
+100-year flows of 258, 568 and 1,099\mps\ at Villagonzalo and 161, 229 and 268\mps\ at Ribadesella.
+
+\paragraph{Check against HEC-RAS.} Before any result was read, the model had to pass agreed checks (Methods record):
+synthetic test cases, geometry checks, and agreement with HEC-RAS 7.0.2 run on the identical geometry and flows. The
+pass marks were 95\% of no-weir water levels within 0.10\,m, and the weir's effect within 0.10\,m or 20\% at 95\% of
+flows. For the weir, the reference is HEC-RAS with the weir entered as a raised cross-section, which HEC-RAS computes
+with the energy equation; the manual advises the energy method where a structure is drowned or sits at floodplain
+level with much overbank flow. HEC-RAS's default for an inline weir (the weir equation up to 95\% submergence) is
+reported as a sensitivity: it often gave a lower water level with the weir than without it, which no structure can do
+(Table~\ref{tab:checkh}). The final model passes at every site (99\% of water levels within 0.10\,m; weir effect 97 to
+100\% within tolerance). Reaching this took several corrections to our solver, each one a difference from HEC-RAS's
+documented method that the comparison exposed (how critical depth is chosen where an energy curve has several minima,
+and how water reaches parts of a weir crest behind a levee, among others); all are logged with their reasons. The
+results below are those of HEC-RAS on our geometry; our solver, which agrees with it, is used where HEC-RAS was not
+run (sensitivity and calibration).
+
+\begin{table}[t]
+\centering\small
+\caption{Agreement between our solver and HEC-RAS 7.0.2 on identical geometry: 25 flows, five weir heights. Badajoz
+(Guadiana) is a test site only: its geometry fails one of our checks, so no results are reported for it. Last
+column: share of flows at which HEC-RAS's default inline-weir method put the water next to the weir lower with the
+weir than without it.}
+\label{tab:checkh}
+\input{tab_check_h.tex}
+\end{table}
+
+\paragraph{Weir height.} Recorded weir heights are often missing, so each site was run for heights of 0.5, 1.0, 1.5,
+2.0 and 2.5\,m. At Villagonzalo the step in the LiDAR water surface across the weir is 2.61\,m, against 2.03 and
+2.52\,m modelled at the lowest flow for weirs of 2.0 and 2.5\,m: consistent with a weir of 2 to 2.5\,m. At Ribadesella
+a height of about 0.5 to 1\,m is plausible.
+
+\paragraph{Sensitivity runs.} For each site and weir height we ran 19 combinations of the uncertain parameters with our
+solver: weir coefficient 1.44 or 1.71 (central 1.575), channel Manning's $n$ 0.030, 0.040 or 0.050, and floodplain $n$
+0.035, 0.045 or 0.070; 190 runs, each over 25 flows. Each combination rebuilds its own geometry.
+
+\paragraph{Calibration test (post hoc).} The model was checked against the Copernicus Global Flood Monitoring (GFM) flood
+map of 14 February 2026 at Villagonzalo, after the removal, so the no-weir model is the right comparator. The modelled
+water surface was mapped onto the 5\,m terrain and compared with the observed flood extent. We then raised the flow (up
+to four times the GloFAS flow for that day) or the roughness (channel $n$ up to 0.08, floodplain $n$ up to 0.15) and
+recomputed the weir's effect under each setting.
+
+\paragraph{Storage (post hoc).} For each site, weir height and flood, the extra water a weir holds is the difference in
+wetted cross-section area with and without the weir (HEC-RAS), summed over the reach upstream. We express it as minutes
+of the flood flow.
+
+\paragraph{A common scale (post hoc).} To compare sites and heights we express each result in two ratios: the water a weir
+adds next to it, divided by the weir height ($\Delta h/P$), and the flow depth at the weir section without the weir,
+divided by the weir height ($h_0/P$). The second ratio measures how deeply the flow would drown the weir.
+
+\subsection{Spain-wide reach estimate (post hoc)}
+We used the 180 weirs in the national inventory removed between 2016 and 2021 (ENRR, 2022). Each has a recorded height;
+for 161 of them a bed slope $S$ could be measured from MERIT Hydro elevations along the traced river line over the
+5\,km upstream of the weir. For each we computed $L_0 = P/S$, the distance upstream at which the river bed rises to the
+weir's crest, and compared it with the modelled reach: the distance upstream of the weir over which the weir raises the
+water by more than 0.05\,m without a break.
